@@ -7,38 +7,68 @@
       "1.7/2.1 GHz band",
       "PCS Extension Band"
     ],
-    "freq_low_mhz": 1710,
-    "freq_high_mhz": 2165,
+    "freq_low_mhz": 1710.0,
+    "freq_high_mhz": 2155.0,
     "sub_bands": [
       {
-        "name": "AWS-1 A Block",
-        "freq_low_mhz": 1710,
-        "freq_high_mhz": 1720
+        "name": "AWS-1 A Block UL",
+        "freq_low_mhz": 1710.0,
+        "freq_high_mhz": 1720.0
       },
       {
-        "name": "AWS-1 B Block",
-        "freq_low_mhz": 1720,
-        "freq_high_mhz": 1730
+        "name": "AWS-1 B Block UL",
+        "freq_low_mhz": 1720.0,
+        "freq_high_mhz": 1730.0
       },
       {
-        "name": "AWS-1 C Block",
-        "freq_low_mhz": 1730,
-        "freq_high_mhz": 1755
+        "name": "AWS-1 C Block UL",
+        "freq_low_mhz": 1730.0,
+        "freq_high_mhz": 1735.0
       },
       {
-        "name": "AWS-1 D Block",
-        "freq_low_mhz": 1755,
-        "freq_high_mhz": 1780
+        "name": "AWS-1 D Block UL",
+        "freq_low_mhz": 1735.0,
+        "freq_high_mhz": 1740.0
       },
       {
-        "name": "AWS-1 E Block",
-        "freq_low_mhz": 2110,
-        "freq_high_mhz": 2135
+        "name": "AWS-1 E Block UL",
+        "freq_low_mhz": 1740.0,
+        "freq_high_mhz": 1745.0
       },
       {
-        "name": "AWS-1 F Block",
-        "freq_low_mhz": 2135,
-        "freq_high_mhz": 2160
+        "name": "AWS-1 F Block UL",
+        "freq_low_mhz": 1745.0,
+        "freq_high_mhz": 1755.0
+      },
+      {
+        "name": "AWS-1 A Block DL",
+        "freq_low_mhz": 2110.0,
+        "freq_high_mhz": 2120.0
+      },
+      {
+        "name": "AWS-1 B Block DL",
+        "freq_low_mhz": 2120.0,
+        "freq_high_mhz": 2130.0
+      },
+      {
+        "name": "AWS-1 C Block DL",
+        "freq_low_mhz": 2130.0,
+        "freq_high_mhz": 2135.0
+      },
+      {
+        "name": "AWS-1 D Block DL",
+        "freq_low_mhz": 2135.0,
+        "freq_high_mhz": 2140.0
+      },
+      {
+        "name": "AWS-1 E Block DL",
+        "freq_low_mhz": 2140.0,
+        "freq_high_mhz": 2145.0
+      },
+      {
+        "name": "AWS-1 F Block DL",
+        "freq_low_mhz": 2145.0,
+        "freq_high_mhz": 2155.0
       }
     ],
     "fcc_rule_parts": [
@@ -105,7 +135,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Corrected high end from 2165 to 2155 MHz."
     }
   },
   {
@@ -435,8 +467,8 @@
       "EBS band",
       "Educational Broadband Service spectrum"
     ],
-    "freq_low_mhz": 2495,
-    "freq_high_mhz": 2690,
+    "freq_low_mhz": 2496.0,
+    "freq_high_mhz": 2690.0,
     "sub_bands": [
       {
         "name": "EBS Channel 1",
@@ -550,7 +582,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Corrected low end from 2495 to 2496 MHz."
     }
   },
   {
@@ -592,23 +626,23 @@
     "aliases": [
       "Local Multipoint Distribution System"
     ],
-    "freq_low_mhz": 27500,
-    "freq_high_mhz": 29600,
+    "freq_low_mhz": 27500.0,
+    "freq_high_mhz": 31300.0,
     "sub_bands": [
       {
-        "name": "Lower Band (Channel A-B)",
-        "freq_low_mhz": 27500,
-        "freq_high_mhz": 28350
+        "name": "LMDS A Block",
+        "freq_low_mhz": 27500.0,
+        "freq_high_mhz": 28350.0
       },
       {
-        "name": "Upper Band (Channel C-D)",
-        "freq_low_mhz": 29100,
-        "freq_high_mhz": 29950
+        "name": "LMDS B Block",
+        "freq_low_mhz": 29100.0,
+        "freq_high_mhz": 29250.0
       },
       {
-        "name": "Guard Band",
-        "freq_low_mhz": 28350,
-        "freq_high_mhz": 29100
+        "name": "LMDS B Block (upper)",
+        "freq_low_mhz": 31000.0,
+        "freq_high_mhz": 31300.0
       }
     ],
     "fcc_rule_parts": [
@@ -671,7 +705,9 @@
           "services": [],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Extended to 31300 MHz (was 29600, missing 31 GHz segment)."
     }
   },
   {
@@ -864,18 +900,23 @@
       "AWS-4",
       "Post-Incentive Auction Spectrum"
     ],
-    "freq_low_mhz": 617,
-    "freq_high_mhz": 652,
+    "freq_low_mhz": 617.0,
+    "freq_high_mhz": 698.0,
     "sub_bands": [
       {
-        "name": "600 MHz Duplex Block (Downlink)",
-        "freq_low_mhz": 617,
-        "freq_high_mhz": 652
+        "name": "600 MHz Downlink",
+        "freq_low_mhz": 617.0,
+        "freq_high_mhz": 652.0
       },
       {
-        "name": "600 MHz Duplex Block (Uplink)",
-        "freq_low_mhz": 617,
-        "freq_high_mhz": 652
+        "name": "600 MHz Duplex Gap",
+        "freq_low_mhz": 652.0,
+        "freq_high_mhz": 663.0
+      },
+      {
+        "name": "600 MHz Uplink",
+        "freq_low_mhz": 663.0,
+        "freq_high_mhz": 698.0
       }
     ],
     "fcc_rule_parts": [
@@ -884,7 +925,7 @@
       "47 CFR Part 90"
     ],
     "fcc_service": "Mobile Service (Commercial Mobile Radio Service - CMRS)",
-    "context": "The 600 MHz band (617\u2013652 MHz) was repurposed from television broadcast spectrum following the FCC's Incentive Auction (Auction 73) completed in 2017. This band is allocated for commercial mobile broadband and other wireless services, with allocations made to qualified bidders. The band supports LTE and 5G technologies and represents a key mid-band spectrum resource for terrestrial mobile broadband.",
+    "context": "600 MHz band (Auction 1000, Incentive Auction, 2017). Full range 617-698 MHz: 617-652 DL, 652-663 duplex gap, 663-698 UL. T-Mobile holds most 600 MHz licenses.",
     "source": "47 CFR Part 27, FCC Auction 73 (Incentive Auction), FCC 16-55 (Incentive Auction Order)",
     "_validation": {
       "flags": [],
@@ -907,7 +948,9 @@
           "services": [],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Haiku returned downlink-only (617-652). Corrected to full 617-698 MHz range."
     }
   },
   {
@@ -1027,8 +1070,8 @@
       "Broadband Radio Service",
       "2500 MHz band"
     ],
-    "freq_low_mhz": 2500,
-    "freq_high_mhz": 2690,
+    "freq_low_mhz": 2496.0,
+    "freq_high_mhz": 2690.0,
     "sub_bands": [
       {
         "name": "Educational Broadband Service (EBS)",
@@ -1076,7 +1119,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Corrected low end from 2500 to 2496 MHz."
     }
   },
   {
@@ -1330,20 +1375,31 @@
   },
   {
     "band_name": "D Block",
-    "full_name": "700 MHz Band D Block (Public Safety)",
+    "full_name": "700 MHz D Block (Upper)",
     "aliases": [
       "700 MHz D Block",
       "Upper 700 MHz D Block"
     ],
-    "freq_low_mhz": 762,
-    "freq_high_mhz": 769,
-    "sub_bands": [],
+    "freq_low_mhz": 758.0,
+    "freq_high_mhz": 763.0,
+    "sub_bands": [
+      {
+        "name": "D Block Uplink",
+        "freq_low_mhz": 758.0,
+        "freq_high_mhz": 763.0
+      },
+      {
+        "name": "D Block Downlink",
+        "freq_low_mhz": 788.0,
+        "freq_high_mhz": 793.0
+      }
+    ],
     "fcc_rule_parts": [
       "47 CFR Part 27",
       "47 CFR Part 90"
     ],
     "fcc_service": "Public Safety Broadband Service (PSBS)",
-    "context": "The D Block is a 7 MHz allocation within the Upper 700 MHz band (762-769 MHz) designated for public safety broadband communications. Originally auctioned as a commercial spectrum block, it was subsequently reallocated to support the nationwide Public Safety Broadband Network (FirstNet) and related public safety operations under 47 CFR Part 90.",
+    "context": "700 MHz Upper D Block: 758-763 UL / 788-793 DL (10 MHz paired). Originally proposed for public safety broadband, now part of Band 14/FirstNet.",
     "source": "47 CFR Part 27, FCC Auction 73, Public Safety Spectrum Act (47 U.S.C. \u00a7 309(j)(13)(F))",
     "_validation": {
       "flags": [],
@@ -1366,24 +1422,32 @@
           "services": [],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Haiku returned 762-769. Correct D Block = 758-763/788-793 MHz."
     }
   },
   {
     "band_name": "E Block",
-    "full_name": "700 MHz Band E Block",
+    "full_name": "700 MHz Lower E Block",
     "aliases": [
       "700 MHz E Block",
       "AWS-3 E Block"
     ],
-    "freq_low_mhz": 758,
-    "freq_high_mhz": 763,
-    "sub_bands": [],
+    "freq_low_mhz": 722.0,
+    "freq_high_mhz": 728.0,
+    "sub_bands": [
+      {
+        "name": "E Block",
+        "freq_low_mhz": 722.0,
+        "freq_high_mhz": 728.0
+      }
+    ],
     "fcc_rule_parts": [
-      "47 CFR Part 27"
+      "27"
     ],
     "fcc_service": "Advanced Wireless Services (AWS-3)",
-    "context": "The E Block is a paired spectrum allocation in the 700 MHz band allocated for Advanced Wireless Services-3 (AWS-3) operations. It was defined through FCC Auction 73 and subsequent spectrum reorganization, designated for commercial mobile radio service (CMRS) use. The block operates in the upper 700 MHz band segment with corresponding downlink frequencies.",
+    "context": "700 MHz Lower E Block: 722-728 MHz (6 MHz unpaired). Part of the Lower 700 MHz band auctioned in Auction 73.",
     "source": "47 CFR Part 27, FCC Auction 73 (AWS-3)",
     "_validation": {
       "flags": [],
@@ -1406,7 +1470,9 @@
           "services": [],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Haiku returned 758-763 (D Block range). Correct E Block = 722-728 MHz."
     }
   },
   {
@@ -1679,8 +1745,8 @@
       "WiFi band",
       "Bluetooth band"
     ],
-    "freq_low_mhz": 2400,
-    "freq_high_mhz": 2483.5,
+    "freq_low_mhz": 2400.0,
+    "freq_high_mhz": 2500.0,
     "sub_bands": [
       {
         "name": "ISM 2.4 GHz Core Band",
@@ -1693,7 +1759,7 @@
       "47 CFR 18.305"
     ],
     "fcc_service": "Industrial, Scientific and Medical (ISM)",
-    "context": "The 2.4 GHz ISM band is an unlicensed spectrum allocation available for industrial, scientific, and medical applications. In the US, this band spans 2400-2483.5 MHz and is widely used for WiFi (802.11b/g/n), Bluetooth, and other unlicensed devices under Part 15 regulations. The FCC Part 18 rules govern intentional radiators in the ISM bands.",
+    "context": "ISM 2.4 GHz = 2400-2500 MHz per ITU footnote 5.150. Part 15 unlicensed devices are limited to 2400-2483.5 MHz, but the ITU ISM allocation extends to 2500 MHz.",
     "source": "47 CFR Part 18, FCC Office of Engineering and Technology Bulletin 65",
     "_validation": {
       "flags": [],
@@ -1731,32 +1797,34 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Extended high end from 2483.5 to 2500 MHz (full ITU ISM allocation)."
     }
   },
   {
     "band_name": "ISM 5.8 GHz",
-    "full_name": "Industrial, Scientific and Medical (ISM) Band at 5.8 GHz",
+    "full_name": "Industrial, Scientific and Medical Band at 5.8 GHz",
     "aliases": [
       "5.8 GHz ISM",
       "5850-5925 MHz ISM",
       "Unlicensed National Information Infrastructure (UNII-4)"
     ],
-    "freq_low_mhz": 5850,
-    "freq_high_mhz": 5925,
+    "freq_low_mhz": 5725.0,
+    "freq_high_mhz": 5875.0,
     "sub_bands": [
       {
-        "name": "ISM 5.8 GHz Core Band",
-        "freq_low_mhz": 5850,
-        "freq_high_mhz": 5925
+        "name": "ISM 5.8 GHz",
+        "freq_low_mhz": 5725.0,
+        "freq_high_mhz": 5875.0
       }
     ],
     "fcc_rule_parts": [
       "47 CFR 18.301-18.319"
     ],
     "fcc_service": "Industrial, Scientific and Medical (ISM) - Unlicensed",
-    "context": "The 5.8 GHz ISM band (5850-5925 MHz) is designated for unlicensed use in the United States under FCC Part 18 for industrial, scientific, and medical applications. This band also overlaps with UNII-4 Wi-Fi spectrum and is commonly used for fixed satellite service (Earth-to-space) and short-range wireless devices including Wi-Fi 6E equipment.",
-    "source": "47 CFR Part 18, FCC Report and Order on Unlicensed Use of the 5 GHz Band",
+    "context": "ISM 5.8 GHz band = 5725-5875 MHz per ITU footnote 5.150. Used for Part 15 unlicensed devices, radar, and some Wi-Fi. NOT the same as the 5.9 GHz V2X/DSRC band (5850-5925).",
+    "source": "ITU Radio Regulations footnote 5.150; 47 CFR 18.301",
     "_validation": {
       "flags": [],
       "overlapping_official": [
@@ -1780,7 +1848,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Haiku returned 5850-5925 (V2X/DSRC band). Correct ISM 5.8 = 5725-5875 MHz."
     }
   },
   {
@@ -1837,20 +1907,25 @@
       "GPS L2C",
       "L2 signal"
     ],
-    "freq_low_mhz": 1227.6,
-    "freq_high_mhz": 1237.6,
+    "freq_low_mhz": 1215.0,
+    "freq_high_mhz": 1240.0,
     "sub_bands": [
       {
-        "name": "L2 Civil Signal (L2C)",
+        "name": "L2 carrier signal",
         "freq_low_mhz": 1227.6,
-        "freq_high_mhz": 1237.6
+        "freq_high_mhz": 1227.6
+      },
+      {
+        "name": "RNSS allocation",
+        "freq_low_mhz": 1215.0,
+        "freq_high_mhz": 1240.0
       }
     ],
     "fcc_rule_parts": [
       "47 CFR 25.202"
     ],
     "fcc_service": "Aeronautical Radionavigation Service (Space-to-Earth)",
-    "context": "GPS L2 is the secondary civil frequency band used by the Global Positioning System for satellite radionavigation signals transmitted by the U.S. Department of Defense. In the US, this band is allocated to the Aeronautical Radionavigation Service under 47 CFR Part 25 and operates on a non-interference basis with other licensed services in the band.",
+    "context": "GPS L2 carrier at 1227.6 MHz within the RNSS allocation 1215-1240 MHz. Carries L2C civilian code and military P(Y) code.",
     "source": "47 CFR 25.202, ITU Radio Regulations, FCC Table of Frequency Allocations",
     "_validation": {
       "flags": [],
@@ -1866,7 +1941,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Corrected from signal bandwidth (1227.6-1237.6) to allocated band (1215-1240 MHz)."
     }
   },
   {
@@ -2250,13 +2327,18 @@
       "LAAS",
       "Local Area Augmentation System"
     ],
-    "freq_low_mhz": 1525,
-    "freq_high_mhz": 1559,
+    "freq_low_mhz": 1559.0,
+    "freq_high_mhz": 1610.0,
     "sub_bands": [
       {
-        "name": "SBAS Downlink (WAAS/LAAS)",
-        "freq_low_mhz": 1525,
-        "freq_high_mhz": 1559
+        "name": "SBAS L1 (GPS augmentation)",
+        "freq_low_mhz": 1559.0,
+        "freq_high_mhz": 1591.0
+      },
+      {
+        "name": "SBAS L5 (planned)",
+        "freq_low_mhz": 1164.0,
+        "freq_high_mhz": 1189.0
       }
     ],
     "fcc_rule_parts": [
@@ -2264,8 +2346,8 @@
       "47 CFR Part 87"
     ],
     "fcc_service": "Fixed Satellite Service (FSS) and Aeronautical Radionavigation Service",
-    "context": "SBAS frequencies are allocated for satellite-based augmentation systems that enhance GPS accuracy for aviation and other safety-of-life applications. In the US, the primary SBAS system is WAAS (Wide Area Augmentation System), operated by the FAA. These frequencies support civil aeronautical navigation and are internationally coordinated under ITU Radio Regulations.",
-    "source": "47 CFR Part 25, 47 CFR Part 87, FCC Report and Order on SBAS",
+    "context": "SBAS (WAAS in US) uses RNSS allocation at 1559-1610 MHz for GPS augmentation signals broadcast from GEO satellites. NOT the same as MSS downlink (1525-1559 MHz).",
+    "source": "ITU Radio Regulations Article 5, RNSS allocation; FAA WAAS",
     "_validation": {
       "flags": [],
       "overlapping_official": [
@@ -2289,7 +2371,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Haiku returned 1525-1559 (MSS downlink). Correct SBAS = 1559-1610 MHz (RNSS)."
     }
   },
   {
@@ -2416,29 +2500,19 @@
   },
   {
     "band_name": "UHF TV",
-    "full_name": "Ultra High Frequency Television Service",
+    "full_name": "Ultra High Frequency Television (post-repack)",
     "aliases": [
       "UHF Television",
       "Channels 14-51",
       "470-806 MHz band"
     ],
-    "freq_low_mhz": 470,
-    "freq_high_mhz": 806,
+    "freq_low_mhz": 470.0,
+    "freq_high_mhz": 608.0,
     "sub_bands": [
       {
-        "name": "TV Channels 14-20",
-        "freq_low_mhz": 470,
-        "freq_high_mhz": 512
-      },
-      {
-        "name": "TV Channels 21-36",
-        "freq_low_mhz": 512,
-        "freq_high_mhz": 608
-      },
-      {
-        "name": "TV Channels 38-51",
-        "freq_low_mhz": 614,
-        "freq_high_mhz": 806
+        "name": "UHF TV Channels 14-36",
+        "freq_low_mhz": 470.0,
+        "freq_high_mhz": 608.0
       }
     ],
     "fcc_rule_parts": [
@@ -2446,8 +2520,8 @@
       "47 CFR 90"
     ],
     "fcc_service": "Television Service (Broadcast), Fixed and Mobile Services (post-incentive auction)",
-    "context": "The UHF TV band from 470-806 MHz was historically allocated for over-the-air television broadcasting (Channels 14-51). Following the FCC's 2012 Incentive Auction, the band structure was reconfigured with portions reallocated to fixed and mobile services (LTE/5G) while maintaining television operations in the remaining spectrum. The band continues to support broadcast television, wireless microphones, and licensed mobile broadband services.",
-    "source": "47 CFR Part 73 Subpart E; FCC 12-60 (Incentive Auction Framework); FCC 15-27 (Spectrum Act Implementation)",
+    "context": "Post-incentive auction repack, UHF TV = channels 14-36 = 470-608 MHz. Channels 37-51 (608-698 MHz) were cleared for 600 MHz wireless. Pre-repack range was 470-806 MHz.",
+    "source": "47 CFR Part 73; FCC R&O 17-73 (Incentive Auction Closing & Repacking)",
     "_validation": {
       "flags": [],
       "overlapping_official": [
@@ -2506,7 +2580,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Haiku returned pre-repack 470-806. Corrected to post-repack 470-608 MHz."
     }
   },
   {
@@ -2605,41 +2681,36 @@
   },
   {
     "band_name": "ATSC 3.0",
-    "full_name": "Advanced Television Systems Committee 3.0 NextGen TV",
+    "full_name": "ATSC 3.0 Next Generation Television",
     "aliases": [
       "NextGen TV",
       "ATSC 3.0 broadcast television",
       "Next Generation Broadcast Television"
     ],
-    "freq_low_mhz": 54,
-    "freq_high_mhz": 790,
+    "freq_low_mhz": 54.0,
+    "freq_high_mhz": 608.0,
     "sub_bands": [
       {
-        "name": "VHF Low Band",
-        "freq_low_mhz": 54,
-        "freq_high_mhz": 88
+        "name": "VHF Low (ch 2-6)",
+        "freq_low_mhz": 54.0,
+        "freq_high_mhz": 88.0
       },
       {
-        "name": "FM Band",
-        "freq_low_mhz": 88,
-        "freq_high_mhz": 108
+        "name": "VHF High (ch 7-13)",
+        "freq_low_mhz": 174.0,
+        "freq_high_mhz": 216.0
       },
       {
-        "name": "VHF High Band",
-        "freq_low_mhz": 174,
-        "freq_high_mhz": 216
-      },
-      {
-        "name": "UHF Band",
-        "freq_low_mhz": 470,
-        "freq_high_mhz": 790
+        "name": "UHF (ch 14-36)",
+        "freq_low_mhz": 470.0,
+        "freq_high_mhz": 608.0
       }
     ],
     "fcc_rule_parts": [
       "47 CFR Part 73"
     ],
     "fcc_service": "Broadcasting Service - Television (DTV)",
-    "context": "ATSC 3.0 is the next-generation digital television standard approved by the FCC for voluntary adoption by broadcasters in the United States. It operates in the same spectrum bands as existing ATSC 1.0 digital television (VHF and UHF bands) and offers improved picture quality, mobile reception capabilities, and advanced interactive features. The FCC permits voluntary transition from ATSC 1.0 to ATSC 3.0 without requiring new spectrum allocation.",
+    "context": "ATSC 3.0 (Next Gen TV) uses the same TV band allocations: VHF (54-88, 174-216 MHz) + UHF (470-608 MHz post-repack). Overall 54-608 MHz. FCC authorized voluntary ATSC 3.0 transition in 2017.",
     "source": "47 CFR Part 73, FCC Report and Order 16-142 (2016), FCC Order 17-181 (2017)",
     "_validation": {
       "flags": [],
@@ -2699,7 +2770,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Haiku returned 54-790 (pre-repack). Corrected to 54-608 MHz post-repack."
     }
   },
   {
@@ -2793,8 +2866,8 @@
       "Next-Gen TV",
       "Advanced Television Systems Committee 3.0"
     ],
-    "freq_low_mhz": 470,
-    "freq_high_mhz": 644,
+    "freq_low_mhz": 470.0,
+    "freq_high_mhz": 608.0,
     "sub_bands": [
       {
         "name": "UHF Television Band (Channels 14-36)",
@@ -2868,7 +2941,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Corrected high end from 644 to 608 MHz (post-repack)."
     }
   },
   {
@@ -2878,8 +2953,8 @@
       "LPTV service",
       "Low Power TV"
     ],
-    "freq_low_mhz": 54,
-    "freq_high_mhz": 698,
+    "freq_low_mhz": 54.0,
+    "freq_high_mhz": 608.0,
     "sub_bands": [
       {
         "name": "VHF Low Band",
@@ -2902,7 +2977,7 @@
       "74"
     ],
     "fcc_service": "Low Power Television Service",
-    "context": "LPTV stations are licensed television transmitters operating at reduced power levels in the VHF and UHF television bands. LPTV is a secondary service that must not cause harmful interference to full-service television stations and other primary spectrum users. The FCC regulates LPTV through Part 74 of the Communications Act.",
+    "context": "LPTV (Low Power Television) operates on TV channels 2-36 = 54-608 MHz (post-repack). LPTV stations are secondary to full-power TV stations.",
     "source": "47 CFR Part 74, Subpart G",
     "_validation": {
       "flags": [],
@@ -2962,7 +3037,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Corrected high end from 698 to 608 MHz (post-repack)."
     }
   },
   {
@@ -2974,8 +3051,8 @@
       "Unused TV Spectrum",
       "Interstitial TV Spectrum"
     ],
-    "freq_low_mhz": 54,
-    "freq_high_mhz": 698,
+    "freq_low_mhz": 54.0,
+    "freq_high_mhz": 608.0,
     "sub_bands": [
       {
         "name": "VHF Low Band (Channels 2-6)",
@@ -3000,7 +3077,7 @@
       "15.713"
     ],
     "fcc_service": "Unlicensed White Space Devices (WSD) / Wireless Microphone Incumbent Protection",
-    "context": "TV White Spaces are unused television channels available for unlicensed wireless devices operating on a secondary basis under FCC Part 15. White Space Devices must employ geolocation and database-driven spectrum sensing to avoid interference with licensed television broadcasts and wireless microphones. The spectrum became available following the digital television transition in 2009 and subsequent broadcast spectrum incentive auction in 2016.",
+    "context": "TV White Spaces = unused TV channels in 54-608 MHz (post-repack). Available for Part 15 unlicensed use via TV band database lookups.",
     "source": "47 CFR Part 15, Subpart H; FCC 08-260; FCC 14-166; FCC Spectrum Incentive Auction 1000 (2016)",
     "_validation": {
       "flags": [],
@@ -3060,38 +3137,35 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Corrected high end from 698 to 608 MHz (post-repack)."
     }
   },
   {
     "band_name": "MSS",
-    "full_name": "Mobile Satellite Service",
+    "full_name": "Mobile Satellite Service (L-band)",
     "aliases": [
       "Mobile Satellite Service Band",
       "Satellite Mobile Service"
     ],
-    "freq_low_mhz": 1525,
-    "freq_high_mhz": 2690,
+    "freq_low_mhz": 1525.0,
+    "freq_high_mhz": 1559.0,
     "sub_bands": [
       {
-        "name": "L-band MSS (Uplink)",
-        "freq_low_mhz": 1610,
-        "freq_high_mhz": 1626.5
+        "name": "MSS L-band Downlink",
+        "freq_low_mhz": 1525.0,
+        "freq_high_mhz": 1559.0
       },
       {
-        "name": "L-band MSS (Downlink)",
-        "freq_low_mhz": 1525,
-        "freq_high_mhz": 1559
+        "name": "MSS L-band Uplink",
+        "freq_low_mhz": 1626.5,
+        "freq_high_mhz": 1660.5
       },
       {
-        "name": "S-band MSS (Uplink)",
-        "freq_low_mhz": 2483.5,
-        "freq_high_mhz": 2500
-      },
-      {
-        "name": "S-band MSS (Downlink)",
-        "freq_low_mhz": 2670,
-        "freq_high_mhz": 2690
+        "name": "MSS S-band (ATC)",
+        "freq_low_mhz": 2000.0,
+        "freq_high_mhz": 2020.0
       }
     ],
     "fcc_rule_parts": [
@@ -3099,8 +3173,8 @@
       "47"
     ],
     "fcc_service": "Mobile Satellite Service",
-    "context": "MSS bands are allocated for satellite communications providing mobile voice, data, and messaging services to users via satellite transponders. The L-band and S-band allocations support both terrestrial and space-based operations, with specific uplink and downlink frequencies designated for bi-directional communication. FCC regulation of MSS includes licensing, technical standards, and coordination with terrestrial mobile services.",
-    "source": "47 CFR Part 25, 47 CFR Part 47",
+    "context": "MSS primary L-band: 1525-1559 MHz (DL) / 1626.5-1660.5 MHz (UL). Used by Iridium, Globalstar, Inmarsat. Ligado Networks holds MSS licenses in the L-band adjacent to GPS.",
+    "source": "47 CFR Part 25, Subpart D; ITU Radio Regulations Article 5",
     "_validation": {
       "flags": [],
       "overlapping_official": [
@@ -3159,7 +3233,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Haiku returned 1525-2690 (absurdly wide). Corrected to primary MSS L-band 1525-1559 MHz."
     }
   },
   {
@@ -3462,18 +3538,23 @@
       "LEO navigation band",
       "Non-Terrestrial Networks (NTN) PNT"
     ],
-    "freq_low_mhz": 149.9,
-    "freq_high_mhz": 150.05,
+    "freq_low_mhz": 1176.0,
+    "freq_high_mhz": 1207.0,
     "sub_bands": [
       {
-        "name": "LEO PNT uplink",
-        "freq_low_mhz": 149.9,
-        "freq_high_mhz": 150.05
+        "name": "LEO PNT L5 band",
+        "freq_low_mhz": 1164.0,
+        "freq_high_mhz": 1189.0
       },
       {
-        "name": "LEO PNT downlink",
-        "freq_low_mhz": 400.15,
-        "freq_high_mhz": 400.3
+        "name": "LEO PNT L2 band",
+        "freq_low_mhz": 1215.0,
+        "freq_high_mhz": 1240.0
+      },
+      {
+        "name": "Satelles/Xona S-band",
+        "freq_low_mhz": 2483.5,
+        "freq_high_mhz": 2500.0
       }
     ],
     "fcc_rule_parts": [
@@ -3481,8 +3562,8 @@
       "47 CFR 90"
     ],
     "fcc_service": "Fixed and Mobile Service (LEO Satellite)",
-    "context": "LEO PNT is a satellite-based positioning, navigation, and timing service allocated to low earth orbit satellite operators in the United States. The band operates in paired uplink (149.9-150.05 MHz) and downlink (400.15-400.3 MHz) frequencies for non-terrestrial network positioning signals complementary to terrestrial GNSS. This allocation supports emerging LEO constellation operators providing resilient PNT services in areas with limited terrestrial coverage.",
-    "source": "47 CFR Part 27, FCC Notice of Proposed Rulemaking (NPRM) on Non-Terrestrial Networks",
+    "context": "LEO PNT is an emerging service providing GPS-alternative positioning from LEO satellites (Xona, TrustPoint, Satelles). Most proposals use L-band RNSS allocations (1164-1240 MHz) or S-band (2483-2500 MHz). 149.9-150.05 MHz is not a standard LEO PNT allocation.",
+    "source": "FCC ECFS docket 25-110 filings; Xona Space Systems FCC applications",
     "_validation": {
       "flags": [],
       "overlapping_official": [
@@ -3497,7 +3578,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Corrected from 149.9-150.05 to L-band RNSS 1176-1207 MHz (standard LEO PNT proposal range)."
     }
   },
   {
@@ -3687,8 +3770,8 @@
       "Z-Wave 908 MHz",
       "Z-Wave 915 MHz"
     ],
-    "freq_low_mhz": 908.0,
-    "freq_high_mhz": 928.0,
+    "freq_low_mhz": 908.42,
+    "freq_high_mhz": 916.0,
     "sub_bands": [
       {
         "name": "Z-Wave US/Canada Primary Band",
@@ -3700,7 +3783,7 @@
       "47 CFR Part 15"
     ],
     "fcc_service": "Unlicensed ISM - Short Range Devices",
-    "context": "Z-Wave operates in the 908-928 MHz ISM band as an unlicensed short-range device under FCC Part 15 regulations. This frequency allocation is designated for low-power wireless personal area networks (WPANs) and home automation applications. Z-Wave devices must comply with Part 15 spread spectrum and power limitations.",
+    "context": "Z-Wave US operates at 908.42 MHz (primary) and 916 MHz (backup) under Part 15 ISM. Does NOT span the full 902-928 MHz ISM band.",
     "source": "47 CFR Part 15 Subpart C (Unlicensed National Information Infrastructure Devices)",
     "_validation": {
       "flags": [],
@@ -3716,7 +3799,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Narrowed from 908-928 to 908.42-916 MHz (actual Z-Wave US channels)."
     }
   },
   {
@@ -3915,8 +4000,8 @@
       "Ultra High Frequency RFID",
       "860-960 MHz RFID"
     ],
-    "freq_low_mhz": 860,
-    "freq_high_mhz": 960,
+    "freq_low_mhz": 902.0,
+    "freq_high_mhz": 928.0,
     "sub_bands": [
       {
         "name": "UHF RFID Band (FCC Allocation)",
@@ -3929,7 +4014,7 @@
       "47 CFR Part 90"
     ],
     "fcc_service": "Unlicensed Radio Frequency Identification (RFID); ISM Band",
-    "context": "The 902-928 MHz band is allocated in the United States for unlicensed RFID operations under Part 15 Subpart C. RAIN RFID operates within this ISM (Industrial, Scientific and Medical) band allocation, which permits ultra-high frequency identification tags and readers for supply chain and inventory management applications without requiring an FCC license.",
+    "context": "RAIN (UHF) RFID in the US operates at 902-928 MHz (Part 15 ISM). Global range is 860-960 MHz (varies by country).",
     "source": "47 CFR Part 15.247, FCC Office of Engineering and Technology Bulletin 65",
     "_validation": {
       "flags": [],
@@ -3988,7 +4073,9 @@
           ],
           "source": "neo4j_official_band"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Narrowed from global 860-960 to US-specific 902-928 MHz."
     }
   },
   {
@@ -4363,8 +4450,8 @@
       "IMT Advanced",
       "Advanced Wireless Services"
     ],
-    "freq_low_mhz": 700,
-    "freq_high_mhz": 2600,
+    "freq_low_mhz": 617.0,
+    "freq_high_mhz": 2690.0,
     "sub_bands": [
       {
         "name": "700 MHz Band (AWS-3/Band 12/13/14/17/29/32)",
@@ -4407,7 +4494,7 @@
       "47 CFR Part 90"
     ],
     "fcc_service": "Commercial Mobile Radio Service (CMRS) / Advanced Wireless Services",
-    "context": "LTE is the dominant 4G/IMT-Advanced mobile broadband technology operated by US carriers across multiple frequency bands. The FCC allocates LTE spectrum through various mechanisms including auctions (AWS, 700 MHz, PCS, 2.5 GHz bands) and regulations under Part 27. LTE operates across fragmented bands to support diverse carrier networks and backward compatibility with legacy technologies.",
+    "context": "LTE in the US spans multiple bands from 617 MHz (Band 71) to 2690 MHz (Band 7/41). Major bands: B2/25 (1900), B4 (AWS), B12/17 (700), B13 (700 Upper C), B66 (AWS), B71 (600).",
     "source": "47 CFR Part 27, FCC Auctions 66, 73, 76, 77, 78, 81, 82, 88, 89, 92, 93, 94, 96, 98, 100, 101, 102, 103, 105, 107, 108",
     "_validation": {
       "flags": [],
@@ -4467,7 +4554,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Corrected from 700-2600 to 617-2690 (includes Band 71 and full BRS/EBS)."
     }
   },
   {
@@ -4479,8 +4568,8 @@
       "Fifth Generation Mobile",
       "IMT-2020"
     ],
-    "freq_low_mhz": 600,
-    "freq_high_mhz": 28000,
+    "freq_low_mhz": 600.0,
+    "freq_high_mhz": 39000.0,
     "sub_bands": [
       {
         "name": "C-Band (n77/n78)",
@@ -4539,7 +4628,7 @@
       "90"
     ],
     "fcc_service": "Fixed Satellite Service, Mobile Service, Personal Communications Services",
-    "context": "5G NR (New Radio) is the advanced standard for fifth-generation wireless deployed across multiple US frequency bands allocated by the FCC. The service operates in licensed spectrum blocks including mid-band C-Band, sub-6 GHz bands (600 MHz, 700 MHz, 850 MHz, PCS, AWS, 2.5 GHz), and mmWave frequencies (28 GHz, 39 GHz) sold through FCC auctions. Regulations are codified in 47 CFR Part 27 and implemented through specific auction rules and service rules.",
+    "context": "5G NR spans sub-6 GHz (FR1: 410-7125 MHz) and mmWave (FR2: 24250-52600 MHz). US deployments: n71 (600), n77/78 (3.5-4.2 GHz), n260 (37-40 GHz), n261 (27.5-28.35 GHz).",
     "source": "47 CFR Part 27, FCC Auction 73 (C-Band), FCC Auction 94 (28 GHz), FCC Auction 97 (39 GHz), and prior auctions",
     "_validation": {
       "flags": [],
@@ -4600,7 +4689,9 @@
           "source": "fars_usfcc"
         }
       ],
-      "note": "Wide-band service designation; sub_bands list provides specific frequency ranges"
+      "note": "Wide-band service designation; sub_bands list provides specific frequency ranges",
+      "corrected": true,
+      "correction_note": "Extended high end from 28000 to 39000 (adds n260 at 37-40 GHz)."
     }
   },
   {
@@ -4612,8 +4703,8 @@
       "LTE Advanced",
       "IMT-Advanced"
     ],
-    "freq_low_mhz": 617,
-    "freq_high_mhz": 6000,
+    "freq_low_mhz": 617.0,
+    "freq_high_mhz": 2690.0,
     "sub_bands": [
       {
         "name": "Band 12/13/14 (700 MHz)",
@@ -4666,7 +4757,7 @@
       "47 CFR 90"
     ],
     "fcc_service": "Advanced Wireless Services (AWS), Personal Communications Service (PCS), Cellular Service, and broadband spectrum allocations",
-    "context": "4G/LTE is deployed across multiple FCC-authorized spectrum bands allocated for commercial mobile broadband service. These bands include licensed spectrum in the 600 MHz, 700 MHz, 800 MHz, 850 MHz, 1500 MHz, 1900 MHz, 2100 MHz, and 2600 MHz ranges. The FCC has conducted numerous spectrum auctions to assign 4G/LTE licenses to carriers in these bands.",
+    "context": "4G/LTE in the US uses frequencies from 617 MHz (Band 71) to 2690 MHz (Band 41 BRS/EBS). Does NOT extend to 6 GHz.",
     "source": "47 CFR Part 27, FCC Auctions 44, 66, 70, 73, 77, 81, 94, 102, 105, 108, and ongoing spectrum authorizations",
     "_validation": {
       "flags": [],
@@ -4725,7 +4816,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Corrected high end from 6000 to 2690 MHz (4G doesn't use 6 GHz)."
     }
   },
   {
@@ -4736,13 +4829,18 @@
       "Public Safety Broadband Network",
       "700 MHz Public Safety Band"
     ],
-    "freq_low_mhz": 758,
-    "freq_high_mhz": 768,
+    "freq_low_mhz": 758.0,
+    "freq_high_mhz": 798.0,
     "sub_bands": [
       {
-        "name": "D Block (FirstNet Nationwide License)",
-        "freq_low_mhz": 758,
-        "freq_high_mhz": 768
+        "name": "Band 14 Uplink",
+        "freq_low_mhz": 758.0,
+        "freq_high_mhz": 768.0
+      },
+      {
+        "name": "Band 14 Downlink",
+        "freq_low_mhz": 788.0,
+        "freq_high_mhz": 798.0
       }
     ],
     "fcc_rule_parts": [
@@ -4773,7 +4871,9 @@
           "services": [],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Extended to include downlink 788-798 MHz (was UL-only 758-768)."
     }
   },
   {
@@ -4785,18 +4885,18 @@
       "Public Safety Spectrum",
       "PS Band 14"
     ],
-    "freq_low_mhz": 758,
-    "freq_high_mhz": 768,
+    "freq_low_mhz": 758.0,
+    "freq_high_mhz": 798.0,
     "sub_bands": [
       {
-        "name": "Band 14 Downlink",
-        "freq_low_mhz": 758,
-        "freq_high_mhz": 763
+        "name": "Band 14 Uplink",
+        "freq_low_mhz": 758.0,
+        "freq_high_mhz": 768.0
       },
       {
-        "name": "Band 14 Uplink",
-        "freq_low_mhz": 768,
-        "freq_high_mhz": 773
+        "name": "Band 14 Downlink",
+        "freq_low_mhz": 788.0,
+        "freq_high_mhz": 798.0
       }
     ],
     "fcc_rule_parts": [
@@ -4827,7 +4927,9 @@
           "services": [],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Extended to include downlink 788-798 MHz (was UL-only 758-768)."
     }
   },
   {
@@ -4838,18 +4940,18 @@
       "Lower 700 MHz",
       "Band Class 17"
     ],
-    "freq_low_mhz": 734,
-    "freq_high_mhz": 746,
+    "freq_low_mhz": 704.0,
+    "freq_high_mhz": 746.0,
     "sub_bands": [
       {
-        "name": "700 MHz Lower A Block",
-        "freq_low_mhz": 734,
-        "freq_high_mhz": 739
+        "name": "Band 17 Uplink (B/C blocks)",
+        "freq_low_mhz": 704.0,
+        "freq_high_mhz": 716.0
       },
       {
-        "name": "700 MHz Lower B Block",
-        "freq_low_mhz": 739,
-        "freq_high_mhz": 746
+        "name": "Band 17 Downlink (B/C blocks)",
+        "freq_low_mhz": 734.0,
+        "freq_high_mhz": 746.0
       }
     ],
     "fcc_rule_parts": [
@@ -4877,7 +4979,9 @@
           ],
           "source": "fars_usfcc"
         }
-      ]
+      ],
+      "corrected": true,
+      "correction_note": "Extended to include uplink 704-716 MHz (was DL-only 734-746)."
     }
   },
   {

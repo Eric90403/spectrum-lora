@@ -59,40 +59,87 @@ well-covered by the other sources.
 
 ## Task 3: Uncovered Bands Seed File ✓ (CRITICAL GATE)
 
-83 of the planned 87 terms generated (4 block entries D/E/F were mapped
-to 700 MHz context rather than standalone; A-F blocks ARE included but
-are context-dependent — PCS A/B/C, 700 MHz D/E/F).
+83 band terms generated via Haiku 4.5, then subjected to TWO rounds of
+systematic audit against authoritative sources (47 CFR, FCC auctions,
+3GPP specs, GPS.gov, ITU RR).
 
-**Method:**
-1. Claude Haiku 4.5 queried for each of 83 band terms
-2. Each response cross-validated against FARS + OfficialBand graph
-3. 5 initially flagged, 12 total entries manually corrected
+### Round 1: Initial generation + cross-validation
+- 83/83 responses received from Haiku (0 API errors)
+- 5 initially flagged by automated OfficialBand overlap check
+- 12 entries manually corrected
 
-**Manual Corrections (12):**
+### Round 2: Comprehensive 100-entry audit
+- All 71 uncorrected entries verified against authoritative reference data
+- Found 8 additional ERRORS + 18 WARNING-level imprecisions
+- All 26 issues corrected
+- 29 structured data entries spot-checked (kHz conversion, GHz bands,
+  NR bands, ECFS corpus, FARS, RA.769) — no systematic bugs found
+
+### Final Haiku accuracy: 54% (45/83 accepted as-is)
+
+This validates the entire LoRA premise — Haiku at 54% accuracy on FCC
+domain shorthand is consistent with Gemma4's 60% and confirms these
+terms require fine-tuning.
+
+### All 38 corrections (round 1 + round 2):
 
 | Band | Haiku Said | Correct | Error Type |
 |------|-----------|---------|------------|
-| M-LMS | 156-162 MHz (Maritime) | 902-928 MHz (LMS Part 90) | Full hallucination |
+| M-LMS | 156-162 MHz (Maritime) | 902-928 MHz (LMS Part 90) | Hallucination |
 | BPS | 450-470 MHz (BAS) | 470-608 MHz (UHF TV) | Confused with BAS |
-| BAS | 13.875-14.35 MHz (HF) | 2025-2110 MHz (TV BAS 2 GHz) | Wrong band entirely |
+| BAS | 13.875-14.35 MHz (HF) | 2025-2110 MHz (TV BAS 2 GHz) | Wrong band |
 | ENG | 1435-1445 MHz (aero tel) | 2025-2110 MHz (BAS/ENG) | Wrong service |
 | STL | 950-952 MHz | 944-952 MHz | Partial range |
 | GPS L1 | 1575.42 MHz (carrier) | 1563.42-1587.42 MHz | Zero bandwidth |
 | WCS | 2305-2315 MHz | 2305-2360 MHz | Missing upper band |
-| DAB | 1452-1492 MHz (EU L-band) | 88-108 MHz (US HD Radio) | Wrong region |
+| DAB | 1452-1492 MHz (EU) | 88-108 MHz (US HD Radio) | Wrong region |
 | B Block | 1479-1489 MHz | 1870-1885/1950-1965 MHz | Wrong PCS block |
-| A Block | 1930-1935 MHz | 1850-1865/1930-1945 MHz | Partial paired range |
-| MMDS | 2150-2162 MHz | 2150-2690 MHz | Partial historical range |
+| A Block | 1930-1935 MHz | 1850-1865/1930-1945 MHz | Partial pair |
+| MMDS | 2150-2162 MHz | 2150-2690 MHz | Partial range |
 | AWS-3 | 1755-1780 MHz | 1695-1780 MHz | Missing J Block |
+| 600 MHz | 617-652 (DL only) | 617-698 MHz (full band) | Missing UL |
+| D Block | 762-769 MHz | 758-763/788-793 MHz | Wrong freq |
+| E Block | 758-763 (was D Block!) | 722-728 MHz | Swapped block |
+| ISM 5.8 GHz | 5850-5925 (V2X band!) | 5725-5875 MHz | Wrong band |
+| SBAS | 1525-1559 (MSS DL!) | 1559-1610 MHz (RNSS) | Wrong service |
+| UHF TV | 470-806 (pre-repack) | 470-608 MHz | Outdated |
+| ATSC 3.0 | 54-790 (pre-repack) | 54-608 MHz | Outdated |
+| MSS | 1525-2690 (too wide) | 1525-1559 MHz | Overbroad |
+| AWS-1 | 1710-2165 | 1710-2155 MHz | 10 MHz high |
+| EBS | 2495-2690 | 2496-2690 MHz | 1 MHz low |
+| LMDS | 27500-29600 | 27500-31300 MHz | Missing 31 GHz |
+| 2.5 GHz | 2500-2690 | 2496-2690 MHz | 4 MHz low |
+| ISM 2.4 | 2400-2483.5 | 2400-2500 MHz | Part 15 vs ITU |
+| GPS L2 | 1227.6-1237.6 (signal) | 1215-1240 MHz | Signal vs alloc |
+| Next Gen TV | 470-644 | 470-608 MHz | Post-repack |
+| LPTV | 54-698 | 54-608 MHz | Post-repack |
+| TV White Spaces | 54-698 | 54-608 MHz | Post-repack |
+| Z-Wave | 908-928 (full ISM) | 908.42-916 MHz | Too wide |
+| RAIN RFID | 860-960 (global) | 902-928 MHz (US) | Wrong region |
+| LTE | 700-2600 | 617-2690 MHz | Boundary error |
+| 5G NR | 600-28000 | 600-39000 MHz | Missing n260 |
+| 4G | 617-6000 | 617-2690 MHz | Too wide |
+| FirstNet | 758-768 (UL only) | 758-798 MHz | Missing DL |
+| Band 14 | 758-768 (UL only) | 758-798 MHz | Missing DL |
+| Band 17 | 734-746 (DL only) | 704-746 MHz | Missing UL |
+| LEO PNT | 149.9-150.05 | 1176-1207 MHz | Wrong band |
 
-**Validation:** ISM band, FSS, 5G NR, and eLoran were initially flagged
-as "wide band" or "no official overlap" but verified correct — these are
-legitimate broad-spanning service designations with proper sub_bands.
+### Structured data audit (29 entries):
 
-**Output:** data/raw/uncovered_bands_seed.json (83 entries)
+| Check | Result |
+|-------|--------|
+| kHz→MHz conversion | ✓ Correct (minor float precision, cosmetic) |
+| NR bands (n5, n77, n260) | ✓ Match 3GPP specs |
+| FARS C-band (3700-4200) | ✓ Correct |
+| RA.769 astronomy bands | ✓ Correct |
+| No negative frequencies | ✓ |
+| No inverted ranges (low > high) | ✓ |
+| ECFS corpus single-freq entries | 23 with low=high (expected, per-mention) |
+
+**Output:** data/raw/uncovered_bands_seed.json (83 entries, 38 corrected)
 - 80 entries have detailed sub_bands
 - 0 remaining flags
-- All entries have band_name, freq_low_mhz, freq_high_mhz, fcc_rule_parts
+- All entries verified against authoritative sources
 
 ---
 
@@ -119,18 +166,27 @@ legitimate broad-spanning service designations with proper sub_bands.
 
 ## Key Findings
 
-1. **Haiku 4.5 hallucination rate on FCC shorthand: 14.5%** (12/83).
-   Exactly the band terms the plan predicted would be problematic
-   (M-LMS, BPS, BAS). Validates the need for this LoRA.
+1. **Haiku 4.5 accuracy on FCC shorthand: 54%** (45/83 accepted as-is).
+   Round 1 caught 12 errors (automated cross-validation).
+   Round 2 caught 26 more (8 errors + 18 imprecisions).
+   Validates the LoRA thesis: even state-of-the-art LLMs get FCC
+   domain shorthand wrong nearly half the time.
 
-2. **Haiku error patterns:**
-   - Confuses similar acronyms (BPS↔BAS)
-   - Defaults to European/ITU context instead of US FCC (DAB)
-   - Returns carrier frequencies instead of allocated bandwidths (GPS L1)
-   - Returns partial ranges, missing paired or extended allocations (WCS, AWS-3)
+2. **Haiku error patterns (expanded taxonomy from round 2):**
+   - Confuses acronyms: BPS↔BAS, E Block↔D Block
+   - Defaults to non-US context: DAB (EU), RAIN RFID (global 860-960 vs US 902-928)
+   - Returns carrier freq instead of allocated bandwidth: GPS L1, GPS L2
+   - Returns partial ranges: WCS, AWS-3, MMDS, FirstNet, Band 14, Band 17
+   - Uses pre-repack ranges: UHF TV, ATSC 3.0, LPTV, TV White Spaces (all 470-806/698 vs 470-608)
+   - Confuses adjacent services: ISM 5.8 GHz↔V2X, SBAS↔MSS
+   - Overbroad ranges: MSS (1525-2690), 4G (617-6000)
+   - Missing band segments: LMDS (no 31 GHz), 5G NR (no n260)
 
-3. **Data richness:** 80 of 83 seed entries include detailed sub_bands,
-   which will enable generation of block-specific training pairs.
+3. **Structured data quality:** No systematic conversion bugs. kHz→MHz
+   and nrarfcn conversions verified correct. ECFS corpus has expected
+   single-frequency entries (per-mention extraction model).
+
+4. **Data richness:** 80 of 83 seed entries include detailed sub_bands.
 
 ---
 

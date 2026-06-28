@@ -1,0 +1,13 @@
+{
+  "total": 83,
+  "successful": 83,
+  "errors": [],
+  "flagged_count": 5,
+  "flagged_bands": [
+    "ISM band",
+    "GPS L1",
+    "eLoran",
+    "FSS",
+    "5G NR"
+  ]
+}

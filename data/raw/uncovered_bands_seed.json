@@ -5,7 +5,7 @@
     "aliases": [
       "AWS",
       "1.7/2.1 GHz band",
-      "PCS Extension Band"
+      "Advanced Wireless Services"
     ],
     "freq_low_mhz": 1710.0,
     "freq_high_mhz": 2155.0,
@@ -137,7 +137,7 @@
         }
       ],
       "corrected": true,
-      "correction_note": "Corrected high end from 2165 to 2155 MHz."
+      "correction_note": "Corrected high end from 2165 to 2155 MHz. Removed \"PCS Extension Band\" alias \u2014 AWS (Part 27, Auction 66 2006) is a distinct service from PCS (Part 24, 1850-1990 MHz)."
     }
   },
   {

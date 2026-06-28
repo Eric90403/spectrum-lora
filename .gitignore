@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+dist/
+build/
+results/
+checkpoints/
+wandb/
+*.safetensors
+*.bin
+*.pt
+raw_sources/
+data/generated/
+.venv/

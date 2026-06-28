@@ -1,0 +1,1575 @@
+<?xml version="1.0"?>
+<DIV5 N="24" TYPE="PART" VOLUME="2" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24&amp;quot;}">
+<HEAD>PART 24&#x2014;PERSONAL COMMUNICATIONS SERVICES
+</HEAD>
+<AUTH>
+<HED>Authority:</HED><PSPACE>47 U.S.C. 154, 301, 302, 303, 309 and 332.
+</PSPACE></AUTH>
+<SOURCE>
+<HED>Source:</HED><PSPACE>58 FR 59183, Nov. 8, 1993, unless otherwise noted. Redesignated at 59 FR 18499, Apr. 19, 1994.
+</PSPACE></SOURCE>
+<DIV6 N="A" TYPE="SUBPART" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subpart-A&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart A&amp;quot;}">
+<HEAD>Subpart A&#x2014;General Information</HEAD>
+<DIV8 N="24.1" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.1&quot;,&quot;citation&quot;:&quot;47 CFR 24.1&quot;}">
+<HEAD>&#xA7; 24.1 Basis and purpose.</HEAD>
+<P>This section contains the statutory basis for this part of the rules and provides the purpose for which this part is issued.</P>
+<P>(a) <I>Basis.</I> The rules for the personal communications services (PCS) in this part are promulgated under the provisions of the Communications Act of 1934, as amended, that vests authority in the Federal Communications Commission to regulate radio transmission and to issue licenses for radio stations.</P>
+<P>(b) <I>Purpose.</I> This part states the conditions under which portions of the radio spectrum are made available and licensed for PCS.</P>
+<P>(c) <I>Scope.</I> The rules in this part apply only to stations authorized under this part. Rules in subparts D and E apply only to stations authorized under those subparts.</P>
+<CITA TYPE="N">[58 FR 59183, Nov. 8, 1993. Redesignated at 59 FR 18499, Apr. 19, 1994, and amended at 59 FR 32854, June 24, 1994]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.2" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.2&quot;,&quot;citation&quot;:&quot;47 CFR 24.2&quot;}">
+<HEAD>&#xA7; 24.2 Other applicable rule parts.</HEAD>
+<P>Other FCC rule parts applicable to licensees in the personal communications services include the following:</P>
+<P>(a) <I>Part 0.</I> This part describes the Commission's organization and delegations of authority. Part 0 of this chapter also lists available Commission publications, standards and procedures for access to Commission records, and location of Commission Field Offices.</P>
+<P>(b) <I>Part 1.</I> This part includes rules of practice and procedure for license applications, adjudicatory proceedings, procedures for reconsideration and review of the Commission's actions; provisions concerning violation notices and forfeiture proceedings; and the environmental requirements that, together with the procedures specified in &#xA7; 17.4(c) of this chapter, if applicable, must be complied with prior to the initiation of construction. Subpart F includes the rules for the Wireless Telecommunications Services and the procedures for filing electronically via the ULS.</P>
+<P>(c) <I>Part 2.</I> This part contains the Table of Frequency Allocations and special requirements in international regulations, recommendations, agreements, and treaties. This part also contains standards and procedures concerning the marketing and importation of radio frequency devices, and for obtaining equipment authorization.</P>
+<P>(d) <I>Part 5.</I> This part contains rules prescribing the manner in which parts of the radio frequency spectrum may be made available for experimentation.</P>
+<P>(e) <I>Part 15.</I> This part contains rules setting out the regulations under which an intentional, unintentional, or incidental radiator may be operated without an individual license. It also contains the technical specifications, administrative requirements and other conditions relating to the marketing of part 15 devices. Unlicensed PCS devices operate under subpart D of part 15.</P>
+<P>(f) <I>Part 17.</I> This part contains requirements for the construction, marking and lighting of antenna towers, and the environmental notification process that must be completed before filing certain antenna structure registration applications.</P>
+<P>(g) Part 20 of this chapter governs commercial mobile radio services.</P>
+<P>(h) <I>Part 21.</I> This part contains rules concerning multipoint distribution service and multichannel multipoint distribution service.</P>
+<P>(i) <I>Part 68.</I> This part contains technical standards for connection of terminal equipment to the telephone network.</P>
+<P>(j) <I>Part 101.</I> This part contains rules concerning common carrier and private services relating to fixed point-to-point and point-to-multipoint microwave systems.</P>
+<CITA TYPE="N">[58 FR 59183, Nov. 8, 1993. Redesignated and amended at 59 FR 18499, Apr. 19, 1994, as amended at 63 FR 68952, Dec. 14, 1998; 65 FR 38325, June 20, 2000; 77 FR 3954, Jan. 26, 2012]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.3" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.3&quot;,&quot;citation&quot;:&quot;47 CFR 24.3&quot;}">
+<HEAD>&#xA7; 24.3 Permissible communications.</HEAD>
+<P>PCS licensees may provide any mobile communications service on their assigned spectrum. Fixed services may be provided on a co-primary basis with mobile operations. Broadcasting as defined in the Communications Act is prohibited.</P>
+<CITA TYPE="N">[61 FR 45356, Aug. 29, 1996]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.5" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.5&quot;,&quot;citation&quot;:&quot;47 CFR 24.5&quot;}">
+<HEAD>&#xA7; 24.5 Terms and definitions.</HEAD>
+<P><I>Assigned Frequency.</I> The center of the frequency band assigned to a station.</P>
+<P><I>Authorized Bandwidth.</I> The maximum width of the band of frequencies permitted to be used by a station. This is normally considered to be the necessary or occupied bandwidth, whichever is greater.</P>
+<P><I>Average Terrain.</I> The average elevation of terrain between 3 and 16 kilometers from the antenna site.</P>
+<P><I>Base Station.</I> A land station in the land mobile service.</P>
+<P><I>Broadband PCS.</I> PCS services operating in the 1850-1890 MHz, 1930-1970 MHz, 2130-2150 MHz, and 2180-2200 MHz bands.</P>
+<P><I>Effective Radiated Power</I> (e.r.p.) (<I>in a given direction</I>). The product of the power supplied to the antenna and its gain relative to a half-wave dipole in a given direction.</P>
+<P><I>Equivalent Isotropically Radiated Power (e.i.r.p.).</I> The product of the power supplied to the antenna and the antenna gain in a given direction relative to an isotropic antenna.</P>
+<P><I>Fixed Service.</I> A radiocommunication service between specified fixed points.</P>
+<P><I>Fixed Station.</I> A station in the fixed service.</P>
+<P><I>Land Mobile Service.</I> A mobile service between base stations and land mobile stations, or between land mobile stations.</P>
+<P><I>Land Mobile Station.</I> A mobile station in the land mobile service capable of surface movement within the geographic limits of a country or continent.</P>
+<P><I>Land Station.</I> A station in the mobile service not intended to be used while in motion.</P>
+<P><I>Mobile Service.</I> A radiocommunication service between mobile and land stations, or between mobile stations.</P>
+<P><I>Mobile Station.</I> A station in the mobile service intended to be used while in motion or during halts at unspecified points.</P>
+<P><I>Narrowband PCS.</I> PCS services operating in the 901-902 MHz, 930-931 MHz, and 940-941 MHz bands.</P>
+<P><I>National Geodetic Reference System (NGRS):</I> The name given to all geodetic control data contained in the National Geodetic Survey (NGS) data base. (Source: National Geodetic Survey, U.S. Department of Commerce)</P>
+<P><I>PCS Relocator.</I> A PCS entity that pays to relocate a fixed microwave link from its existing 2 GHz facility to other media or other fixed channels.</P>
+<P><I>Personal Communications Services (PCS).</I> Radio communications that encompass mobile and ancillary fixed communication that provide services to individuals and businesses and can be integrated with a variety of competing networks.</P>
+<P><I>Universal Licensing System.</I> The Universal Licensing System (ULS) is the consolidated database, application filing system, and processing system for all Wireless Radio Services. ULS supports electronic filing of all applications and related documents by applicants and licensees in the Wireless Radio Services, and provides public access to licensing information.</P>
+<P><I>UTAM.</I> The Unlicensed PCS Ad Hoc Committee for 2 GHz Microwave Transition and Management, which coordinates relocation in the 1910-1930 MHz band.</P>
+<P><I>Voluntarily Relocating Microwave Incumbent</I> A microwave incumbent that voluntarily relocates its licensed facilities to other media or fixed channels.</P>
+<CITA TYPE="N">[58 FR 59183, Nov. 8, 1993. Redesignated at 59 FR 18499, Apr. 19, 1994, and amended at 61 FR 29691, June 12, 1996; 62 FR 12757, Mar. 18, 1997; 63 FR 68952, Dec. 14, 1998]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.9" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.9&quot;,&quot;citation&quot;:&quot;47 CFR 24.9&quot;}">
+<HEAD>&#xA7; 24.9 Operation of certificated signal boosters.</HEAD>
+<P>Individuals and non-individuals may operate certificated Consumer Signal Boosters on frequencies regulated under this part provided that such operation complies with all applicable rules under this part and &#xA7; 20.21 of this chapter. Failure to comply with all applicable rules voids the authority to operate a signal booster.</P>
+<CITA TYPE="N">[78 FR 21564, Apr. 11, 2013]
+</CITA>
+</DIV8>
+
+</DIV6>
+<DIV6 N="B" TYPE="SUBPART" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subpart-B&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart B&amp;quot;}">
+<HEAD>Subpart B&#x2014;Applications and Licenses</HEAD>
+<DIV7 N="ECFR934da24edaae15e" TYPE="SUBJGRP" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subject-group-ECFR934da24edaae15e&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart B - General Filing Requirements&amp;quot;}">
+<HEAD>General Filing Requirements</HEAD>
+<DIV8 N="24.10" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.10&quot;,&quot;citation&quot;:&quot;47 CFR 24.10&quot;}">
+<HEAD>&#xA7; 24.10 Scope.</HEAD>
+<P>This subpart contains some of the procedures and requirements for filing applications for licenses in the personal communications services. One also should consult subparts F and G of this part. Other Commission rule parts of importance that may be referred to with respect to licensing and operation of radio services governed under this part include 47 CFR parts 0, 1, 2, 5, 15, 17 and 20.</P>
+<CITA TYPE="N">[59 FR 32854, June 24, 1994]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.11" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.11&quot;,&quot;citation&quot;:&quot;47 CFR 24.11&quot;}">
+<HEAD>&#xA7; 24.11 Initial authorization.</HEAD>
+<P>(a) An applicant must file a single application for an initial authorization for all markets won and frequency blocks desired.</P>
+<P>(b) Blanket licenses are granted for each market and frequency block. Applications for individual sites are not required and will not be accepted.</P>
+<CITA TYPE="N">[59 FR 32854, June 24, 1994, as amended at 63 FR 68952, Dec. 14, 1998]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.12" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.12&quot;,&quot;citation&quot;:&quot;47 CFR 24.12&quot;}">
+<HEAD>&#xA7; 24.12 Eligibility.</HEAD>
+<P>Any entity, other than those precluded by section 310 of the Communications Act of 1934, as amended, 47 U.S.C. 310, is eligible to hold a license under this part.</P>
+<CITA TYPE="N">[70 FR 61059, Oct. 20, 2005]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.15" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.15&quot;,&quot;citation&quot;:&quot;47 CFR 24.15&quot;}">
+<HEAD>&#xA7; 24.15 License period.</HEAD>
+<P>Licenses for service areas will be granted for ten year terms from the date of original issuance or renewal.</P>
+</DIV8>
+
+</DIV7>
+</DIV6>
+<DIV6 N="C" TYPE="SUBPART" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subpart-C&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart C&amp;quot;}">
+<HEAD>Subpart C&#x2014;Technical Standards</HEAD>
+<DIV8 N="24.50" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.50&quot;,&quot;citation&quot;:&quot;47 CFR 24.50&quot;}">
+<HEAD>&#xA7; 24.50 Scope.</HEAD>
+<P>This subpart sets forth the technical requirements for use of the spectrum and equipment in the personal communications services.</P>
+</DIV8>
+
+<DIV8 N="24.51" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.51&quot;,&quot;citation&quot;:&quot;47 CFR 24.51&quot;}">
+<HEAD>&#xA7; 24.51 Equipment authorization.</HEAD>
+<P>(a) Each transmitter utilized for operation under this part and each transmitter marketed, as set forth in &#xA7; 2.803 of this chapter, must be of a type that has been authorized by the Commission under its certification procedure for use under this part.</P>
+<P>(b) Any manufacturer of radio transmitting equipment to be used in these services may request equipment authorization following the procedures set forth in subpart J of part 2 of this chapter. Equipment authorization for an individual transmitter may be requested by an applicant for a station authorization by following the procedures set forth in part 2 of this chapter.</P>
+<CITA TYPE="N">[58 FR 59183, Nov. 8, 1993. Redesignated at 59 FR 18499, Apr. 19, 1994, as amended at 63 FR 36604, July 7, 1998; 85 FR 18150, Apr. 1, 2020]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.52" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.52&quot;,&quot;citation&quot;:&quot;47 CFR 24.52&quot;}">
+<HEAD>&#xA7; 24.52 RF exposure.</HEAD>
+<P>Licensees and manufacturers shall ensure compliance with the Commission's radio frequency exposure requirements in &#xA7;&#xA7; 1.1307(b), 2.1091, and 2.1093 of this chapter, as appropriate. Applications for equipment authorization of mobile or portable devices operating under this section must contain a statement confirming compliance with these requirements. Technical information showing the basis for this statement must be submitted to the Commission upon request.</P>
+<CITA TYPE="N">[85 FR 18150, Apr. 1, 2020]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.53" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.53&quot;,&quot;citation&quot;:&quot;47 CFR 24.53&quot;}">
+<HEAD>&#xA7; 24.53 Calculation of height above average terrain (HAAT).</HEAD>
+<P>(a) HAAT is determined by subtracting average terrain elevation from antenna height above mean sea level.</P>
+<P>(b) Average terrain elevation shall be calculated using elevation data from a 30 arc second or better Digital Elevation Models (DEMs). DEM data is available from United States Geological Survey (USGS). The data file shall be identified. If 30 arc second data is used, the elevation data must be processed for intermediate points using interpolation techniques; otherwise, the nearest point may be used. If DEM data is not available, elevation data from the Defense Mapping Agency's Digital Chart of the World (DCW) may be used.</P>
+<P>(c) Radial average terrain elevation is calculated as the average of the elevation along a straight line path from 3 to 16 kilometers extending radially from the antenna site. At least 50 evenly spaced data points for each radial shall be used in the computation.</P>
+<P>(d) Average terrain elevation is the average of the eight radial average terrain elevations (for the eight cardinal radials).</P>
+<P>(e) The position location of the antenna site shall be determined to an accuracy of no less than &#xB1;5 meters in both the horizontal (latitude and longitude) and vertical (ground elevation) dimensions with respect to the National Geodetic Reference System.</P>
+<CITA TYPE="N">[58 FR 59183, Nov. 8, 1993; 59 FR 15269, Mar. 31, 1994]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.55" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.55&quot;,&quot;citation&quot;:&quot;47 CFR 24.55&quot;}">
+<HEAD>&#xA7; 24.55 Antenna structures; air navigation safety.</HEAD>
+<P>Licensees that own their antenna structures must not allow these antenna structures to become a hazard to air navigation. In general, antenna structure owners are responsible for registering antenna structures with the FCC if required by part 17 of this chapter, and for installing and maintaining any required marking and lighting. However, in the event of default of this responsibility by an antenna structure owner, each FCC permittee or licensee authorized to use an affected antenna structure will be held responsible by the FCC for ensuring that the antenna structure continues to meet the requirements of part 17 of this chapter. <I>See</I> &#xA7; 17.6 of this chapter.</P>
+<P>(a) <I>Marking and lighting.</I> Antenna structures must be marked, lighted and maintained in accordance with part 17 of this chapter and all applicable rules and requirements of the Federal Aviation Administration.</P>
+<P>(b) <I>Maintenance contracts.</I> Antenna structure owners (or licensees and permittees, in the event of default by an antenna structure owner) may enter into contracts with other entities to monitor and carry out necessary maintenance of antenna structures. Antenna structure owners (or licensees and permittees, in the event of default by an antenna structure owner) that make such contractual arrangements continue to be responsible for the maintenance of antenna structures in regard to air navigation safety.</P>
+<CITA TYPE="N">[61 FR 4366, Feb. 6, 1996]
+</CITA>
+</DIV8>
+
+</DIV6>
+<DIV6 N="D" TYPE="SUBPART" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subpart-D&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart D&amp;quot;}">
+<HEAD>Subpart D&#x2014;Narrowband PCS</HEAD>
+<DIV8 N="24.100" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.100&quot;,&quot;citation&quot;:&quot;47 CFR 24.100&quot;}">
+<HEAD>&#xA7; 24.100 Scope.</HEAD>
+<P>This subpart sets out the regulations governing the licensing and operations of personal communications services authorized in the 901-902, 930-931, and 940-941 MHz bands (900 MHz band).</P>
+</DIV8>
+
+<DIV8 N="24.101" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.101&quot;,&quot;citation&quot;:&quot;47 CFR 24.101&quot;}">
+<HEAD>&#xA7; 24.101 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.102" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.102&quot;,&quot;citation&quot;:&quot;47 CFR 24.102&quot;}">
+<HEAD>&#xA7; 24.102 Service areas.</HEAD>
+<P>Narrowband PCS service areas are nationwide, regional, and Major Trading Areas (MTAs), as defined in this section. MTAs are based on the Rand McNally 1992 Commercial Atlas &amp; Marketing Guide, 123rd Edition, at pages 38-39 (MTA Map). Rand McNally organizes the 50 States and the District of Columbia into 47 MTAs. The MTA Map is available on the FCC's website at <I>www.fcc.gov/auctions</I> through the &#x201C;Maps&#x201D; submenu.</P>
+<P>(a) The nationwide service area consists of the fifty states, the District of Columbia, American Samoa, Guam, Northern Mariana Islands, Puerto Rico, and United States Virgin Islands.</P>
+<P>(b) The regional service areas are defined as follows:</P>
+<P>(1) Region 1 (Northeast): The Northeast Region consists of the following MTAs: Boston-Providence, Buffalo-Rochester, New York, Philadelphia, and Pittsburgh.</P>
+<P>(2) Region 2 (South): The South Region consists of the following MTAs: Atlanta, Charlotte-Greensboro-Greenville-Raleigh, Jacksonville, Knoxville, Louisville-Lexington-Evansville, Nashville, Miami-Fort Lauderdale, Richmond-Norfolk, Tampa-St. Petersburg-Orlando, and Washington-Baltimore; and, Puerto Rico and United States Virgin Islands.</P>
+<P>(3) Region 3 (Midwest): The Midwest Region consists of the following MTAs: Chicago, Cincinnati-Dayton, Cleveland, Columbus, Des Moines-Quad Cities, Detroit, Indianapolis, Milwaukee, Minneapolis-St. Paul, and Omaha.</P>
+<P>(4) Region 4 (Central): The Central Region consists of the following MTAs: Birmingham, Dallas-Fort Worth, Denver, El Paso-Albuquerque, Houston, Kansas City, Little Rock, Memphis-Jackson, New Orleans-Baton Rouge, Oklahoma City, San Antonio, St. Louis, Tulsa, and Wichita.</P>
+<P>(5) Region 5 (West): The West Region consists of the following MTAs: Honolulu, Los Angeles-San Diego, Phoenix, Portland, Salt Lake City, San Francisco-Oakland-San Jose, Seattle (including Alaska), and Spokane-Billings; and, American Samoa, Guam, and the Northern Mariana Islands.</P>
+<P>(c) The MTA service areas are based on the Rand McNally <I>1992 Commercial Atlas &amp; Marketing Guide,</I> 123rd Edition, at pages 38-39, with the following exceptions and additions:</P>
+<P>(1) Alaska is separated from the Seattle MTA and is licensed separately.</P>
+<P>(2) Guam and the Northern Mariana Islands are licensed as a single MTA-like area.</P>
+<P>(3) Puerto Rico and the United States Virgin Islands are licensed as a single MTA-like area.</P>
+<P>(4) American Samoa is licensed as a single MTA-like area.</P>
+<CITA TYPE="N">[59 FR 14118, Mar. 25, 1994, as amended at 59 FR 46199, Sept. 7, 1994; 65 FR 35852, June 6, 2000; 85 FR 64407, Oct. 13, 2020]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.103" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.103&quot;,&quot;citation&quot;:&quot;47 CFR 24.103&quot;}">
+<HEAD>&#xA7; 24.103 Construction requirements.</HEAD>
+<P>(a) Nationwide narrowband PCS licensees shall construct base stations that provide coverage to a composite area of 750,000 square kilometers or serve 37.5 percent of the U.S. population within five years of initial license grant date; and, shall construct base stations that provide coverage to a composite area of 1,500,000 square kilometers or serve 75 percent of the U.S. population within ten years of initial license grant date. Licensees may, in the alternative, provide substantial service to the licensed area as provided in paragraph (d) of this section.</P>
+<P>(b) Regional narrowband PCS licensees shall construct base stations that provide coverage to a composite area of 150,000 square kilometers or serve 37.5 percent of the population of the service area within five years of initial license grant date; and, shall construct base stations that provide coverage to a composite area of 300,000 square kilometers or serve 75 percent of the service area population within ten years of initial license grant date. Licensees may, in the alternative, provide substantial service to the licensed area as provided in paragraph (d) of this section.</P>
+<P>(c) MTA narrowband PCS licensees shall construct base stations that provide coverage to a composite area of 75,000 square kilometers or 25 percent of the geographic area, or serve 37.5 percent of the population of the service area within five years of initial license grant date; and, shall construct base stations that provide coverage to a composite area of 150,000 square kilometers or 50 percent of the geographic area, or serve 75 percent of the population of the service area within ten years of initial license grant date. Licensees may, in the alternative, provide substantial service to the licensed area as provided in paragraph (d) of this section.</P>
+<P>(d) As an alternative to the requirements of paragraphs (a), (b), and (c) of this section, narrowband PCS licensees may demonstrate that, no later than ten years after the initial grant of their license, they provide substantial service to their licensed area. Licensees choosing this option must notify the FCC by filing FCC Form 601, no later than 15 days after the end of the five year period following the initial grant of their license, that they plan to satisfy the alternative requirement to provide substantial service. &#x201C;Substantial service&#x201D; is defined as service that is sound, favorable, and substantially above a level of mediocre service that would barely warrant renewal.</P>
+<P>(e) In demonstrating compliance with the construction requirements set forth in this section, licensees must base their calculations on signal field strengths that ensure reliable service for the technology utilized. Licensees may determine the population of geographic areas included within their service contours using either the 1990 census or the 2000 census, but not both.</P>
+<P>(1) For the purpose of this section, the service radius of a base station may be calculated using the following formula:</P>
+<FP-2>d<E T="52">km</E> = 2.53 &#xD7; h<E T="52">m</E>0.34 &#xD7; p
+<SU>0.17</SU>
+</FP-2>
+<EXTRACT>
+<FP-2>where d<E T="52">km</E> is the radial distance in kilometers,
+</FP-2>
+<FP-2>h<E T="52">m</E> is the antenna HAAT of the base station in meters, and
+</FP-2>
+<FP-2>p is the e.r.p. of the base station in watts.</FP-2></EXTRACT>
+<P>(2) Alternatively, licensees may use any service radius contour formula developed or generally used by industry, provided that such formula is based on the technical characteristics of their system.</P>
+<P>(f) Upon meeting the five and ten year benchmarks in paragraphs (a), (b), and (c) of this section, or upon meeting the substantial service alternative in paragraph (d), licensees shall notify the Commission by filing FCC Form 601 and including a map and other supporting documentation that demonstrate the required geographic area coverage, population coverage, or substantial service to the licensed area. The notification must be filed with the Commission within 15 days of the expiration of the relevant period.</P>
+<P>(g) If the sale of a license is approved, the new licensee is held to the original build-out requirement.</P>
+<P>(h) Failure by a licensee to meet the above construction requirements shall result in forfeiture of the license and ineligibility to regain it.</P>
+<CITA TYPE="N">[59 FR 14118, Mar. 25, 1994, as amended at 65 FR 35852, June 6, 2000]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.104" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.104&quot;,&quot;citation&quot;:&quot;47 CFR 24.104&quot;}">
+<HEAD>&#xA7; 24.104 Partitioning and disaggregation.</HEAD>
+<P>Nationwide, regional, and MTA licensees may apply to partition their authorized geographic service area or disaggregate their authorized spectrum at any time following grant of their geographic area authorizations.</P>
+<P>(a) <I>Application required.</I> Parties seeking approval for partitioning and/or disaggregation shall apply for partial assignment of a license pursuant to &#xA7; 1.948 of this chapter.</P>
+<P>(b) <I>Partitioning.</I> In the case of partitioning, applicants and licensees must file FCC Form 603 pursuant to &#xA7; 1.948 of this chapter and describe the partitioned service area on a schedule to the application. The partitioned service area shall be defined by up to 120 sets of geographic coordinates at points at every 3 degrees azimuth from a point within the partitioned service area along the partitioned service area boundary unless either an FCC-recognized service area is used (<I>e.g.</I>, MEA or EA) or county lines are followed. The geographical coordinates must be specified in degrees, minutes, and seconds to the nearest second latitude and longitude, and must be based upon the 1983 North American Datum (NAD83). In the case where FCC-recognized service areas or county lines are used, applicants need only list the specific area(s) through use of FCC designations or county names that constitute the partitioned area.</P>
+<P>(c) <I>Disaggregation.</I> Spectrum may be disaggregated in any amount.</P>
+<P>(d) <I>Combined partitioning and disaggregation.</I> Licensees may apply for partial assignment of authorizations that propose combinations of partitioning and disaggregation.</P>
+<P>(e) <I>License term.</I> The license term for a partitioned license area and for disaggregated spectrum shall be the remainder of the original licensee's license term as provided for in &#xA7; 1.955 of this chapter.</P>
+<CITA TYPE="N">[65 FR 35853, June 6, 2000, as amended at 82 FR 41547, Sept. 1, 2017]
+</CITA>
+<EFFDNOT>
+<HED>Effective Date Note:</HED><PSPACE>At 65 FR 35853, June 6, 2000, &#xA7; 24.104 was added. This section contains information collection and recordkeeping requirements and will not become effective until approval has been given by the Office of Management and Budget.</PSPACE></EFFDNOT>
+</DIV8>
+
+<DIV8 N="24.129" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.129&quot;,&quot;citation&quot;:&quot;47 CFR 24.129&quot;}">
+<HEAD>&#xA7; 24.129 Frequencies.</HEAD>
+<P>The following frequencies are available for narrowband PCS:</P>
+<P>(a) Eighteen frequencies are available for assignment on a nationwide basis as follows:</P>
+<P>(1) Seven 50 kHz channels paired with 50 kHz channels:</P>
+<EXTRACT>
+<FP-1>Channel 1: 940.00-940.05 and 901.00-901.05 MHz;
+</FP-1>
+<FP-1>Channel 2: 940.05-940.10 and 901.05-901.10 MHz;
+</FP-1>
+<FP-1>Channel 3: 940.10-940.15 and 901.10-901.15 MHz;
+</FP-1>
+<FP-1>Channel 4: 940.15-940.20 and 901.15-901.20 MHz;
+</FP-1>
+<FP-1>Channel 5: 940.20-940.25 and 901.20-901.25 MHz;
+</FP-1>
+<FP-1>Channel 19: 930.50-930.55 and 901.30-901.35 MHz; and
+</FP-1>
+<FP-1>Channel 20: 930.75-930.80 and 901.90-901.95 MHz.</FP-1></EXTRACT>
+<P>(2) Three 50 kHz channels paired with 12.5 kHz channels:</P>
+<EXTRACT>
+<FP-1>Channel 6: 930.40-930.45 and 901.7500-901.7625 MHz;
+</FP-1>
+<FP-1>Channel 7: 930.45-930.50 and 901.7625-901.7750 MHz; and
+</FP-1>
+<FP-1>Channel 8: 940.75-940.80 and 901.7750-901.7875 MHz;</FP-1></EXTRACT>
+<P>(3) Two 50 kHz unpaired channels:</P>
+<EXTRACT>
+<FP-1>Channel 9: RESERVED;
+</FP-1>
+<FP-1>Channel 10: 940.80-940.85 MHz; and
+</FP-1>
+<FP-1>Channel 11: 940.85-940.90 MHz.</FP-1></EXTRACT>
+<P>(4) One 100 kHz unpaired channel:</P>
+<EXTRACT>
+<FP-1>Channel 18: 940.65-940.75 MHz.</FP-1></EXTRACT>
+<P>(5) Two 150 kHz channels paired with 50 kHz channels:</P>
+<EXTRACT>
+<FP-1>Channel 21: 930.00-930.15 and 901.50-901.55 MHz; and
+</FP-1>
+<FP-1>Channel 22: 930.15-930.30 and 901.60-901.65 MHz.</FP-1></EXTRACT>
+<P>(6) Three 100 kHz channels paired with 50 kHz channels:</P>
+<EXTRACT>
+<FP-1>Channel 23: 940.55-940.65 and 901.45-901.50 MHz;
+</FP-1>
+<FP-1>Channel 24: 940.30-940.40 and 901.55-901.60 MHz; and
+</FP-1>
+<FP-1>Channel 25: 940.45-940.55 and 901.85-901.90 MHz.</FP-1></EXTRACT>
+<P>(b) Five frequencies are available for assignment on a regional basis as follows:</P>
+<P>(1) One 50 kHz channel paired with 50 kHz channel:</P>
+<EXTRACT>
+<FP-1>Channel 12: 940.25-940.30 and 901.25-901.30 MHz.
+</FP-1>
+<FP-1>Channel 13: RESERVED.</FP-1></EXTRACT>
+<P>(2) Four 50 kHz channels paired with 12.5 kHz channels:</P>
+<EXTRACT>
+<FP-1>Channel 14: 930.55-930.60 and 901.7875-901.8000 MHz;
+</FP-1>
+<FP-1>Channel 15: 930.60-930.65 and 901.8000-901.8125 MHz;
+</FP-1>
+<FP-1>Channel 16: 930.65-930.70 and 901.8125-901.8250 MHz; and
+</FP-1>
+<FP-1>Channel 17: 930.70-930.75 and 901.8250-901.8375 MHz.</FP-1></EXTRACT>
+<P>(c) Seven frequencies are available for assignment on an MTA basis as follows:</P>
+<P>(1) Three 50 kHz unpaired channels:</P>
+<EXTRACT>
+<FP-1>Channel 26: 901.35-901.40 MHz;
+</FP-1>
+<FP-1>Channel 27: 901.40-901.45 MHz; and
+</FP-1>
+<FP-1>Channel 28: 940.40-940.45 MHz.</FP-1></EXTRACT>
+<P>(2) One 50 kHz channel paired with 50 kHz channel:</P>
+<EXTRACT>
+<FP-1>Channel 29: 930.80-930.85 and 901.95-902.00 MHz.</FP-1></EXTRACT>
+<P>(3) One 100 kHz channel paired with 50 kHz channel:</P>
+<EXTRACT>
+<FP-1>Channel 30: 930.30-930.40 and 901.65-901.70 MHz.</FP-1></EXTRACT>
+<P>(4) One 150 kHz channel paired with 50 kHz channel:</P>
+<EXTRACT>
+<FP-1>Channel 31: 930.85-931.00 and 901.7-901.75 MHz.</FP-1></EXTRACT>
+<P>(5) One 100 kHz channel paired with 12.5 kHz channel:</P>
+<EXTRACT>
+<FP-1>Channel 32: 940.90-941 and 901.8375-901.85 MHz.</FP-1></EXTRACT>
+<NOTE>
+<HED>Note to &#xA7; 24.129:</HED>
+<P>Operations in markets or portions of markets which border other countries, such as Canada and Mexico, will be subject to on-going coordination arrangements with neighboring countries.</P></NOTE>
+<CITA TYPE="N">[66 FR 29920, June 4, 2001]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.130" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.130&quot;,&quot;citation&quot;:&quot;47 CFR 24.130&quot;}">
+<HEAD>&#xA7; 24.130 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.131" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.131&quot;,&quot;citation&quot;:&quot;47 CFR 24.131&quot;}">
+<HEAD>&#xA7; 24.131 Authorized bandwidth.</HEAD>
+<P>The authorized bandwidth of narrowband PCS channels will be 10 kHz for 12.5 kHz channels and 45 kHz for 50 kHz channels. For aggregated adjacent channels, a maximum authorized bandwidth of 5 kHz less than the total aggregated channel width is permitted.</P>
+</DIV8>
+
+<DIV8 N="24.132" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.132&quot;,&quot;citation&quot;:&quot;47 CFR 24.132&quot;}">
+<HEAD>&#xA7; 24.132 Power and antenna height limits.</HEAD>
+<P>(a) Stations transmitting in the 901-902 MHz band are limited to 7 watts e.r.p.</P>
+<P>(b) Mobile stations transmitting in the 930-931 MHz and 940-941 MHz bands are limited to 7 watts e.r.p.</P>
+<P>(c) Base stations transmitting in the 930-931 MHz and 940-941 MHz bands are limited to 3500 watts e.r.p. per authorized channel and are unlimited in antenna height except as provided in paragraph (d) of this section.</P>
+<P>(d)(1) MTA and regional base stations located between 200 kilometers (124 miles) and 80 kilometers (50 miles) from their licensed service area border are limited to the power levels in the following table:</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<THEAD>
+<TR>
+<TH class="center border-top-single border-bottom-single border-right-single">Antenna HAAT in meters (feet) (see &#xA7; 24.53 for HAAT HAAT calculation method)</TH>
+<TH class="center border-top-single border-bottom-single">Effective radiated power (e.r.p.) (watts)</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="left border-right-single">183 (600) and below</TD>
+<TD class="left">3500</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">183 (600) to 208 (682)</TD>
+<TD class="left">3500 to 2584</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">208 (682) to 236 (775)</TD>
+<TD class="left">2584 to 1883</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">236 (775) to 268 (880)</TD>
+<TD class="left">1883 to 1372</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">268 (880) to 305 (1000)</TD>
+<TD class="left">1372 to 1000</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">305 (1000) to 346 (1137)</TD>
+<TD class="left">1000 to 729</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">346 (1137) to 394 (1292)</TD>
+<TD class="left">729 to 531</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">394 (1292) to 447 (1468)</TD>
+<TD class="left">531 to 387</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">447 (1468) to 508 (1668)</TD>
+<TD class="left">387 to 282</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">508 (1668) to 578 (1895)</TD>
+<TD class="left">282 to 206</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">578 (1895) to 656 (2154)</TD>
+<TD class="left">206 to 150</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">656 (2154) to 746 (2447)</TD>
+<TD class="left">150 to 109</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">746 (2447) to 848 (2781)</TD>
+<TD class="left">109 to 80</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">848 (2781) to 963 (3160)</TD>
+<TD class="left">80 to 58</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">963 (3160) to 1094 (3590)</TD>
+<TD class="left">58 to 42</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">1094 (3590) to 1244 (4080)</TD>
+<TD class="left">42 to 31</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">1244 (4080) to 1413 (4636)</TD>
+<TD class="left">31 to 22</TD>
+</TR>
+<TR>
+<TD class="left border-bottom-single border-right-single">Above 1413 (4636)</TD>
+<TD class="left border-bottom-single">16</TD>
+</TR>
+</TBODY>
+</TABLE>
+</DIV></DIV>
+<P>(2) For heights between the values listed in the table, linear interpolation shall be used to determine maximum e.r.p.</P>
+<P>(e) MTA and regional base stations located less than 80 kilometers (50 miles) from the licensed service area border must limit their effective radiated power in accordance with the following formula:</P>
+<FP-2>PW = 0.0175 &#xD7; dkm* * 6.6666 &#xD7; x hm* * &#x2212; 3.1997
+</FP-2>
+<EXTRACT>
+<FP-2>PW is effective radiated power in watts
+</FP-2>
+<FP-2>dkm is distance in kilometers
+</FP-2>
+<FP-2>hm is antenna HAAT in meters; see &#xA7; 24.53 for HAAT calculation method</FP-2></EXTRACT>
+<P>(f) All power levels specified in this section are expressed in terms of the maximum power, averaged over a 100 millisecond interval, when measured with instrumentation calibrated in terms of an rms-equivalent voltage with a resolution bandwidth equal to or greater than the authorized bandwidth.</P>
+<P>(g) Additionally, PCS stations will be subject to any power limits imposed by international agreements.</P>
+<CITA TYPE="N">[58 FR 59183, Nov. 8, 1993; 59 FR 15269, Mar. 31, 1994, as amended at 62 FR 27511, May 20, 1997; 65 FR 35853, June 6, 2000]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.133" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.133&quot;,&quot;citation&quot;:&quot;47 CFR 24.133&quot;}">
+<HEAD>&#xA7; 24.133 Emission limits.</HEAD>
+<P>(a) The power of any emission shall be attenuated below the transmitter power (P), as measured in accordance with &#xA7; 24.132(f), in accordance with the following schedule:</P>
+<P>(1) For transmitters authorized a bandwidth greater than 10 kHz:</P>
+<P>(i) On any frequency outside the authorized bandwidth and removed from the edge of the authorized bandwidth by a displacement frequency (f<E T="52">d</E> in kHz) of up to and including 40 kHz: at least 116 Log<E T="52">10</E> ((f<E T="52">d</E> + 10)/6.1) decibels or 50 plus 10 Log<E T="52">10</E> (P) decibels or 70 decibels, whichever is the lesser attenuation;</P>
+<P>(ii) On any frequency outside the authorized bandwidth and removed from the edge of the authorized bandwidth by a displacement frequency (f<E T="52">d</E> in kHz) of more than 40 kHz: at least 43 + 10 Log<E T="52">10</E> (P) decibels or 80 decibels, whichever is the lesser attenuation.</P>
+<P>(2) For transmitters authorized a bandwidth of 10 kHz:</P>
+<P>(i) On any frequency outside the authorized bandwidth and removed from the edge of the authorized bandwidth by a displacement frequency (f<E T="52">d</E> in kHz) of up to and including 20 kHz: at least 116 &#xD7; Log<E T="52">10</E> ((f<E T="52">d</E> + 5)/3.05) decibels or 50 + 10 &#xD7; Log<E T="52">10</E> (P) decibels or 70 decibels, whichever is the lesser attenuation;</P>
+<P>(ii) On any frequency outside the authorized bandwidth and removed from the edge of the authorized bandwidth by a displacement frequency (f<E T="52">d</E> in kHz) of more than 20 kHz: at least 43 + 10 Log <E T="52">10</E> (P) decibels or 80 decibels, whichever is the lesser attenuation.</P>
+<P>(b) The measurements of emission power can be expressed in peak or average values provided they are expressed in the same parameters as the transmitter power.</P>
+<P>(c) When an emission outside of the authorized bandwidth causes harmful interference, the Commission may, at its discretion, require greater attenuation than specified in this section.</P>
+<P>(d) The following minimum spectrum analyzer resolution bandwidth settings will be used: 300 Hz when showing compliance with paragraphs (a)(1)(i) and (a)(2)(i) of this section; and 30 kHz when showing compliance with paragraphs (a)(1)(ii) and (a)(2)(ii) of this section.</P>
+<CITA TYPE="N">[58 FR 59183, Nov. 8, 1993. Redesignated at 59 FR 18499, Apr. 19, 1994, as amended at 59 FR 14119, Mar. 25, 1994; 66 FR 10968, Feb. 21, 2001]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.134" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.134&quot;,&quot;citation&quot;:&quot;47 CFR 24.134&quot;}">
+<HEAD>&#xA7; 24.134 Co-channel separation criteria.</HEAD>
+<P>The minimum co-channel separation distance between base stations in different service areas is 113 kilometers (70 miles). A co-channel separation distance is not required for the base stations of the same licensee or when the affected parties have agreed to other co-channel separation distances.</P>
+</DIV8>
+
+<DIV8 N="24.135" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.135&quot;,&quot;citation&quot;:&quot;47 CFR 24.135&quot;}">
+<HEAD>&#xA7; 24.135 Frequency stability.</HEAD>
+<P>(a) The frequency stability of the transmitter shall be maintained within &#xB1;0.0001 percent (&#xB1;1 ppm) of the center frequency over a temperature variation of &#x2212;30 &#xB0;Celsius to + 50 &#xB0;Celsius at normal supply voltage, and over a variation in the primary supply voltage of 85 percent to 115 percent of the rated supply voltage at a temperature of 20 &#xB0;Celsius.</P>
+<P>(b) For battery operated equipment, the equipment tests shall be performed using a new battery without any further requirement to vary supply voltage.</P>
+<P>(c) It is acceptable for a transmitter to meet this frequency stability requirement over a narrower temperature range provided the transmitter ceases to function before it exceeds these frequency stability limits.</P>
+</DIV8>
+
+</DIV6>
+<DIV6 N="E" TYPE="SUBPART" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subpart-E&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart E&amp;quot;}">
+<HEAD>Subpart E&#x2014;Broadband PCS</HEAD>
+<SOURCE>
+<HED>Source:</HED><PSPACE>59 FR 32854, June 24, 1994, unless otherwise noted.
+</PSPACE></SOURCE>
+<DIV8 N="24.200" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.200&quot;,&quot;citation&quot;:&quot;47 CFR 24.200&quot;}">
+<HEAD>&#xA7; 24.200 Scope.</HEAD>
+<P>This subpart sets out the regulations governing the licensing and operations of personal communications services authorized in the 1850-1910 and 1930-1990 MHz bands.</P>
+</DIV8>
+
+<DIV8 N="24.202" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.202&quot;,&quot;citation&quot;:&quot;47 CFR 24.202&quot;}">
+<HEAD>&#xA7; 24.202 Service areas.</HEAD>
+<P>Broadband PCS service areas are Major Trading Areas (MTAs) and Basic Trading Areas (BTAs) as defined in this section. MTAs and BTAs are based on the Rand McNally 1992 Commercial Atlas &amp; Marketing Guide, 123rd Edition, at pages 38-39 (&#x201C;BTA/MTA Map&#x201D;). Rand McNally organizes the 50 states and the District of Columbia into 47 MTAs and 487 BTAs. The BTA/MTA Map is available is available on the FCC's website at <I>www.fcc.gov/auctions</I> through the &#x201C;Maps&#x201D; submenu.</P>
+<P>(a) The MTA service areas are based on the Rand McNally <I>1992 Commercial Atlas &amp; Marketing Guide</I>, 123rd Edition, at pages 38-39, with the following exceptions and additions:</P>
+<P>(1) Alaska is separated from the Seattle MTA and is licensed separately.</P>
+<P>(2) Guam and the Northern Mariana Islands are licensed as a single MTA-like area.</P>
+<P>(3) Puerto Rico and the United States Virgin Islands are licensed as a single MTA-like area.</P>
+<P>(4) American Samoa is licensed as a single MTA-like area.</P>
+<P>(b) The BTA service areas are based on the Rand McNally <I>1992 Commercial Atlas &amp; Marketing Guide</I>, 123rd Edition, at pages 38-39, with the following additions licensed separately as BTA-like areas: American Samoa; Guam; Northern Mariana Islands; Mayag&#xFC;ez/Aguadilla-Ponce, Puerto Rico; San Juan, Puerto Rico; and the United States Virgin Islands. The Mayag&#xFC;ez/Aguadilla-Ponce BTA-like service area consists of the following municipios: Adjuntas, Aguada, Aguadilla, A&#xF1;asco, Arroyo, Cabo Rojo, Coamo, Gu&#xE1;nica, Guayama, Guayanilla, Hormigueros, Isabela, Jayuya, Juana D&#xED;az, Lajas, Las Mar&#xED;as, Mayag&#xFC;ez, Maricao, Maunabo, Moca, Patillas, Pe&#xF1;uelas, Ponce, Quebradillas, Rinc&#xF3;n, Sabana Grande, Salinas, San Germ&#xE1;n, Santa Isabel, Villalba, and Yauco. The San Juan BTA-like service area consists of all other municipios in Puerto Rico.</P>
+<CITA TYPE="N">[59 FR 32854, June 24, 1994; 59 FR 40835, Aug. 10, 1994; 63 FR 68952, Dec. 14, 1998; 65 FR 53636, Sept. 5, 2000; 85 FR 64407, Oct. 13, 2020]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.203" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.203&quot;,&quot;citation&quot;:&quot;47 CFR 24.203&quot;}">
+<HEAD>&#xA7; 24.203 Construction requirements.</HEAD>
+<P>(a) Licensees of 30 MHz blocks must serve with a signal level sufficient to provide adequate service to at least one-third of the population in their licensed area within five years of being licensed and two-thirds of the population in their licensed area within ten years of being licensed. Licensees may, in the alternative, provide substantial service to their licensed area within the appropriate five- and ten-year benchmarks. Licensees may choose to define population using the 1990 census or the 2000 census. Failure by any licensee to meet these requirements will result in forfeiture or non-renewal of the license and the licensee will be ineligible to regain it.</P>
+<P>(b) Licensees of 10 MHz blocks except for the 1910-1915 MHz and 1990-1995 MHz, including 10 MHz C block licenses reconfigured pursuant to Amendment of the Commission's Rules Regarding Installment Payment Financing for Personal Communications Services (PCS) Licensees, WT Docket No. 97-82, Sixth Report and Order, FCC 00-313, and 15 MHz blocks resulting from the disaggregation option as provided in the Commission's Rules Regarding Installment Payment Financing for Personal Communications Services (PCS) Licensees, Second Report and Order and Further Notice of Proposed Rule Making, WT Docket 97-82, 12 FCC Rcd 16436 (1997), as modified by Order on Reconsideration of the Second Report and Order, WT Docket 97-82, 13 FCC Rcd 8345 (1998), must serve with a signal level sufficient to provide adequate service to at least one-quarter of the population in their licensed area within five years of being licensed, or make a showing of substantial service in their licensed area within five years of being licensed. Population is defined as the 1990 population census. Licensees may elect to use the 2000 population census to determine the five-year construction requirement. Failure by any licensee to meet these requirements will result in forfeiture of the license and the licensee will be ineligible to regain it.</P>
+<P>(c) Licensees must file maps and other supporting documents showing compliance with the respective construction requirements within the appropriate five- and ten-year benchmarks of the date of their initial licenses.</P>
+<P>(d) Licensees in the paired 1910-1915 MHz and 1990-1995 MHz bands must make a showing of &#x201C;substantial service&#x201D; in their license area within ten years of the date of initial license issuance or renewal. &#x201C;Substantial service&#x201D; is defined as service which is sound, favorable, and substantially above a level of mediocre service which just might minimally warrant renewal. Failure by any licensee to meet this requirement will result in forfeiture of the license and the licensee will be ineligible to regain it.</P>
+<CITA TYPE="N">[58 FR 59183, Nov. 8, 1993, as amended at 64 FR 26890, May 18, 1999; 65 FR 53636, Sept. 5, 2000; 69 FR 67835, Nov. 22, 2004; 69 FR 75171, Dec. 15, 2004]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.229" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.229&quot;,&quot;citation&quot;:&quot;47 CFR 24.229&quot;}">
+<HEAD>&#xA7; 24.229 Frequencies.</HEAD>
+<P>The frequencies available in the Broadband PCS service are listed in this section in accordance with the frequency allocations table of &#xA7; 2.106 of this chapter.</P>
+<P>(a) The following frequency blocks are available for assignment on an MTA basis:</P>
+<EXTRACT>
+<FP-1>Block A: 1850-1865 MHz paired with 1930-1945 MHz; and
+</FP-1>
+<FP-1>Block B: 1870-1885 MHz paired with 1950-1965 MHz.</FP-1></EXTRACT>
+<P>(b) The following frequency blocks are available for assignment on a BTA basis:</P>
+<EXTRACT>
+<FP-1>Block C: 1895-1910 MHz paired with 1975-1990 MHz;
+</FP-1>
+<FP-1>Pursuant to Amendment of the Commission's Rules Regarding Installment Payment Financing for Personal Communications Services (PCS) Licensees, WT Docket No. 97-82, <I>Sixth Report and Order</I>, FCC 00-313, all 30 MHz Block C licenses available for auction in Auction No. 35 or any subsequent auction will be reconfigured into three 10 MHz C block licenses as follows: 1895-1900 MHz paired with 1975-1980 MHz, 1900-1905 MHz paired with 1980-1985 MHz, 1905-1910 MHz paired with 1985-1990 MHz;
+</FP-1>
+<FP-1>Block D: 1865-1870 MHz paired with 1945-1950 MHz;
+</FP-1>
+<FP-1>Block E: 1885-1890 MHz paired with 1965-1970 MHz;
+</FP-1>
+<FP-1>Block F: 1890-1895 MHz paired with 1970-1975 MHz;</FP-1></EXTRACT>
+<P>(c) The paired frequency blocks 1910-1915 MHz and 1990-1995 MHz are available for assignment in the 175 Economic Areas defined in &#xA7; 90.7 of this chapter. The 1910-1915 MHz block shall be used for mobile/portable station transmissions while the 1990-1995 MHz block shall be used for base station transmissions.</P>
+<CITA TYPE="N">[59 FR 32854, June 24, 1994, as amended at 60 FR 13917, Mar. 15, 1995; 60 FR 26375, May 17, 1995; 61 FR 33868, July 1, 1996; 62 FR 660, Jan. 6, 1997; 65 FR 53637, Sept. 5, 2000; 69 FR 67836, Nov. 22, 2004]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.232" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.232&quot;,&quot;citation&quot;:&quot;47 CFR 24.232&quot;}">
+<HEAD>&#xA7; 24.232 Power and antenna height limits.</HEAD>
+<P>(a)(1) Base stations with an emission bandwidth of 1 MHz or less are limited to 1640 watts equivalent isotropically radiated power (EIRP) with an antenna height up to 300 meters HAAT, except as described in paragraph (b) below.</P>
+<P>(2) Base stations with an emission bandwidth greater than 1 MHz are limited to 1640 watts/MHz equivalent isotropically radiated power (EIRP) with an antenna height up to 300 meters HAAT, except as described in paragraph (b) below.</P>
+<P>(3) Base station antenna heights may exceed 300 meters HAAT with a corresponding reduction in power; <I>see</I> Tables 1 and 2 of this section.</P>
+<P>(4) The service area boundary limit and microwave protection criteria specified in &#xA7;&#xA7; 24.236 and 24.237 apply.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 1&#x2014;Reduced Power for Base Station Antenna Heights Over 300 Meters, With Emission Bandwidth of 1 MHz or Less</P></CAPTION>
+<THEAD>
+<TR>
+<TH class="center border-top-single border-bottom-single border-right-single">HAAT in meters</TH>
+<TH class="center border-top-single border-bottom-single">Maximum EIRP watts</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="left border-right-single">&#x2264;300</TD>
+<TD class="right">1640</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;500</TD>
+<TD class="right">1070</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;1000</TD>
+<TD class="right">490</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;1500</TD>
+<TD class="right">270</TD>
+</TR>
+<TR>
+<TD class="left border-bottom-single border-right-single">&#x2264;2000</TD>
+<TD class="right border-bottom-single">160</TD>
+</TR>
+</TBODY>
+</TABLE>
+</DIV></DIV>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 2&#x2014;Reduced Power for Base Station Antenna Heights Over 300 Meters, With Emission Bandwidth Greater Than 1 MHz</P></CAPTION>
+<THEAD>
+<TR>
+<TH class="center border-top-single border-bottom-single border-right-single">HAAT in meters</TH>
+<TH class="center border-top-single border-bottom-single">Maximum EIRP<br/>watts/MHz</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="left border-right-single">&#x2264;300</TD>
+<TD class="right">1640</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;500</TD>
+<TD class="right">1070</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;1000</TD>
+<TD class="right">490</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;1500</TD>
+<TD class="right">270</TD>
+</TR>
+<TR>
+<TD class="left border-bottom-single border-right-single">&#x2264;2000</TD>
+<TD class="right border-bottom-single">160</TD>
+</TR>
+</TBODY>
+</TABLE>
+</DIV></DIV>
+<P>(b)(1) Base stations that are located in counties with population densities of 100 persons or fewer per square mile, based upon the most recently available population statistics from the Bureau of the Census, with an emission bandwidth of 1 MHz or less are limited to 3280 watts equivalent isotropically radiated power (EIRP) with an antenna height up to 300 meters HAAT.</P>
+<P>(2) Base stations that are located in counties with population densities of 100 persons or fewer per square mile, based upon the most recently available population statistics from the Bureau of the Census, with an emission bandwidth greater than 1 MHz are limited to 3280 watts/MHz equivalent isotropically radiated power (EIRP) with an antenna height up to 300 meters HAAT.</P>
+<P>(3) Base station antenna heights may exceed 300 meters HAAT with a corresponding reduction in power; <I>see</I> Tables 3 and 4 of this section.</P>
+<P>(4) The service area boundary limit and microwave protection criteria specified in &#xA7;&#xA7; 24.236 and 24.237 apply.</P>
+<P>(5) Operation under this paragraph (b) at power limits greater than permitted under paragraph (a) of this section must be coordinated in advance with all broadband PCS licensees authorized to operate on adjacent frequency blocks within 120 kilometers (75 miles) of the base station and is limited to base stations located more than 120 kilometers (75 miles) from the Canadian border and more than 75 kilometers (45 miles) from the Mexican border.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 3&#x2014;Reduced Power for Base Station Antenna Heights Over 300 Meters, With Emission Bandwidth of 1 MHz or Less</P></CAPTION>
+<THEAD>
+<TR>
+<TH class="center border-top-single border-bottom-single border-right-single">HAAT in meters</TH>
+<TH class="center border-top-single border-bottom-single">Maximum EIRP watts</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="left border-right-single">&#x2264;300</TD>
+<TD class="right">3280</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;500</TD>
+<TD class="right">2140</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;1000</TD>
+<TD class="right">980</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;1500</TD>
+<TD class="right">540</TD>
+</TR>
+<TR>
+<TD class="left border-bottom-single border-right-single">&#x2264;2000</TD>
+<TD class="right border-bottom-single">320</TD>
+</TR>
+</TBODY>
+</TABLE>
+</DIV></DIV>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 4&#x2014;Reduced Power for Base Station Antenna Heights Over 300 Meters, With Emission Bandwidth Greater Than 1 MHz</P></CAPTION>
+<THEAD>
+<TR>
+<TH class="center border-top-single border-bottom-single border-right-single">HAAT in meters</TH>
+<TH class="center border-top-single border-bottom-single">Maximum EIRP<br/>watts/MHz</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="left border-right-single">&#x2264;300</TD>
+<TD class="right">3280</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;500</TD>
+<TD class="right">2140</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;1000</TD>
+<TD class="right">980</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">&#x2264;1500</TD>
+<TD class="right">540</TD>
+</TR>
+<TR>
+<TD class="left border-bottom-single border-right-single">&#x2264;2000</TD>
+<TD class="right border-bottom-single">320</TD>
+</TR>
+</TBODY>
+</TABLE>
+</DIV></DIV>
+<P>(c) Mobile and portable stations are limited to 2 watts EIRP and the equipment must employ a means for limiting power to the minimum necessary for successful communications.</P>
+<P>(d) Power measurements for transmissions by stations authorized under this section may be made either in accordance with a Commission-approved average power technique or in compliance with paragraph (e) of this section. In both instances, equipment employed must be authorized in accordance with the provisions of &#xA7; 24.51. In measuring transmissions in this band using an average power technique, the peak-to-average ratio (PAR) of the transmission may not exceed 13 dB.</P>
+<P>(e) Peak transmit power must be measured over any interval of continuous transmission using instrumentation calibrated in terms of an rms-equivalent voltage. The measurement results shall be properly adjusted for any instrument limitations, such as detector response times, limited resolution bandwidth capability when compared to the emission bandwidth, sensitivity, <I>etc.</I>, so as to obtain a true peak measurement for the emission in question over the full bandwidth of the channel.</P>
+<NOTE>
+<HED>Note to &#xA7; 24.232:</HED>
+<P>Height above average terrain (HAAT) is to be calculated using the method set forth in &#xA7; 24.53 of this part.</P></NOTE>
+<CITA TYPE="N">[73 FR 24183, May 2, 2008]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.235" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.235&quot;,&quot;citation&quot;:&quot;47 CFR 24.235&quot;}">
+<HEAD>&#xA7; 24.235 Frequency stability.</HEAD>
+<P>The frequency stability shall be sufficient to ensure that the fundamental emission stays within the authorized frequency block.</P>
+</DIV8>
+
+<DIV8 N="24.236" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.236&quot;,&quot;citation&quot;:&quot;47 CFR 24.236&quot;}">
+<HEAD>&#xA7; 24.236 Field strength limits.</HEAD>
+<P>The predicted or measured median field strength at any location on the border of the PCS service area shall not exceed 47 dBuV/m unless the parties agree to a higher field strength.</P>
+</DIV8>
+
+<DIV8 N="24.237" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.237&quot;,&quot;citation&quot;:&quot;47 CFR 24.237&quot;}">
+<HEAD>&#xA7; 24.237 Interference protection.</HEAD>
+<P>(a) All licensees are required to coordinate their frequency usage with the co-channel or adjacent channel incumbent fixed microwave licensees in the 1850-1990 MHz band. Coordination must occur before initiating operations from any base station. Problems that arise during the coordination process are to be resolved by the parties to the coordination. Licensees are required to coordinate with all users possibly affected, as determined by appendix I to this subpart E (Appendix E of the Memorandum Opinion and Order, GEN Docket No. 90-314, FCC 94-144; TIA Telecommunications Systems Bulletin 10-F, &#x201C;Interference Criteria for Microwave Systems,&#x201D; May 1994, (TSB10-F)); or an alternative method agreed to by the parties.</P>
+<P>(b) The results of the coordination process need to be reported to the Commission only if the parties fail to agree. Because broadband PCS licensees are required to protect fixed microwave licensees in the 1850-1990 MHz band, the Commission will be involved in the coordination process only upon complaint of interference from a fixed microwave licensee. In such a case, the Commission will resolve the issues.</P>
+<P>(c) In all other respects, coordination procedures are to follow the requirements of &#xA7; 101.103(d) of this chapter to the extent that these requirements are not inconsistent with those specified in this part.</P>
+<P>(d) The licensee must perform an engineering analysis to assure that the proposed facilities will not cause interference to existing OFS stations within the coordination distance specified in Table 3 of a magnitude greater than that specified in the criteria set forth in paragraphs (e) and (f) of this section, unless there is prior agreement with the affected OFS licensee. Interference calculations shall be based on the sum of the power received at the terminals of each microwave receiver from all of the applicant's current and proposed PCS operations.</P>
+<DIV width="100%"><DIV class="gpotbl_div">
+<TABLE border="1" cellpadding="1" cellspacing="1" class="gpo_table" frame="void" width="100%">
+<CAPTION><P class="title">Table 3&#x2014;Coordination Distances in Kilometers</P></CAPTION>
+<THEAD>
+<TR>
+<TH colspan="14" class="center border-top-single border-bottom-single">PCS Base Station Antenna HAAT in Meters</TH>
+</TR>
+<TR>
+<TH class="center border-bottom-single border-right-single">EIRP(W)</TH>
+<TH class="center border-bottom-single border-right-single">5</TH>
+<TH class="center border-bottom-single border-right-single">10</TH>
+<TH class="center border-bottom-single border-right-single">20</TH>
+<TH class="center border-bottom-single border-right-single">50</TH>
+<TH class="center border-bottom-single border-right-single">100</TH>
+<TH class="center border-bottom-single border-right-single">150</TH>
+<TH class="center border-bottom-single border-right-single">200</TH>
+<TH class="center border-bottom-single border-right-single">250</TH>
+<TH class="center border-bottom-single border-right-single">300</TH>
+<TH class="center border-bottom-single border-right-single">500</TH>
+<TH class="center border-bottom-single border-right-single">1000</TH>
+<TH class="center border-bottom-single border-right-single">1500</TH>
+<TH class="center border-bottom-single">2000</TH>
+</TR>
+</THEAD>
+<TBODY>
+<TR>
+<TD class="left border-right-single">0.1</TD>
+<TD class="right border-right-single">90</TD>
+<TD class="right border-right-single">93</TD>
+<TD class="right border-right-single">99</TD>
+<TD class="right border-right-single">110</TD>
+<TD class="right border-right-single">122</TD>
+<TD class="right border-right-single">131</TD>
+<TD class="right border-right-single">139</TD>
+<TD class="right border-right-single">146</TD>
+<TD class="right border-right-single">152</TD>
+<TD class="right border-right-single">173</TD>
+<TD class="right border-right-single">210</TD>
+<TD class="right border-right-single">239</TD>
+<TD class="right">263</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">0.5</TD>
+<TD class="right border-right-single">96</TD>
+<TD class="right border-right-single">100</TD>
+<TD class="right border-right-single">105</TD>
+<TD class="right border-right-single">116</TD>
+<TD class="right border-right-single">128</TD>
+<TD class="right border-right-single">137</TD>
+<TD class="right border-right-single">145</TD>
+<TD class="right border-right-single">152</TD>
+<TD class="right border-right-single">158</TD>
+<TD class="right border-right-single">179</TD>
+<TD class="right border-right-single">216</TD>
+<TD class="right border-right-single">245</TD>
+<TD class="right">269</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">1</TD>
+<TD class="right border-right-single">99</TD>
+<TD class="right border-right-single">103</TD>
+<TD class="right border-right-single">108</TD>
+<TD class="right border-right-single">119</TD>
+<TD class="right border-right-single">131</TD>
+<TD class="right border-right-single">140</TD>
+<TD class="right border-right-single">148</TD>
+<TD class="right border-right-single">155</TD>
+<TD class="right border-right-single">161</TD>
+<TD class="right border-right-single">182</TD>
+<TD class="right border-right-single">219</TD>
+<TD class="right border-right-single">248</TD>
+<TD class="right">272</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">2</TD>
+<TD class="right border-right-single">120</TD>
+<TD class="right border-right-single">122</TD>
+<TD class="right border-right-single">126</TD>
+<TD class="right border-right-single">133</TD>
+<TD class="right border-right-single">142</TD>
+<TD class="right border-right-single">148</TD>
+<TD class="right border-right-single">154</TD>
+<TD class="right border-right-single">159</TD>
+<TD class="right border-right-single">164</TD>
+<TD class="right border-right-single">184</TD>
+<TD class="right border-right-single">222</TD>
+<TD class="right border-right-single">250</TD>
+<TD class="right">274</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">5</TD>
+<TD class="right border-right-single">154</TD>
+<TD class="right border-right-single">157</TD>
+<TD class="right border-right-single">161</TD>
+<TD class="right border-right-single">168</TD>
+<TD class="right border-right-single">177</TD>
+<TD class="right border-right-single">183</TD>
+<TD class="right border-right-single">189</TD>
+<TD class="right border-right-single">194</TD>
+<TD class="right border-right-single">198</TD>
+<TD class="right border-right-single">213</TD>
+<TD class="right border-right-single">241</TD>
+<TD class="right border-right-single">263</TD>
+<TD class="right">282</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">10</TD>
+<TD class="right border-right-single">180</TD>
+<TD class="right border-right-single">183</TD>
+<TD class="right border-right-single">187</TD>
+<TD class="right border-right-single">194</TD>
+<TD class="right border-right-single">203</TD>
+<TD class="right border-right-single">210</TD>
+<TD class="right border-right-single">215</TD>
+<TD class="right border-right-single">220</TD>
+<TD class="right border-right-single">225</TD>
+<TD class="right border-right-single">240</TD>
+<TD class="right border-right-single">268</TD>
+<TD class="right border-right-single">291</TD>
+<TD class="right">310</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">20</TD>
+<TD class="right border-right-single">206</TD>
+<TD class="right border-right-single">209</TD>
+<TD class="right border-right-single">213</TD>
+<TD class="right border-right-single">221</TD>
+<TD class="right border-right-single">229</TD>
+<TD class="right border-right-single">236</TD>
+<TD class="right border-right-single">242</TD>
+<TD class="right border-right-single">247</TD>
+<TD class="right border-right-single">251</TD>
+<TD class="right border-right-single">267</TD>
+<TD class="right border-right-single">296</TD>
+<TD class="right border-right-single">318</TD>
+<TD class="right">337</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">50</TD>
+<TD class="right border-right-single">241</TD>
+<TD class="right border-right-single">244</TD>
+<TD class="right border-right-single">248</TD>
+<TD class="right border-right-single">255</TD>
+<TD class="right border-right-single">264</TD>
+<TD class="right border-right-single">271</TD>
+<TD class="right border-right-single">277</TD>
+<TD class="right border-right-single">282</TD>
+<TD class="right border-right-single">287</TD>
+<TD class="right border-right-single">302</TD>
+<TD class="right border-right-single">331</TD>
+<TD class="right border-right-single">354</TD>
+<TD class="right">374</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">100</TD>
+<TD class="right border-right-single">267</TD>
+<TD class="right border-right-single">270</TD>
+<TD class="right border-right-single">274</TD>
+<TD class="right border-right-single">282</TD>
+<TD class="right border-right-single">291</TD>
+<TD class="right border-right-single">297</TD>
+<TD class="right border-right-single">303</TD>
+<TD class="right border-right-single">308</TD>
+<TD class="right border-right-single">313</TD>
+<TD class="right border-right-single">329</TD>
+<TD class="right border-right-single">358</TD>
+<TD class="right border-right-single">382</TD>
+<TD class="right">401</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">200</TD>
+<TD class="right border-right-single">293</TD>
+<TD class="right border-right-single">296</TD>
+<TD class="right border-right-single">300</TD>
+<TD class="right border-right-single">308</TD>
+<TD class="right border-right-single">317</TD>
+<TD class="right border-right-single">324</TD>
+<TD class="right border-right-single">330</TD>
+<TD class="right border-right-single">335</TD>
+<TD class="right border-right-single">340</TD>
+<TD class="right border-right-single">356</TD>
+<TD class="right border-right-single">386</TD>
+<TD class="right border-right-single">409</TD>
+<TD class="right">436</TD>
+</TR>
+<TR>
+<TD class="left border-right-single">500</TD>
+<TD class="right border-right-single">328</TD>
+<TD class="right border-right-single">331</TD>
+<TD class="right border-right-single">335</TD>
+<TD class="right border-right-single">343</TD>
+<TD class="right border-right-single">352</TD>
+<TD class="right border-right-single">359</TD>
+<TD class="right border-right-single">365</TD>
+<TD class="right border-right-single">370</TD>
+<TD class="right border-right-single">375</TD>
+<TD class="right border-right-single">391</TD>
+<TD class="right border-right-single">421</TD>
+<TD class="right border-right-single">440</TD>
+<TD class="right"/>
+</TR>
+<TR>
+<TD class="left border-right-single">1000</TD>
+<TD class="right border-right-single">354</TD>
+<TD class="right border-right-single">357</TD>
+<TD class="right border-right-single">361</TD>
+<TD class="right border-right-single">369</TD>
+<TD class="right border-right-single">378</TD>
+<TD class="right border-right-single">385</TD>
+<TD class="right border-right-single">391</TD>
+<TD class="right border-right-single">397</TD>
+<TD class="right border-right-single">402</TD>
+<TD class="right border-right-single">418</TD>
+<TD class="right border-right-single"/>
+<TD class="right border-right-single"/>
+<TD class="right"/>
+</TR>
+<TR>
+<TD class="left border-right-single">1200</TD>
+<TD class="right border-right-single">361</TD>
+<TD class="right border-right-single">364</TD>
+<TD class="right border-right-single">368</TD>
+<TD class="right border-right-single">376</TD>
+<TD class="right border-right-single">385</TD>
+<TD class="right border-right-single">392</TD>
+<TD class="right border-right-single">398</TD>
+<TD class="right border-right-single">404</TD>
+<TD class="right border-right-single">409</TD>
+<TD class="right border-right-single">425</TD>
+<TD class="right border-right-single"/>
+<TD class="right border-right-single"/>
+<TD class="right"/>
+</TR>
+<TR>
+<TD class="left border-right-single">1640</TD>
+<TD class="right border-right-single">372</TD>
+<TD class="right border-right-single">375</TD>
+<TD class="right border-right-single">379</TD>
+<TD class="right border-right-single">388</TD>
+<TD class="right border-right-single">397</TD>
+<TD class="right border-right-single">404</TD>
+<TD class="right border-right-single">410</TD>
+<TD class="right border-right-single">416</TD>
+<TD class="right border-right-single">421</TD>
+<TD class="right border-right-single">437</TD>
+<TD class="right border-right-single"/>
+<TD class="right border-right-single"/>
+<TD class="right"/>
+</TR>
+<TR>
+<TD class="left border-right-single">2400</TD>
+<TD class="right border-right-single">384</TD>
+<TD class="right border-right-single">387</TD>
+<TD class="right border-right-single">391</TD>
+<TD class="right border-right-single">399</TD>
+<TD class="right border-right-single">408</TD>
+<TD class="right border-right-single">415</TD>
+<TD class="right border-right-single">423</TD>
+<TD class="right border-right-single">427</TD>
+<TD class="right border-right-single">431</TD>
+<TD class="right border-right-single"/>
+<TD class="right border-right-single"/>
+<TD class="right border-right-single"/>
+<TD class="right"/>
+</TR>
+<TR>
+<TD class="left border-bottom-single border-right-single">3280</TD>
+<TD class="right border-bottom-single border-right-single">396</TD>
+<TD class="right border-bottom-single border-right-single">399</TD>
+<TD class="right border-bottom-single border-right-single">403</TD>
+<TD class="right border-bottom-single border-right-single">412</TD>
+<TD class="right border-bottom-single border-right-single">419</TD>
+<TD class="right border-bottom-single border-right-single">427</TD>
+<TD class="right border-bottom-single border-right-single">435</TD>
+<TD class="right border-bottom-single border-right-single">439</TD>
+<TD class="right border-bottom-single border-right-single">446</TD>
+<TD class="right border-bottom-single border-right-single"/>
+<TD class="right border-bottom-single border-right-single"/>
+<TD class="right border-bottom-single border-right-single"/>
+<TD class="right border-bottom-single"/>
+</TR>
+</TBODY>
+</TABLE>
+</DIV></DIV>
+<P>(e) For microwave paths of 25 kilometers or less, interference determinations shall be based on the C/I criteria set forth in TIA Telecommunications Systems Bulletin 10-F, &#x201C;Interference Criteria for Microwave Systems,&#x201D; May 1994 (TSB10-F).</P>
+<P>(f) For microwave paths longer than 25 kilometers, the interference protection criterion shall be such that the interfering signal will not produce more than 1.0 dB degradation of the practical threshold of the microwave receiver for analog system, or such that the interfering signal will not cause an increase in the bit error rate (BER) from 10E-6 to 10E-5 for digital systems.</P>
+<P>(g) The development of the C/I ratios and interference criteria specified in paragraphs (e) and (f) of this section and the methods employed to compute the interfering power at the microwave receivers shall follow generally acceptable good engineering practices. The procedures described for computing interfering signal levels in (appendix I to this subpart E Appendix E of the Memorandum Opinion and Order, GEN Docket No. 90-314, FCC 94-144) shall be applied. Alternatively, procedures for determining interfering signal levels and other criteria as may be developed by the Electronics Industries Association (EIA), the Institute of Electrical and Electronics Engineers, Inc. (IEEE), the American National Standards Institute (ANSI) or any other recognized authority will be acceptable to the Commission.</P>
+<CITA TYPE="N">[59 FR 32854, June 24, 1994, as amended at 61 FR 29691, June 21, 1996; 69 FR 75171, Dec. 15, 2004]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.238" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.238&quot;,&quot;citation&quot;:&quot;47 CFR 24.238&quot;}">
+<HEAD>&#xA7; 24.238 Emission limitations for Broadband PCS equipment.</HEAD>
+<P>The rules in this section govern the spectral characteristics of emissions in the Broadband Personal Communications Service.</P>
+<P>(a) <I>Out of band emissions.</I> The power of any emission outside of the authorized operating frequency ranges must be attenuated below the transmitting power (P) by a factor of at least 43 + 10 log(P) dB.</P>
+<P>(b) <I>Measurement procedure.</I> Compliance with these rules is based on the use of measurement instrumentation employing a resolution bandwidth of 1 MHz or greater. However, in the 1 MHz bands immediately outside and adjacent to the frequency block a resolution bandwidth of at least one percent of the emission bandwidth of the fundamental emission of the transmitter may be employed. A narrower resolution bandwidth is permitted in all cases to improve measurement accuracy provided the measured power is integrated over the full required measurement bandwidth (<I>i.e.</I> 1 MHz or 1 percent of emission bandwidth, as specified). The emission bandwidth is defined as the width of the signal between two points, one below the carrier center frequency and one above the carrier center frequency, outside of which all emissions are attenuated at least 26 dB below the transmitter power.</P>
+<P>(c) <I>Alternative out of band emission limit.</I> Licensees in this service may establish an alternative out of band emission limit to be used at specified band edge(s) in specified geographical areas, in lieu of that set forth in this section, pursuant to a private contractual arrangement of all affected licensees and applicants. In this event, each party to such contract shall maintain a copy of the contract in their station files and disclose it to prospective assignees or transferees and, upon request, to the FCC.</P>
+<P>(d) <I>Interference caused by out of band emissions.</I> If any emission from a transmitter operating in this service results in interference to users of another radio service, the FCC may require a greater attenuation of that emission than specified in this section.</P>
+<CITA TYPE="N">[67 FR 77192, Dec. 17, 2002]
+</CITA>
+</DIV8>
+
+<DIV7 N="ECFRc505d03cd1d3345" TYPE="SUBJGRP" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subject-group-ECFRc505d03cd1d3345&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart E - Policies Governing Microwave Relocation From the 1850-1990 MHz Band&amp;quot;}">
+<HEAD>Policies Governing Microwave Relocation From the 1850-1990 MHz Band</HEAD>
+<DIV8 N="24.239" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.239&quot;,&quot;citation&quot;:&quot;47 CFR 24.239&quot;}">
+<HEAD>&#xA7; 24.239 Cost-sharing requirements for broadband PCS.</HEAD>
+<P>Frequencies in the 1850-1990 MHz band listed in &#xA7; 101.147(c) of this chapter have been allocated for use by PCS. In accordance with procedures specified in &#xA7;&#xA7; 101.69 through 101.81 of this chapter, PCS entities (both licensed and unlicensed) are required to relocate the existing Fixed Microwave Services (FMS) licensees in these bands if interference to the existing FMS operations would occur. All PCS entities who benefit from spectrum clearance by other PCS entities or a voluntarily relocating microwave incumbent, must contribute to such relocation costs. PCS entities may satisfy this requirement by entering into private cost-sharing agreements or agreeing to terms other than those specified in &#xA7; 24.243. However, PCS entities are required to reimburse other PCS entities or voluntarily relocating microwave incumbents that incur relocation costs and are not parties to the alternative agreement. In addition, parties to a private cost-sharing agreement may seek reimbursement through the clearinghouse (as discussed in &#xA7; 24.241) from PCS entities that are not parties to the agreement. The cost-sharing plan is in effect during all phases of microwave relocation specified in &#xA7; 101.69 of this chapter. If a licensee in the Broadband PCS Service enters into a spectrum leasing arrangement (as set forth in part 1, subpart X of this chapter) and the spectrum lessee triggers a cost-sharing obligation, the licensee is the PCS entity responsible for satisfying the cost-sharing obligations under &#xA7;&#xA7; 24.239 through 24.253.</P>
+<CITA TYPE="N">[62 FR 12757, Mar. 18, 1997, as amended at 69 FR 77559, Dec. 27, 2004]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.241" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.241&quot;,&quot;citation&quot;:&quot;47 CFR 24.241&quot;}">
+<HEAD>&#xA7; 24.241 Administration of the Cost-Sharing Plan.</HEAD>
+<P>The Wireless Telecommunications Bureau, under delegated authority, will select an entity to operate as a neutral, not-for-profit clearinghouse. This clearinghouse will administer the cost-sharing plan by, <I>inter alia</I>, maintaining all of the cost and payment records related to the relocation of each link and determining the cost-sharing obligation of subsequent PCS entities. The cost-sharing rules will not take effect until an administrator is selected.</P>
+<CITA TYPE="N">[61 FR 29691, June 12, 1996]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.243" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.243&quot;,&quot;citation&quot;:&quot;47 CFR 24.243&quot;}">
+<HEAD>&#xA7; 24.243 The cost-sharing formula.</HEAD>
+<P>A PCS relocator who relocates an interfering microwave link, <I>i.e.</I> one that is in all or part of its market area and in all or part of its frequency band or a voluntarily relocating microwave incumbent, is entitled to <I>pro rata</I> reimbursement based on the following formula:</P>
+<MATH BORDER="NODRAW" DEEP="32" HTYPE="CENTER" POSITION="NOFLOAT" ROTATION="P" SPAN="1" STRIP="YES">
+<img src="/graphics/er12jn96.001.gif"/></MATH>
+<P>(a) <I>RN</I> equals the amount of reimbursement.</P>
+<P>(b) <I>C</I> equals the actual cost of relocating the link. Actual relocation costs include, but are not limited to, such items as: Radio terminal equipment (TX and/or RX&#x2014;antenna, necessary feed lines, MUX/Modems); towers and/or modifications; back-up power equipment; monitoring or control equipment; engineering costs (design/path survey); installation; systems testing; FCC filing costs; site acquisition and civil works; zoning costs; training; disposal of old equipment; test equipment (vendor required); spare equipment; project management; prior coordination notification under &#xA7; 101.103(d) of this chapter; site lease renegotiation; required antenna upgrades for interference control; power plant upgrade (if required); electrical grounding systems; Heating Ventilation and Air Conditioning (HVAC) (if required); alternate transport equipment; and leased facilities. C also includes voluntarily relocating microwave incumbent's independent third party appraisal of its compensable relocation costs and incumbent transaction expenses that are directly attributable to the relocation, subject to a cap of two percent of the &#x201C;hard&#x201D; costs involved. C may not exceed $250,000 per link, with an additional $150,000 permitted if a new or modified tower is required.</P>
+<P>(c) <I>N</I> equals the number of PCS entities that would have interfered with the link. For the PCS relocator, N = 1. For the next PCS entity that would have interfered with the link, N = 2, and so on. In the case of a voluntarily relocating microwave incumbent, N = 1 for the first PCS entity that would have interfered with the link. For the next PCS entity that would have interfered with the link, N = 2, and so on.</P>
+<P>(d) <I>Tm</I> equals the number of months that have elapsed between the month the PCS relocator or voluntarily relocating microwave incumbent obtains reimbursement rights for the link and the month that the clearinghouse notifies a later-entrant of its reimbursement obligation for the link. A PCS relocator obtains reimbursement rights for the link on the date that it signs a relocation agreement with a microwave incumbent. A voluntarily relocating microwave incumbent obtains reimbursement rights for the link on the date that the incumbent notifies the Commission that it intends to discontinue, or has discontinued, the use of the link, pursuant to &#xA7; 101.305 of the Commission's rules.</P>
+<CITA TYPE="N">[62 FR 12757, Mar. 18, 1997, as amended at 65 FR 46113, July 27, 2000]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.245" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.245&quot;,&quot;citation&quot;:&quot;47 CFR 24.245&quot;}">
+<HEAD>&#xA7; 24.245 Reimbursement under the Cost-Sharing Plan.</HEAD>
+<P>(a) <I>Registration of reimbursement rights.</I> (1) To obtain reimbursement, a PCS relocator must submit documentation of the relocation agreement to the clearinghouse within ten business days of the date a relocation agreement is signed with an incumbent.</P>
+<P>(2) To obtain reimbursement, a voluntarily relocating microwave incumbent must submit documentation of the relocation of the link to the clearinghouse within ten business days of the date that the incumbent notifies the Commission that it intends to discontinue, or has discontinued, the use of the link, pursuant to &#xA7; 101.305 of the Commission's rules.</P>
+<P>(b) <I>Documentation of expenses.</I> Once relocation occurs, the PCS relocator or the voluntarily relocating microwave incumbent, must submit documentation itemizing the amount spent for items listed in &#xA7; 24.243(b). The voluntarily relocating microwave incumbent, must also submit an independent third party appraisal of its compensable relocation costs. The appraisal should be based on the actual cost of replacing the incumbent's system with comparable facilities and should exclude the cost of any equipment upgrades or items outside the scope of &#xA7; 24.243(b). The PCS relocator or the voluntarily relocating microwave incumbent, must identify the particular link associated with appropriate expenses (<I>i.e.</I>, costs may not be averaged over numerous links). If a PCS relocator pays a microwave incumbent a monetary sum to relocate its own facilities, the PCS relocator must estimate the costs associated with relocating the incumbent by itemizing the anticipated cost for items listed in &#xA7; 24.243(b). If the sum paid to the incumbent cannot be accounted for, the remaining amount is not eligible for reimbursement. A PCS relocator may submit receipts or other documentation to the clearinghouse for all relocation expenses incurred since April 5, 1995.</P>
+<P>(c) <I>Full reimbursement.</I> A PCS relocator who relocates a microwave link that is either fully outside its market area or its licensed frequency band may seek full reimbursement through the clearinghouse of compensable costs, up to the reimbursement cap as defined in &#xA7; 24.243(b). Such reimbursement will not be subject to depreciation under the cost-sharing formula.</P>
+<CITA TYPE="N">[61 FR 29692, June 12, 1996, as amended at 62 FR 12757, Mar. 18, 1997; 65 FR 46113, July 27, 2000]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.247" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.247&quot;,&quot;citation&quot;:&quot;47 CFR 24.247&quot;}">
+<HEAD>&#xA7; 24.247 Triggering a reimbursement obligation.</HEAD>
+<P>(a) <I>Licensed PCS.</I> The clearinghouse will apply the following test to determine if a PCS entity preparing to initiate operations must pay a PCS relocator or a voluntarily relocating microwave incumbent in accordance with the formula detailed in &#xA7; 24.243:</P>
+<P>(1) All or part of the relocated microwave link was initially co-channel with the licensed PCS band(s) of the subsequent PCS entity;</P>
+<P>(2) A PCS relocator has paid the relocation costs of the microwave incumbent; and</P>
+<P>(3) The subsequent PCS entity is preparing to turn on a fixed base station at commercial power and the fixed base station is located within a rectangle (Proximity Threshold) described as follows:</P>
+<P>(i) The length of the rectangle shall be x where x is a line extending through both nodes of the microwave link to a distance of 48 kilometers (30 miles) beyond each node. The width of the rectangle shall be y where y is a line perpendicular to x and extending for a distance of 24 kilometers (15 miles) on both sides of x. Thus, the rectangle is represented as follows:</P>
+<img src="/graphics/ec01mr91.041.gif"/>
+<P>(ii) If the application of the Proximity Threshold test indicates that a reimbursement obligation exists, the clearinghouse will calculate the reimbursement amount in accordance with the cost-sharing formula and notify the subsequent PCS entity of the total amount of its reimbursement obligation.</P>
+<P>(b) <I>Unlicensed PCS.</I> UTAM's reimbursement obligation is triggered either:</P>
+<P>(1) When a county is cleared of microwave links in the unlicensed allocation, and UTAM invokes a Zone 1 power cap as a result of third party relocation activities; or</P>
+<P>(2) A county is cleared of microwave links in the unlicensed allocation and UTAM reclassifies a Zone 2 county to Zone 1 status.</P>
+<P>(c) Any new entrants granted licenses for the 1910-1915 MHz band must reimburse UTAM a pro rata share of its total expenses incurred by UTAM as of the date that the new entrants gain access to the band. The percent required by new entrants to pay shall be calculated based upon the amount of spectrum granted to the new entrant as compared to the total amount of spectrum UTAM is responsible for clearing of incumbents (20 megahertz), and must be paid before a new entrant begins operations in the band. For example, if a new entrant obtains a license for 5 megahertz of spectrum in this band, it is required to reimburse UTAM one-quarter of UTAM's total costs to date on a pro rata shared basis. New entrants will be responsible for the actual costs associated with future relocation activities in their licensed spectrum, but will be entitled to seek reimbursement from UTAM for the proportion of those band clearing costs that benefit users of the 1915-1930 MHz band.</P>
+<CITA TYPE="N">[61 FR 29692, June 12, 1996, as amended at 62 FR 12757, Mar. 18, 1997; 69 FR 67836, Nov. 22, 2004]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.249" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.249&quot;,&quot;citation&quot;:&quot;47 CFR 24.249&quot;}">
+<HEAD>&#xA7; 24.249 Payment issues.</HEAD>
+<P>(a) <I>Timing.</I> On the day that a PCS entity files its prior coordination notice (PCN) in accordance with &#xA7; 101.103(d) of this chapter, it must file a copy of the PCN with the clearinghouse. The clearinghouse will determine if any reimbursement obligation exists and notify the PCS entity in writing of its repayment obligation, if any. When the PCS entity receives a written copy of such obligation, it must pay directly to the PCS relocator or the voluntarily relocating microwave incumbent the amount owed within thirty days, with the exception of those businesses that qualify for installment payments. A business that qualifies for an installment payment plan must make its first installment payment within thirty days of notice from the clearinghouse. UTAM's first payment will be due thirty days after its reimbursement obligation is triggered, as described in &#xA7; 24.247(b).</P>
+<P>(b) <I>Eligibility for Installment Payments.</I> PCS licensees that are allowed to pay for their licenses in installments under our designated entity rules will have identical payment options available to them with respect to payments under the cost-sharing plan. The specific terms of the installment payment mechanism, including the treatment of principal and interest, are the same as those applicable to the licensee's installment auction payments. If, for any reason, the entity eligible for installment payments is no longer eligible for such installment payments on its license, that entity is no longer eligible for installment payments under the cost-sharing plan. UTAM may make quarterly payments over a five-year period with an interest rate of prime plus 2.5 percent. UTAM may also negotiate separate repayment arrangements with other parties.</P>
+<CITA TYPE="N">[61 FR 29693, June 12, 1996, as amended at 62 FR 12757, Mar. 18, 1997]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.251" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.251&quot;,&quot;citation&quot;:&quot;47 CFR 24.251&quot;}">
+<HEAD>&#xA7; 24.251 Dispute resolution under the Cost-Sharing Plan.</HEAD>
+<P>Disputes arising out of the cost-sharing plan, such as disputes over the amount of reimbursement required, must be brought, in the first instance, to the clearinghouse for resolution. To the extent that disputes cannot be resolved by the clearinghouse, parties are encouraged to use expedited ADR procedures, such as binding arbitration, mediation, or other ADR techniques.</P>
+<CITA TYPE="N">[61 FR 29693, June 12, 1996]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.253" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.253&quot;,&quot;citation&quot;:&quot;47 CFR 24.253&quot;}">
+<HEAD>&#xA7; 24.253 Termination of cost-sharing obligations.</HEAD>
+<P>The cost-sharing plan will sunset for all PCS entities on April 4, 2005, which is ten years after the date that voluntary negotiations commenced for A and B block PCS entities. Those PCS entities that are paying their portion of relocation costs on an installment basis must continue the payments until the obligation is satisfied.</P>
+<CITA TYPE="N">[61 FR 29693, June 12, 1996]
+</CITA>
+</DIV8>
+
+</DIV7>
+<DIV9 N="Appendix I to Subpart E of Part 24" TYPE="APPENDIX" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/appendix-Appendix I to Subpart E of Part 24&quot;,&quot;citation&quot;:&quot;Appendix I to Subpart E of Part 24, Title 47&quot;}">
+<HEAD>Appendix I to Subpart E of Part 24&#x2014;A Procedure for Calculating PCS Signal Levels at Microwave Receivers (Appendix E of the Memorandum Opinion and Order)
+</HEAD>
+<P>The new Rules adopted in Part 24 stipulate that estimates of interference to fixed microwave operations from a PCS operation will be based on the sum of signals received at a microwave receiver from the PCS operation. This appendix describes a procedure for computing this PCS level.</P>
+<P>In general, the procedure involves four steps:</P>
+<P>1. Determine the geographical coordinates of all microwave receivers operating on co-channel and adjacent frequencies within the coordination distance of each base station and the characteristics of each receiver, <I>i.e.,</I> adjacent channel susceptibility, antenna gain, pattern and height, and line and other losses.</P>
+<P>2. Determine an equivalent isotropically radiated power (e.i.r.p.) for each base station and equivalent e.i.r.p. values for the mobiles and portables associated with each base station. Determine the values of pertinent correction and weighting factors based on building heights and density and distribution of portables. Close-in situations, prominent hills, and extra tall buildings require special treatment.</P>
+<P>3. Based on PCS e.i.r.p. values, correction and weighting factors, and microwave receiving system characteristics determined above, calculate the total interference power at the input of each microwave receiver, using the Longley-Rice propagation model.</P>
+<P>4. Based on the interference power level computed in step 3, determine interference to each microwave receiver using criteria described in Part 24 and EIA/TIA Bulletin 10-F.</P>
+<P>The interference from each base station and the mobiles and portables associated with it is calculated as follows:</P>
+<FP-2>P<E T="52">rbi</E> = 10Log (p<E T="52">tbi</E>)&#x2212;L<E T="52">bi</E>&#x2212;UC<E T="52">i</E> + G<E T="52">mwi</E>&#x2212;C<E T="52">i</E>&#x2212;BP<E T="52">i</E>
+</FP-2>
+<FP-2>P<E T="52">rmi</E> = 10Log (n<E T="52">mi</E> &#xD7; p<E T="52">tmi</E>)&#x2212;L<E T="52">mi</E>&#x2212;UC<E T="52">i</E> + G<E T="52">mwi</E>&#x2212;C<E T="52">i</E>
+</FP-2>
+<FP-2>P<E T="52">rpsi</E> = 10Log (n<E T="52">psi</E> &#xD7; p<E T="52">tpsi</E>)&#x2212;L<E T="52">psi</E>&#x2212;UC<E T="52">i</E> + G<E T="52">mwi</E>&#x2212;C<E T="52">i</E>
+</FP-2>
+<FP-2>P<E T="52">rpbi</E> = 10Log (n<E T="52">pbi</E> &#xD7; p<E T="52">tpbi</E>)&#x2212;L<E T="52">pbi</E>&#x2212;UC<E T="52">i</E>&#x2212;(BP<E T="52">i</E>&#x2212;BH<E T="52">i</E>) + G<E T="52">mwi</E>&#x2212;C<E T="52">i</E>
+</FP-2>
+<FP-2>P<E T="52">rpri</E> = 10Log (n<E T="52">pri</E> &#xD7; p<E T="52">tpri</E>)&#x2212;L<E T="52">pri</E>&#x2212;(UC<E T="52">i</E>&#x2212;BH<E T="52">i</E>) + G<E T="52">mwi</E>&#x2212;C<E T="52">i</E>
+</FP-2>
+<FP>where:
+</FP>
+<FP-2>P refers to Power in dBm
+</FP-2>
+<FP-2>p refers to power in milliwatts
+</FP-2>
+<FP-2>P<E T="52">rbi</E> = Power at MW receiver from ith base station in dBm
+</FP-2>
+<FP-2>p<E T="52">tbi</E> = e.i.r.p. transmitted from ith base station in milliwatts, which equals average power per channel &#xD7; number of channels &#xD7; antenna gain with respect to an isotropic antenna &#x2212; line loss
+</FP-2>
+<FP-2>L<E T="52">bi</E> = Path loss between MW and base station site in dB
+</FP-2>
+<FP-2>UC<E T="52">i</E> = Urban correction factor in dB
+</FP-2>
+<FP-2>G<E T="52">mwi</E> = Gain of MW antenna in pertinent direction (dBi)
+</FP-2>
+<FP-2>C<E T="52">i</E> = Channel discrimination of MW system in dB
+</FP-2>
+<FP-2>P<E T="52">rmi</E> = Power at MW receiver from mobiles associated with ith base station
+</FP-2>
+<FP-2>p<E T="52">tmi</E> = e.i.r.p. transmitted from mobiles associated with ith base station
+</FP-2>
+<FP-2>n<E T="52">mi</E> = Number of mobiles associated with ith base station
+</FP-2>
+<FP-2>L<E T="52">mi</E> = Path loss between MW and mobile transmitters in dB
+</FP-2>
+<FP-2>P<E T="52">rpsi</E> = Power at MW receiver from outdoor portables (s for sidewalk)
+</FP-2>
+<FP-2>p<E T="52">tpsi</E> = e.i.r.p. transmitted from outdoor portables associated with ith base station
+</FP-2>
+<FP-2>n<E T="52">psi</E> = Number of outdoor portables associated with ith base station
+</FP-2>
+<FP-2>L<E T="52">psi</E> = Path loss between MW and outdoor portables in dB
+</FP-2>
+<FP-2>P<E T="52">rpbi</E> = Power at MW receiver from indoor portables (b for building)
+</FP-2>
+<FP-2>p<E T="52">tpbi</E> = e.i.r.p. transmitted from indoor portables associated with ith base station
+</FP-2>
+<FP-2>n<E T="52">pbi</E> = number of indoor portables associated with ith base station
+</FP-2>
+<FP-2>L<E T="52">pbi</E> = Path loss in dB between MW and base station site (using average building height divided by 2 as effective antenna height)
+</FP-2>
+<FP-2>P<E T="52">rpri</E> = Power at MW receiver from rooftop portables (r for rooftop)
+</FP-2>
+<FP-2>p<E T="52">tpri</E> = e.i.r.p. transmitted from rooftop portables associated with ith base station
+</FP-2>
+<FP-2>n<E T="52">pri</E> = Number of rooftop portables associated with ith base station
+</FP-2>
+<FP-2>L<E T="52">pri</E> = Path loss in dB between MW and base station site (using average building height as effective antenna height)
+</FP-2>
+<FP-2>BP<E T="52">i</E> = Building penetration loss at street level in dB
+</FP-2>
+<FP-2>BH<E T="52">i</E> = Height gain for portables in buildings dB = 2.5 &#xD7; (nf-1), where nf is number of floors
+</FP-2>
+<NOTE>
+<HED>Note:</HED>
+<P>Where C<E T="52">i</E> varies from channel-to-channel, which often is the case, the summation process is more complex, requiring summation at a channel level first.</P></NOTE>
+<P>Finally, the total PCS interference power at a given microwave receiver from all the base stations in a given frequency band is found by summing the contributions from the individual stations. Likewise, the total interference power at a given microwave receiver from all mobiles and portables operating in a given frequency band is found by summing the contributions from the mobiles and portables associated with each cell.</P>
+<MATH BORDER="NODRAW" DEEP="72" HTYPE="CENTER" POSITION="NOFLOAT" ROTATION="P" SPAN="2" STRIP="YES">
+<img src="/graphics/er24jn94.017.gif"/></MATH>
+<P><I>Base Stations.</I> Interference from each base station to each microwave should normally be considered independently. A group of base stations having more or less (within &#xB1;50 percent) the same height above average terrain, the same e.i.r.p., basically the same path to a microwave receiving site, and subtending an angle to that receiving site of less than 5 degrees, may be treated as a group, using the total power of the group and the average antenna height of the group to calculate path loss, L.</P>
+<P><I>Mobile Stations.</I> The e.i.r.p. from mobile transmitters is weighted according to the number of base station channels expected to be devoted to mobile operation at any given time. The antenna height of mobiles used in calculating path loss, L, is assumed to be 2 meters.</P>
+<P><I>Portable Stations.</I> The e.i.r.p. from the portable units associated with each base station is weighted according to the estimated portion of portables associated with that cell expected to be operated inside buildings at any given time and the portion which could be expected to be operating from elevated locations, such as balconies or building rooftops. For example, in the case of service intended for business use in an urban area, one might expect that perhaps 85 percent of the portables in use at any given time would be operating from within buildings and perhaps 5 percent might be operating from rooftops or balconies. The remaining 10 percent would be outside at street level.</P>
+<P>Calculation of an equivalent e.i.r.p. for cells in suburban areas will involve different weighting criteria.</P>
+<P><I>Urban Correction Factor.</I> The urban correction factor (UC) depends on the height and density of buildings surrounding a base station. For the core area of large cities, it is assumed to be 35 dB. For medium size cities and fringe areas of large cities (4- to 6-story buildings with scattered taller buildings and lower buildings and open spaces) it is assumed to be 25 dB; for small cities and towns, 15 dB, and for suburban residential areas (one- and two-story, single family houses with scattered multiple-story apartment buildings, shopping centers and open areas), 10 dB.</P>
+<P>The unadjusted urban correction factor, UC, should not be applied to base station antenna heights that are greater than 50 percent of the average building height for a cell.</P>
+<P><I>Building Height and Building Penetration Factors.</I> The building height correction, BH, is a function of the average building height within the nominal coverage area of the base station. It is used in conjunction with the building penetration loss, BP, to adjust the expected interference contribution from that portion of the portables transmitting from within buildings. The adjustment is given by:</P>
+<FP-2>BP = 20 dB in urban areas
+</FP-2>
+<FP-2>BP = 10 dB in suburban areas
+</FP-2>
+<FP-2>BH = 2.5 &#xD7; (nf-1) dB
+</FP-2>
+<FP>where nf is the average height (number of floors) of the buildings in the area.
+</FP>
+<P>(Note that this formula implies a net gain when the average building height is greater than 8 floors). All buildings more than twice the average height should be considered individually. The contribution to BH from that portion of portables in the building above the average building height should be increased by a factor of 20Log(h) dB, where h is the height of the portables above the average building height in meters.</P>
+<P><I>Channel Discrimination Factor.</I> A factor based on the interference selectivity of the microwave receiver.</P>
+<P><I>Propagation Model.</I> The PCS to microwave path loss, L, is calculated using the Longley-Rice propagation model, Version 1.2.2., in the point-to-point mode. The Longley-Rice [1] model was derived from NBS Technical Note 101 [2], and updated in 1982 by Hufford [3]. Version 1.2.2 incorporated modifications described in a letter by Hufford [4] in 1985. Terrain elevations used as input to the model should be from the U.S. Geological Survey 3-second digitized terrain database.</P>
+<P><I>Special Situations.</I> If a cell size is large compared to the distance between the cell and a microwave receiving site so that it subtends an angle greater than 5 degrees, the cell should be subdivided and calculations should be based on the expected distribution of mobiles and portables within each subdivision.</P>
+<P>If terrain elevations within a cell differ by more than a factor of two-to-one, the cell should be subdivided and microwave interference calculations should be based on the average terrain elevation for each subdivision.</P>
+<P>If a co-channel PCS base station lies within the main beam of a microwave antenna (&#xB1;5 degrees), there is no intervening terrain obstructions, and the power at the microwave receiver from that base station, assuming free space propagation, would be 3 dB or less below the interference threshold, interference will be assumed to exist unless the PCS licensee can demonstrate otherwise by specific path loss calculations based on terrain and building losses.</P>
+<P>If any part of a cell or cell subdivision lies within the main beam of a co-channel microwave antenna, there is no intervening terrain obstructions, and the accumulative power of 5 percent or less of the mobiles, assuming free space propagation would be 3 dB or less below the interference threshold, interference will be assumed to exist unless the PCS licensee can demonstrate otherwise by specific path loss calculations based on terrain and building losses.</P>
+<P>If a building within a cell or cell subdivision lies within the main beam of a co-channel microwave antenna, there is no intervening terrain obstructions, and the cumulative power of 5 percent or fewer of the portables, assuming free space propagation, would be 3 dB or less below the interference threshold, interference will be assumed to exist unless the PCS licensee can demonstrate otherwise by specific path loss calculations based on terrain and building losses.</P>
+<HD1>References:
+</HD1>
+<P>1. Longley, A.G. and Rice, P.L., &#x201C;Prediction of Tropospheric Radio Transmission Loss Over Irregular Terrain, A Computer Method-1968&#x201D;, ESSA Technical Report ERL 79-ITS 67, Institute for Telecommunications Sciences, July 1968.</P>
+<P>2. Rice, P.L. Longley, A.G., Norton, K.A., Barsis, A.P., &#x201C;Transmission Loss Predictions for Tropospheric Communications Circuits,&#x201D; NBS Technical Note 101 (Revised), Volumes I and II, U.S. Department of Commerce, 1967.</P>
+<P>3. Hufford, G.A., Longley, A.G. and Kissick, W.A., &#x201C;A Guide to the use of the ITS Irregular Terrain Model in the Area Prediction Mode&#x201D;, NTIA Report 82-100, U.S. Department of Commerce, April 1982. Also, Circular letter, dated January 30, 1985, from G.A. Hufford, identifying modifications to the computer program.</P>
+<P>4. Hufford, G.A., Memorandum to Users of the ITS Irregular Terrain Model, Institute for Telecommunications Sciences, U.S. Department of Commerce, January 30, 1985.</P>
+</DIV9>
+
+</DIV6>
+<DIV6 N="F" TYPE="SUBPART" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subpart-F&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart F&amp;quot;}">
+<HEAD>Subpart F&#x2014;Competitive Bidding Procedures for Narrowband PCS</HEAD>
+<SOURCE>
+<HED>Source:</HED><PSPACE>59 FR 26747, May 24, 1994, unless otherwise noted.
+</PSPACE></SOURCE>
+<DIV8 N="24.301" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.301&quot;,&quot;citation&quot;:&quot;47 CFR 24.301&quot;}">
+<HEAD>&#xA7; 24.301 Narrowband PCS subject to competitive bidding.</HEAD>
+<P>Mutually exclusive initial applications for narrowband PCS service licenses are subject to competitive bidding. The general competitive bidding procedures set forth in part 1, subpart Q of this chapter will apply unless otherwise provided in this subpart.</P>
+<CITA TYPE="N">[67 FR 45367, July 9, 2002]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.302-24.309" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.302-24.309&quot;,&quot;citation&quot;:&quot;47 CFR 24.302-24.309&quot;}">
+<HEAD>&#xA7;&#xA7; 24.302-24.309 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.320" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.320&quot;,&quot;citation&quot;:&quot;47 CFR 24.320&quot;}">
+<HEAD>&#xA7; 24.320 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.321" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.321&quot;,&quot;citation&quot;:&quot;47 CFR 24.321&quot;}">
+<HEAD>&#xA7; 24.321 Designated entities.</HEAD>
+<P>(a) <I>Eligibility for small business provisions.</I> (1) A small business is an entity that, together with its controlling interests and affiliates, has average gross revenues not exceeding $ 40 million for the preceding three years.</P>
+<P>(2) A very small business is an entity that, together with its controlling interests and affiliates, has average gross revenues not exceeding $ 15 million for the preceding three years.</P>
+<P>(b) <I>Bidding credits.</I> After August 7, 2000, a winning bidder that qualifies as a small business, as defined in this section, or a consortium of small businesses may use the bidding credit specified in &#xA7; 1.2110(f)(2)(iii) of this chapter. A winning bidder that qualifies as a very small business, as defined in this section, or a consortium of very small businesses may use the bidding credit specified in &#xA7; 1.2110(f)(2)(ii) of this chapter.</P>
+<P>(c) <I>Installment payments.</I> Small businesses that are winning bidders on any regional license prior to August 7, 2000 will be eligible to pay the full amount of their winning bids in installments over the term of the license pursuant to the terms set forth in &#xA7; 1.2110(g) of this chapter.</P>
+<CITA TYPE="N">[67 FR 45367, July 9, 2002, as amended at 68 FR 42998, July 21, 2003]
+</CITA>
+</DIV8>
+
+</DIV6>
+<DIV6 N="G" TYPE="SUBPART" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subpart-G&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart G&amp;quot;}">
+<HEAD>Subpart G&#x2014;Interim Application, Licensing and Processing Rules for Narrowband PCS</HEAD>
+<SOURCE>
+<HED>Source:</HED><PSPACE>59 FR 26749, May 24, 1994, unless otherwise noted.
+</PSPACE></SOURCE>
+<DIV8 N="24.403" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.403&quot;,&quot;citation&quot;:&quot;47 CFR 24.403&quot;}">
+<HEAD>&#xA7; 24.403 Authorization required.</HEAD>
+<P>No person shall use or operate any device for the transmission of energy or communications by radio in the services authorized by this part except as provided in this part.</P>
+</DIV8>
+
+<DIV8 N="24.404" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.404&quot;,&quot;citation&quot;:&quot;47 CFR 24.404&quot;}">
+<HEAD>&#xA7; 24.404 Eligibility.</HEAD>
+<P>(a) <I>General.</I> Authorizations will be granted upon proper application if:</P>
+<P>(1) The applicant is qualified under the applicable laws and the regulations, policies and decisions issued under the laws, including &#xA7; 24.12;</P>
+<P>(2) There are frequencies available to provide satisfactory service; and</P>
+<P>(3) The public interest, convenience or necessity would be served by a grant.</P>
+<P>(b) <I>Alien ownership.</I> A narrowband PCS authorization to provide Commercial Mobile Radio Service may not be granted to or held by:</P>
+<P>(1) Any alien or the representative of any alien.</P>
+<P>(2) Any corporation organized under the laws of any foreign government.</P>
+<P>(3) Any corporation of which more than one-fifth of the capital stock is owned of record or voted by aliens or their representatives or by a foreign government or representative thereof or any corporation organized under the laws of a foreign country.</P>
+<P>(4) Any corporation directly or indirectly controlled by any other corporation of which more than one-fourth of the capital stock is owned or voted by aliens, their representatives, or by a foreign government or representative thereof, or by any corporation organized under the laws of a foreign country, if the Commission finds that the public interest will be served by the refusal or revocation of such license. A Narrowband PCS authorization to provide Private Mobile Radio Service may not be granted to or held by a foreign government or a representative thereof.</P>
+<CITA TYPE="N">[59 FR 26749, May 24, 1994, as amended at 61 FR 55581, Oct. 28, 1996; 65 FR 35855, June 6, 2000]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.405-24.414" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.405-24.414&quot;,&quot;citation&quot;:&quot;47 CFR 24.405-24.414&quot;}">
+<HEAD>&#xA7;&#xA7; 24.405-24.414 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.415" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.415&quot;,&quot;citation&quot;:&quot;47 CFR 24.415&quot;}">
+<HEAD>&#xA7; 24.415 Technical content of applications; maintenance of list of station locations.</HEAD>
+<P>(a) All applications required by this part shall contain all technical information required by the application forms or associated public notice(s). Applications other than initial applications for a narrowband PCS license must also comply with all technical requirements of the rules governing the narrowband PCS (see subparts C and D as appropriate). The following paragraphs describe a number of general technical requirements.</P>
+<P>(b) Each application (except applications for initial licenses filed on Form 175) for a radio station authorization for narrowband PCS must comply with the provisions of &#xA7;&#xA7; 24.129 through 24.135.</P>
+<P>(c)-(i) [Reserved]</P>
+<P>(j) The location of the transmitting antenna shall be considered to be the station location. Narrowband PCS licensees must maintain a current list of all station locations, which must describe the transmitting antenna site by its geographical coordinates and also by conventional reference to street number, landmark, or the equivalent. All such coordinates shall be specified in terms of degrees, minutes, and seconds to the nearest second of latitude and longitude.</P>
+<CITA TYPE="N">[59 FR 26749, May 24, 1994; 59 FR 43898, Aug. 25, 1994]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.416-24.429" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.416-24.429&quot;,&quot;citation&quot;:&quot;47 CFR 24.416-24.429&quot;}">
+<HEAD>&#xA7;&#xA7; 24.416-24.429 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.430" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.430&quot;,&quot;citation&quot;:&quot;47 CFR 24.430&quot;}">
+<HEAD>&#xA7; 24.430 Opposition to applications.</HEAD>
+<P>(a) Petitions to deny (including petitions for other forms of relief) and responsive pleadings for Commission consideration must comply with &#xA7; 1.2108 of this chapter and must:</P>
+<P>(1) Identify the application or applications (including applicant's name, station location, Commission file numbers and radio service involved) with which it is concerned;</P>
+<P>(2) Be filed in accordance with the pleading limitations, filing periods, and other applicable provisions of &#xA7;&#xA7; 1.41 through 1.52 of this chapter except where otherwise provided in &#xA7; 1.2108 of this chapter;</P>
+<P>(3) Contain specific allegations of fact which, except for facts of which official notice may be taken, shall be supported by affidavit of a person or persons with personal knowledge thereof, and which shall be sufficient to demonstrate that the petitioner (or respondent) is a party in interest and that a grant of, or other Commission action regarding, the application would be prima facie inconsistent with the public interest; and</P>
+<P>(4) Contain a certificate of service showing that it has been mailed to the applicant no later than the date of filing thereof with the Commission.</P>
+<P>(b) A petition to deny a major amendment to a previously filed application may only raise matters directly related to the amendment which could not have been raised in connection with the underlying, previously filed application. This does not apply to petitioners who gain standing because of the major amendment.</P>
+<P>(c) Parties who file frivolous petitions to deny may be subject to sanctions including monetary forfeitures, license revocation, if they are FCC licensees, and may be prohibited from participating in future auctions.</P>
+<CITA TYPE="N">[59 FR 44072, Aug. 26, 1994, as amended at 65 FR 35855, June 6, 2000]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.431" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.431&quot;,&quot;citation&quot;:&quot;47 CFR 24.431&quot;}">
+<HEAD>&#xA7; 24.431 Mutually exclusive applications.</HEAD>
+<P>(a) The Commission will consider applications to be mutually exclusive if their conflicts are such that the grant of one application would effectively preclude by reason of harmful electrical interference, or other practical reason, the grant of one or more of the other applications. The Commission will presume &#x201C;harmful electrical interference&#x201D; to mean interference which would result in a material impairment to service rendered to the public despite full cooperation in good faith by all applicants or parties to achieve reasonable technical adjustments which would avoid electrical conflict.</P>
+<P>(b) Mutually exclusive applications filed on Form 175 for the initial provision of narrowband PCS service are subject to competitive bidding in accordance with the procedures in subpart F of this part and in 47 CFR part 1, subpart Q.</P>
+<P>(c) An application will be entitled to comparative consideration with one or more conflicting applications only if the Commission determines that such comparative consideration will serve the public interest.</P>
+</DIV8>
+
+<DIV8 N="24.432-24.444" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.432-24.444&quot;,&quot;citation&quot;:&quot;47 CFR 24.432-24.444&quot;}">
+<HEAD>&#xA7;&#xA7; 24.432-24.444 [Reserved]</HEAD>
+</DIV8>
+
+</DIV6>
+<DIV6 N="H" TYPE="SUBPART" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subpart-H&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart H&amp;quot;}">
+<HEAD>Subpart H&#x2014;Competitive Bidding Procedures for Broadband PCS</HEAD>
+<SOURCE>
+<HED>Source:</HED><PSPACE>59 FR 37604, July 22, 1994, unless otherwise noted.
+</PSPACE></SOURCE>
+<DIV8 N="24.701" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.701&quot;,&quot;citation&quot;:&quot;47 CFR 24.701&quot;}">
+<HEAD>&#xA7; 24.701 Broadband PCS subject to competitive bidding.</HEAD>
+<P>Mutually exclusive initial applications for broadband PCS service licenses are subject to competitive bidding. The general competitive bidding procedures set forth in part 1, subpart Q of this chapter will apply unless otherwise provided in this subpart.</P>
+<CITA TYPE="N">[67 FR 45367, July 9, 2002]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.702-24.708" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.702-24.708&quot;,&quot;citation&quot;:&quot;47 CFR 24.702-24.708&quot;}">
+<HEAD>&#xA7;&#xA7; 24.702-24.708 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.709" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.709&quot;,&quot;citation&quot;:&quot;47 CFR 24.709&quot;}">
+<HEAD>&#xA7; 24.709 Eligibility for licenses for frequency Blocks C or F.</HEAD>
+<P>(a) <I>General rule for licenses offered for closed bidding.</I> (1) No application is acceptable for filing and no license shall be granted to a winning bidder in closed bidding for frequency block C or frequency block F, unless the applicant, together with its affiliates and persons or entities that hold interests in the applicant and their affiliates, have had gross revenues of less than $125 million in each of the last two years and total assets of less than $500 million at the time the applicant's short-form application (Form 175) is filed.</P>
+<P>(2) Any licensee awarded a license won in closed bidding pursuant to the eligibility requirements of this section (or pursuant to &#xA7; 24.839(a)(2)) shall maintain its eligibility until at least five years from the date of initial license grant, except that a licensee's (or other attributable entity's) increased gross revenues or increased total assets due to nonattributable equity investments (i.e., from sources whose gross revenues and total assets are not considered under paragraph (b) of this section), debt financing, revenue from operations or other investments, business development, or expanded service shall not be considered.</P>
+<P>(3) Tiers. (i) For purposes of determining spectrum to which the eligibility requirements of this section are applicable, the BTA service areas (see &#xA7; 24.202(b)) are divided into two tiers according to their population as follows:</P>
+<P>(A) <I>Tier 1:</I> BTA service areas with population equal to or greater than 2.5 million;</P>
+<P>(B) <I>Tier 2:</I> BTA service areas with population less than 2.5 million.</P>
+<P>(ii) For Auction No. 35, the population of individual BTA service areas will be based on the 1990 census. For auctions beginning after the start of Auction No. 35, the population of individual BTA service areas will be based on the most recent available decennial census.</P>
+<P>(4) Application of eligibility requirements. (i) The following categories of licenses will be subject to closed bidding pursuant to the eligibility requirements of this section in auctions that begin after the effective date of this paragraph.</P>
+<P>(A) For Tier 1 BTAs, one of the 10 MHz C block licenses (1895-1900 MHz paired with 1975-1980 MHz);</P>
+<P>(B) For Tier 2 BTAs, two of the 10 MHz C block licenses (1895-1900 MHz paired with 1975-1980 MHz; 1900-1905 MHz paired with 1980-1985 MHz) and all 15 MHz C block licenses.</P>
+<P>(ii) Notwithstanding the provisions of paragraph (a)(4)(i) of this section, any C block license for operation on spectrum that has been offered, but not won by a bidder, in closed bidding in any auction beginning on or after March 23, 1999, will not be subject in a subsequent auction to closed bidding pursuant to the eligibility requirements of this section.</P>
+<P>(5) Special rule for licensees disaggregating or returning certain spectrum in frequency block C.</P>
+<P>(i) In addition to entities qualifying for closed bidding under paragraph (a)(1) of this section, any entity that was eligible for and participated in the auction for frequency block C, which began on December 18, 1995, or the reauction for frequency block C, which began on July 3, 1996, will be eligible to bid for C block licenses offered in closed bidding in any reauction of frequency block C spectrum that begins within two years of March 23, 1999.</P>
+<P>(ii) In cases of merger, acquisition, or other business combination of entities, where each of the entities is eligible to bid for C block licenses offered in closed bidding in any reauction of C block spectrum on the basis of the eligibility exception set forth in paragraph (a)(5)(i) of this section, the resulting entity will also be eligible for the exception specified in paragraph (a)(5)(i) of this section.</P>
+<P>(iii) In cases of merger, acquisition, or other business combination of entities, where one or more of the entities are ineligible for the exception set forth in paragraph (a)(5)(i) of this section, the resulting entity will not be eligible pursuant to paragraph (a)(5)(i) of this section unless an eligible entity possesses <I>de jure</I> and <I>de facto</I> control over the resulting entity.</P>
+<P>(iv) The following restrictions will apply for any reauction of frequency block C spectrum conducted after March 24, 1998:</P>
+<P>(A) Applicants that elected to disaggregate and surrender to the Commission 15 MHz of spectrum from any or all of their frequency block C licenses, as provided in Amendment of the Commission's Rules Regarding Installment Payment Financing for Personal Communications Services (PCS) Licensees, Second Report and Order and Further Notice of Proposed Rule Making, WT Docket No. 97-82, 12 FCC Rcd 16,436 (1997), as modified by the Order on Reconsideration of the Second Report and Order, WT Docket No. 97-82, FCC 98-46 (rel. Mar. 24, 1998), will not be eligible to apply for such disaggregated spectrum until 2 years from the start of the reauction of that spectrum.</P>
+<P>(B) Applicants that surrendered to the Commission any of their frequency block C licenses, as provided in Amendment of the Commission's Rules Regarding Installment Payment Financing for Personal Communications Services (PCS) Licensees, Second Report and Order and Further Notice of Proposed Rule Making, WT Docket No. 97-82, 12 FCC Rcd 16,436 (1997), as modified by the Order on Reconsideration of the Second Report and Order, WT Docket No. 97-82, FCC 98-46 (rel. Mar. 24, 1998), will not be eligible to apply for the licenses that they surrendered to the Commission until 2 years from the start of the reauction of those licenses if they elected to apply a credit of 70% of the down payment they made on those licenses toward the prepayment of licenses they did not surrender.</P>
+<P>(b) <I>Exceptions to general rule</I>&#x2014;(1) <I>Scope.</I> The following provisions apply to licenses acquired in Auctions No. 5, 10, 11 or 22, or pursuant to &#xA7; 24.839(a)(2) or (a)(3) prior to October 30, 2000.</P>
+<P>(i) <I>Small business consortia.</I> Where an applicant (or licensee) is a consortium of small businesses, the gross revenues and total assets of each small business shall not be aggregated.</P>
+<P>(ii) <I>Publicly-traded corporations.</I> Where an applicant (or licensee) is a publicly traded corporation with widely dispersed voting power, the gross revenues and total assets of a person or entity that holds an interest in the applicant (or licensee), and its affiliates, shall not be considered.</P>
+<P>(iii) <I>25 Percent equity exception.</I> The gross revenues and total assets of a person or entity that holds an interest in the applicant (or licensee), and its affiliates, shall not be considered so long as:</P>
+<P>(A) Such person or entity, together with its <I>affiliates,</I> holds only <I>nonattributable equity</I> equaling no more than 25 percent of the applicant's (or licensee's) total equity;</P>
+<P>(B) Except as provided in paragraph (b)(1)(v) of this section, such person or entity is not a member of the applicant's (or licensee's) <I>control group;</I> and</P>
+<P>(C) The applicant (or licensee) has a <I>control group</I> that complies with the minimum equity requirements of paragraph (b)(1)(v) of this section, and, if the applicant (or licensee) is a corporation, owns at least 50.1 percent of the applicant's (or licensee's) voting interests, and, if the applicant (or licensee) is a partnership, holds all of its general partnership interests.</P>
+<P>(iv) <I>49.9 Percent equity exception.</I> The <I>gross revenues</I> and <I>total assets</I> of a person or entity that holds an interest in the applicant (or licensee), and its affiliates, shall not be considered so long as:</P>
+<P>(A) Such person or entity, together with its <I>affiliates,</I> holds only <I>nonattributable equity</I> equaling no more than 49.9 percent of the applicant's (or licensee's) total equity;</P>
+<P>(B) Except as provided in paragraph (b)(1)(vi) of this section, such person or entity is not a member of the applicant's (or licensee's) <I>control group;</I> and</P>
+<P>(C) The applicant (or licensee) has a <I>control group</I> that complies with the minimum equity requirements of paragraph (b)(1)(vi) of this section and, if the applicant (or licensee) is a corporation, owns at least 50.1 percent of the applicant's (or licensee's) voting interests, and, if the applicant (or licensee) is a partnership, holds all of its general partnership interests.</P>
+<P>(v) <I>Control group minimum 25 percent equity requirement.</I> In order to be eligible to exclude gross revenues and total assets of persons or entities identified in paragraph (b)(1)(iii) of this section, and applicant (or licensee) must comply with the following requirements:</P>
+<P>(A) Except for an applicant (or licensee) whose sole control group member is a <I>preexisting entity,</I> as provided in paragraph (b)(1)(v)(B) of this section, at the time the applicant's short-form application (Form 175) is filed and until at least three years following the date of initial license grant, the applicant's (or licensee's) control group must own at least 25 percent of the applicant's (or licensee's) total equity as follows:</P>
+<P>(<I>1</I>) At least 15 percent of the applicant's (or licensee's) total equity must be held by <I>qualifying investors,</I> either unconditionally or in the form of options exercisable, at the option of the holder, at any time and at any exercise price equal to or less than the market value at the time the applicant files its short-form application (Form 175);</P>
+<P>(<I>2</I>) Such <I>qualifying investors</I> must hold 50.1 percent of the voting stock and all general partnership interests within the control group, and must have de facto control of the control group and of the applicant;</P>
+<P>(<I>3</I>) The remaining 10 percent of the applicant's (or licensee's) total equity may be owned, either unconditionally or in the form of stock options, by any of the following entities, which may not comply with &#xA7; 24.720(g)(1):</P>
+<P>(<I>i</I>) <I>Institutional Investors;</I></P>
+<P>(<I>ii</I>) Noncontrolling <I>existing investors</I> in any <I>preexisting entity</I> that is a member of the <I>control group;</I></P>
+<P>(<I>iii</I>) Individuals that are members of the applicant's (or licensee's) management; or</P>
+<P>(<I>iv</I>) Qualifying investors, as specified in &#xA7; 24.720(g)(3).</P>
+<P>(<I>4</I>) Following termination of the three-year period specified in paragraph (b)(1)(v)(A) of this section, <I>qualifying investors</I> must continue to own at least 10 percent of the applicant's (or licensee's) total equity unconditionally or in the form of stock options subject to the restrictions in paragraph (b)(1)(v)(A)(<I>1</I>) of this section. The restrictions specified in paragraphs (b)(1)(v)(A)(<I>3</I>)(<I>i</I>) through (b)(1)(v)(A)(<I>3</I>)(<I>iv</I>) of this section no longer apply to the remaining equity after termination of such three-year period.</P>
+<P>(B) At the election of an applicant (or licensee) whose <I>control group's</I> sole member is a preexisting entity, the 25 percent minimum equity requirements set forth in paragraph (b)(1)(v)(A) of this section shall apply, except that only 10 percent of the applicant's (or licensee's) total equity must be held in <I>qualifying investors,</I> and that the remaining 15 percent of the applicant's (or licensee's) total equity may be held by <I>qualifying investors,</I> or noncontrolling <I>existing investors</I> in such <I>control group</I> member or individuals that are members of the applicant's (or licensee's) management. These restrictions on the identity of the holder(s) of the remaining 15 percent of the licensee's total equity no longer apply after termination of the three-year period specified in paragraph (b)(1)(v)(A) of this section.</P>
+<P>(vi) <I>Control group minimum 50.1 percent equity requirement.</I> In order to be eligible to exclude <I>gross revenues</I> and <I>total assets</I> of persons or entities identified in paragraph (b)(1)(iv) of this section, an applicant (or licensee) must comply with the following requirements:</P>
+<P>(A) Except for an applicant (or licenses) whose sole control group member is a <I>preexisting entity,</I> as provided in paragraph (b)(1)(vi)(B) of this section, at the time the applicant's short-form application (Form 175) is filed and until at least three years following the date of initial license grant, the applicant's (or licensee's) <I>control group</I> must own at least 50.1 percent of the applicant's (or licensee's) total equity as follows:</P>
+<P>(<I>1</I>) At least 30 percent of the applicant's (or licensee's) total equity must be held by <I>qualifying investors,</I> either unconditionally or in the form of options, exercisable at the option of the holder, at any time and at any exercise price equal to or less than the market value at the time the applicant files its short-form application (Form 175);</P>
+<P>(<I>2</I>) Such <I>qualifying investors</I> must hold 50.1 percent of the voting stock and all general partnership interests within the control group and must have <I>de facto</I> control of the control group and of the applicant;</P>
+<P>(<I>3</I>) The remaining 20.1 percent of the applicant's (or licensee's) total equity may be owned by qualifying investors, either unconditionally or in the form of stock options not subject to the restrictions of paragraph (b)(1)(vi)(A)(<I>1</I>) of this section, or by any of the following entities which may not comply with &#xA7; 24.720(g)(1):</P>
+<P>(<I>i</I>) <I>Institutional investors,</I> either unconditionally or in the form of stock options;</P>
+<P>(<I>ii</I>) Noncontrolling <I>existing investors</I> in any <I>preexisting entity</I> that is a member of the <I>control group,</I> either unconditionally or in the form of stock options;</P>
+<P>(<I>iii</I>) Individuals that are members of the applicant's (or licensee's) management, either unconditionally or in the form of stock options; or</P>
+<P>(<I>iv</I>) Qualifying investors, as specified in &#xA7; 24.720(g)(3).</P>
+<P>(<I>4</I>) Following termination of the three-year period specified in paragraph (b)(1)(vi)(A) of this section, <I>qualifying investors</I> must continue to own at least 20 percent of the applicant's (or licensee's) total equity unconditionally or in the form of stock options subject to the restrictions in paragraph (b)(1)(vi)(A)(<I>1</I>) of this section. The restrictions specified in paragraph (b)(1)(vi)(A)(<I>3</I>)(<I>i</I>) through (b)(1)(vi)(A)(<I>3</I>)(<I>iv</I>) of this section no longer apply to the remaining equity after termination of such three-year period.</P>
+<P>(B) At the election of an applicant (or licensee) whose <I>control group's</I> sole member is a <I>preexisting entity,</I> the 50.1 percent minimum equity requirements set forth in paragraph (b)(1)(vi)(A) of this section shall apply, except that only 20 percent of the applicant's (or licensee's) total equity must be held by <I>qualifying investors,</I> and that the remaining 30.1 percent of the applicant's (or licensee's) total equity may be held by <I>qualifying investors,</I> or noncontrolling existing investors in such <I>control group</I> member or individuals that are members of the applicant's (or licensee's) management. These restrictions on the identity of the holder(s) of the remaining 30.1 percent of the licensee's total equity no longer apply after termination of the three-year period specified in paragraph (b)(1)(vi)(A) of this section.</P>
+<P>(vii) <I>Calculation of certain interests.</I> Except as provided in paragraphs (b)(1)(v) and (b)(1)(vi) of this section, ownership interests shall be calculated on a fully diluted basis; all agreements such as warrants, stock options and convertible debentures will generally be treated as if the rights thereunder already have been fully exercised, except that such agreements may not be used to appear to terminate or divest ownership interests before they actually do so, in order to comply with the <I>nonattributable equity</I> requirements in paragraphs (b)(1)(iii)(A) and (b)(1)(iv)(A) of this section.</P>
+<P>(viii) <I>Aggregation of affiliate interests.</I> Persons or entities that hold interest in an applicant (or licensee) that are affiliates of each other or have an identify of interests identified in &#xA7; 1.2110(c)(5)(iii) will be treated as though they were one person or entity and their ownership interests aggregated for purposes of determining an applicant's (or licensee's) compliance with the nonattributable equity requirements in paragraphs (b)(1)(iii)(A) and (b)(1)(iv)(A) of this section.</P>
+<EXAMPLE>
+<HED>Example 1 for paragraph (b)(1)(viii).</HED><PSPACE>ABC Corp. is owned by individuals, A, B, and C, each having an equal one-third voting interest in ABC Corp. A and B together, with two-thirds of the stock have the power to control ABC Corp. and have an identity of interest. If A &amp; B invest in DE Corp., a broadband PCS applicant for block C, A and B's separate interests in DE Corp. must be aggregated because A and B are to be treated as one person.</PSPACE></EXAMPLE>
+<EXAMPLE>
+<HED>Example 2 for paragraph (b)(1)(viii).</HED><PSPACE>ABC Corp. has subsidiary BC Corp., of which it holds a controlling 51 percent of the stock. If ABC Corp. and BC Corp., both invest in DE Corp., their separate interests in DE Corp. must be aggregated because ABC Corp. and BC Corp. are affiliates of each other.</PSPACE></EXAMPLE>
+<P>(2) <I>The following provisions apply to licenses acquired pursuant to &#xA7; 24.839(a)(2) or (a)(3) on or after October 30, 2000.</I> In addition to the eligibility requirements set forth at 24.709(a) and (b), applicants and/or licensees seeking to acquire C and/or F block licenses pursuant to 24.839(a)(2) or (a)(3) will be subject to the controlling interest standard in 1.2110(c)(2) of this chapter for purposes of determining unjust enrichment payment obligations. See &#xA7; 1.2111 of this chapter.</P>
+<P>(c) <I>Short-form and long-form applications: Certifications and disclosure</I>&#x2014;(1) <I>Short-form application.</I> In addition to certifications and disclosures required by part 1, subpart Q of this chapter, each applicant to participate in closed bidding for frequency block C or frequency block F shall certify on its short-form application (Form 175) that it is eligible to bid on and obtain such license(s), and (if applicable) that it is eligible for designated entity status pursuant to this section and &#xA7; 24.720, and shall append the following information as an exhibit to its Form 175:</P>
+<P>(i) <I>For all applicants:</I> The applicant's gross revenues and total assets, computed in accordance with paragraphs (a) of this section and &#xA7; 1.2110(b)(1) through (b)(2) of this chapter.</P>
+<P>(ii) For all applicants that participated in Auction Nos. 5, 10, 11, and/or 22:</P>
+<P>(A) The identity of each member of the applicant's <I>control group,</I> regardless of the size of each member's total interest in the applicant, and the percentage and type of interest held;</P>
+<P>(B) The status of each <I>control group</I> member that is an <I>institutional investor,</I> an <I>existing investor,</I> and/or a member of the applicant's management;</P>
+<P>(C) The identity of each affiliate of the applicant and each affiliate of individuals or entities identified pursuant to paragraphs (C)(1)(ii)(A) and (c)(1)(ii)(B) of this section;</P>
+<P>(D) A certification that the applicant's sole <I>control group</I> member is a <I>preexisting entity,</I> if the applicant makes the election in either paragraph (b)(1)(v)(B) or (b)(1)(vi)(B)of this section; and</P>
+<P>(E) For an applicant that is a <I>publicly traded corporation with widely disbursed voting power:</I></P>
+<P>(<I>1</I>) A certified statement that such applicant complies with the requirements of the definition of publicly traded corporation with widely disbursed voting power set forth in &#xA7; 24.720(f);</P>
+<P>(<I>2</I>) The identity of each <I>affiliate</I> of the applicant.</P>
+<P>(iii) For each applicant claiming status as a <I>small business consortium,</I> the information specified in paragraph (c)(1)(ii) of this section, for each member of such consortium.</P>
+<P>(2) <I>Long-form application.</I> In addition to the requirements in subpart I of this part and other applicable rules (e.g., &#xA7;&#xA7; 20.6(e) and 20.9(b) of this chapter), each applicant submitting a long-form application for a license(s) for frequency block C or F shall in an exhibit to its long-form application:</P>
+<P>(i) Disclose separately and in the aggregate the <I>gross revenues</I> and <I>total assets,</I> computed in accordance with paragraphs (a) and (b) of this section, for each of the following: The applicant; the applicant's <I>affiliates,</I> the applicant's <I>control group</I> members; the applicant's attributable investors; and <I>affiliates</I> of its attributable investors;</P>
+<P>(ii) List and summarize all agreements or other instruments (with appropriate references to specific provisions in the text of such agreements and instruments) that support the applicant's eligibility for a license(s) for frequency block C or frequency block F and its eligibility under &#xA7;&#xA7; 24.711, 24.712, 24.714 and 24.720, including the establishment of <I>de facto</I> and <I>de jure</I> control; such agreements and instruments include articles of incorporation and bylaws, shareholder agreements, voting or other trust agreements, partnership agreements, management agreements, joint marketing agreements, franchise agreements, and any other relevant agreements (including letters of intent), oral or written; and</P>
+<P>(iii) List and summarize any investor protection agreements and identify specifically any such provisions in those agreements identified pursuant to paragraph (c)(2)(ii) of this section, including rights of first refusal, supermajority clauses, options, veto rights, and rights to hire and fire employees and to appoint members to boards of directors or management committees.</P>
+<P>(3) <I>Records maintenance.</I> All applicants, including those that are winning bidders, shall maintain at their principal place of business an updated file of ownership, revenue and asset information, including those documents referenced in paragraphs (c)(2)(ii) and (c)(2)(iii) of this section and any other documents necessary to establish eligibility under this section and any other documents necessary to establish eligibility under this section or under the definition of small business. Licensees (and their successors in interest) shall maintain such files for the term of the license. Applicants that do not obtain the license(s) for which they applied shall maintain such files until the grant of such license(s) is final, or one year from the date of the filing of their short-form application (Form 175), whichever is earlier.</P>
+<P>(d) <I>Definitions.</I> The terms control group, existing investor, institutional investor, nonattributable equity, preexisting entity, publicly traded corporation with widely dispersed voting power, qualifying investor, and small business used in this section are defined in &#xA7; 24.720.</P>
+<CITA TYPE="N">[67 FR 45368, July 9, 2002, as amended at 68 FR 42998, July 21, 2003]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.710" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.710&quot;,&quot;citation&quot;:&quot;47 CFR 24.710&quot;}">
+<HEAD>&#xA7; 24.710 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.711" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.711&quot;,&quot;citation&quot;:&quot;47 CFR 24.711&quot;}">
+<HEAD>&#xA7; 24.711 Installment payments for licenses for frequency Block C.</HEAD>
+<P>Installment payments. Each eligible licensee of frequency Block C may pay the remaining 90 percent of the net auction price for the license in installment payments pursuant to &#xA7; 1.2110(f) of this chapter and under the following terms:</P>
+<P>(a) For an eligible licensee with gross revenues exceeding $75 million (calculated in accordance with &#xA7; 1.2110(n) of this chapter and &#xA7; 24.709(b)) in each of the two preceding years (calculated in accordance with &#xA7; 1.2110(n) of this chapter), interest shall be imposed based on the rate for ten-year U.S. Treasury obligations applicable on the date the license is granted, plus 3.5 percent; payments shall include both principal and interest amortized over the term of the license.</P>
+<P>(b) For an eligible licensee with gross revenues not exceeding $75 million (calculated in accordance with &#xA7; 1.2110(b) of this chapter and &#xA7; 24.709(b)) in each of the two preceding years, interest shall be imposed based on the rate for ten-year U.S. Treasury obligations applicable on the date the license is granted, plus 2.5 percent; payments shall include interest only for the first year and payments of interest and principal amortized over the remaining nine years of the license term.</P>
+<P>(c) For an eligible licensee that qualifies as a small business or as a consortium of small businesses, interest shall be imposed based on the rate for ten-year U.S. Treasury obligations applicable on the date the license is granted; payments shall include interest only for the first six years and payments of interest and principal amortized over the remaining four years of the license term.</P>
+<CITA TYPE="N">[67 FR 45371, July 9, 2002, as amended at 68 FR 42999, July 21, 2003]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.712" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.712&quot;,&quot;citation&quot;:&quot;47 CFR 24.712&quot;}">
+<HEAD>&#xA7; 24.712 Bidding credits for licenses won for frequency Block C.</HEAD>
+<P>(a) Except with respect to licenses won in closed bidding in auctions that begin after March 23, 1999, a winning bidder that qualifies as a small business, as defined in &#xA7; 24.720(b)(1), or a consortium of small businesses may use a bidding credit of fifteen percent, as specified in &#xA7; 1.2110(f)(2)(iii) of this chapter, to lower the cost of its winning bid.</P>
+<P>(b) Except with respect to licenses won in closed bidding in auctions that begin after March 23, 1999, a winning bidder that qualifies as a very small business, as defined in &#xA7; 24.720(b)(2), or a consortium of very small businesses may use a bidding credit of twenty-five percent as specified in &#xA7; 1.2110(f)(2)(ii) of this chapter, to lower the cost of its winning bid.</P>
+<P>(c) <I>Unjust enrichment.</I> The unjust enrichment provisions of &#xA7; 1.2111(d) and (e)(2) of this chapter shall not apply with respect to licenses acquired in either the auction for frequency block C that began on December 18, 1995, or the reauction of block C spectrum that began on July 3, 1996.</P>
+<CITA TYPE="N">[67 FR 45371, July 9, 2002, as amended at 68 FR 42999, July 21, 2003]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.713" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.713&quot;,&quot;citation&quot;:&quot;47 CFR 24.713&quot;}">
+<HEAD>&#xA7; 24.713 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.714" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.714&quot;,&quot;citation&quot;:&quot;47 CFR 24.714&quot;}">
+<HEAD>&#xA7; 24.714 Partitioned licenses and disaggregated spectrum.</HEAD>
+<P>(a) <I>Eligibility.</I> (1) Parties seeking approval for partitioning and disaggregation shall request an authorization for partial assignment of a license pursuant to &#xA7; 24.839.</P>
+<P>(2) Broadband PCS licensees in spectrum blocks A, B, D, and E and broadband PCS C and F block licenses not subject to the eligibility requirements of &#xA7; 24.709 may apply to partition their licensed geographic service area or disaggregate their licensed spectrum at any time following the grant of their licenses.</P>
+<P>(3) Broadband PCS licensees that acquired C or F block licenses in closed bidding subject to the eligibility requirements of &#xA7; 24.709 may partition their licensed geographic service area or disaggregate their licensed spectrum at any time to an entity that meets the eligibility criteria set forth in &#xA7; 24.709 at the time the request for partial assignment of license is filed or to an entity that holds license(s) for frequency blocks C and F that met the eligibility criteria set forth in &#xA7; 24.709 at the time of receipt of such license(s). Partial assignment applications seeking partitioning or disaggregation of broadband PCS licenses in spectrum blocks C and F must include an attachment demonstrating compliance with this section.</P>
+<P>(b) <I>Technical standards</I>&#x2014;(1) <I>Partitioning.</I> In the case of partitioning, applicants and licensees must file FCC Form 603 pursuant to &#xA7; 1.948 of this chapter and list the partitioned service area on a schedule to the application. The geographic coordinates must be specified in degrees, minutes, and seconds to the nearest second of latitude and longitude and must be based upon the 1983 North American Datum (NAD83).</P>
+<P>(2) <I>Disaggregation.</I> Spectrum may be disaggregated in any amount.</P>
+<P>(3) <I>Combined partitioning and disaggregation.</I> The Commission will consider requests for partial assignment of licenses that propose combinations of partitioning and disaggregation.</P>
+<P>(c) <I>Installment payments</I>&#x2014;(1) <I>Apportioning the balance on installment payment plans.</I> When a winning bidder elects to pay for its license through an installment payment plan pursuant to &#xA7; 1.2110(g) of this chapter or &#xA7; 24.716, and partitions its licensed area or disaggregates spectrum to another party, the outstanding balance owed by the licensee on its installment payment plan (including accrued and unpaid interest) shall be apportioned between the licensee and partitionee or disaggregatee. Both parties will be responsible for paying their proportionate share of the outstanding balance to the U.S. Treasury. In the case of partitioning, the balance shall be apportioned based upon the ratio of the population of the partitioned area to the population of the entire original license area calculated based upon the most recent census data. In the case of disaggregation, the balance shall be apportioned based upon the ratio of the amount of spectrum disaggregated to the amount of spectrum allocated to the licensed area.</P>
+<P>(2) <I>Parties not qualified for installment payment plans.</I> (i) When a winning bidder elects to pay for its license through an installment payment plan, and partitions its license or disaggregates spectrum to another party that would not qualify for an installment payment plan or elects not to pay its share of the license through installment payments, the outstanding balance owed by the licensee (including accrued and unpaid interest shall be apportioned according to &#xA7; 24.714(c)(1)).</P>
+<P>(ii) The partitionee or disaggregatee shall, as a condition of the approval of the partial assignment application, pay its entire pro rata amount within 30 days of Public Notice conditionally granting the partial assignment application. Failure to meet this condition will result in a rescission of the grant of the partial assignment application.</P>
+<P>(iii) The licensee shall be permitted to continue to pay its pro rata share of the outstanding balance and shall receive new financing documents (promissory note, security agreement) with a revised payment obligation, based on the remaining amount of time on the original installment payment schedule. These financing documents will replace the licensee's existing financing documents, which shall be marked &#x201C;superseded&#x201D; and returned to the licensee upon receipt of the new financing documents. The original interest rate, established pursuant to &#xA7; 1.2110(g)(3)(i) of this chapter at the time of the grant of the initial license in the market, shall continue to be applied to the licensee's portion of the remaining government obligation. The Commission will require, as a further condition to approval of the partial assignment application, that the licensee execute and return to the U.S. Treasury the new financing documents within 30 days of the Public Notice conditionally granting the partial assignment application. Failure to meet this condition will result in the automatic cancellation of the grant of the partial assignment application.</P>
+<P>(iv) A default on the licensee's payment obligation will only affect the licensee's portion of the market.</P>
+<P>(3) <I>Parties qualified for installment payment plans.</I> (i) Where both parties to a partitioning or disaggregation agreement qualify for installment payments, the partitionee or disaggregatee will be permitted to make installment payments on its portion of the remaining government obligations, as calculated according to &#xA7; 24.714(c)(1).</P>
+<P>(ii) Each party will be required, as a condition to approval of the partial assignment application, to execute separate financing documents (promissory note, security agreement) agreeing to pay their pro rata portion of the balance due (including accrued and unpaid interest) based upon the installment payment terms for which they qualify under the rules. The financing documents must be returned to the U.S. Treasury within thirty (30) days of the Public Notice conditionally granting the partial assignment application. Failure by either party to meet this condition will result in the automatic cancellation of the grant of the partial assignment application. The interest rate, established pursuant to &#xA7; 1.2110(g)(3)(i) of this chapter at the time of the grant of the initial license in the market, shall continue to be applied to both parties' portion of the balance due. Each party will receive a license for their portion of the partitioned market or disaggregated spectrum.</P>
+<P>(iii) A default on an obligation will only affect that portion of the market area held by the defaulting party.</P>
+<P>(iv) Partitionees and disaggregatees that qualify for installment payment plans may elect to pay some of their pro rata portion of the balance due in a lump sum payment to the U.S. Treasury and to pay the remaining portion of the balance due pursuant to an installment payment plan.</P>
+<P>(d) <I>License term.</I> The license term for a partitioned license area and for disaggregated spectrum shall be the remainder of the original licensee's license term as provided for in &#xA7; 24.15.</P>
+<CITA TYPE="N">[62 FR 661, Jan. 6, 1997, as amended at 63 FR 68953, Dec. 14, 1998; 65 FR 53638, Sept. 5, 2000; 67 FR 45371, July 9, 2002; 68 FR 42999, July 21, 2003; 82 FR 41547, Sept. 1, 2017]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.716" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.716&quot;,&quot;citation&quot;:&quot;47 CFR 24.716&quot;}">
+<HEAD>&#xA7; 24.716 Installment payments for licenses for frequency Block F.</HEAD>
+<P><I>Installment Payments.</I> Each eligible licensee of frequency Block F may pay the remaining 80 percent of the net auction price for the license in installment payments pursuant to &#xA7; 1.2110(g) of this chapter and under the following terms:</P>
+<P>(a) For an eligible licensee with gross revenues exceeding $75 million (calculated in accordance with &#xA7; 1.2110(b) of this chapter and, when applicable, &#xA7; 24.709(b)) in each of the two preceding years (calculated in accordance with &#xA7; 1.2110(n) of this chapter), interest shall be imposed based on the rate for ten-year U.S. Treasury obligations applicable on the date the license is granted, plus 3.5 percent; payments shall include both principal and interest amortized over the term of the license;</P>
+<P>(b) For an eligible licensee with gross revenues not exceeding $75 million (calculated in accordance with &#xA7; 1.2110(b) of this chapter and, when applicable, &#xA7; 24.709(b)) in each of the two preceding years (calculated in accordance with &#xA7; 1.2110(n) of this chapter), interest shall be imposed based on the rate for ten-year U.S. Treasury obligations applicable on the date the license is granted, plus 2.5 percent; payments shall include interest only for the first year and payments of interest and principal amortized over the remaining nine years of the license term; or</P>
+<P>(c) For an eligible licensee that qualifies as a small business or as a consortium of small businesses, interest shall be imposed based on the rate for ten-year U.S. Treasury obligations applicable on the date the license is granted; payments shall include interest only for the first two years and payments of interest and principal amortized over the remaining eight years of the license term.</P>
+<CITA TYPE="N">[67 FR 45371, July 9, 2002, as amended at 68 FR 42999, July 21, 2003]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.717" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.717&quot;,&quot;citation&quot;:&quot;47 CFR 24.717&quot;}">
+<HEAD>&#xA7; 24.717 Bidding credits for licenses for frequency Block F.</HEAD>
+<P>(a) Except with respect to licenses won in closed bidding in auctions that begin after March 23, 1999, a winning bidder that qualifies as a small business, as defined in &#xA7; 24.720(b)(1), or a consortium of small businesses may use a bidding credit of fifteen percent, as specified in &#xA7; 1.2110(f)(2)(iii) of this chapter, to lower the cost of its winning bid.</P>
+<P>(b) Except with respect to licenses won in closed bidding in auctions that begin after March 23, 1999, a winning bidder that qualifies as a very small business, as defined in &#xA7; 24.720(b)(2), or a consortium of very small businesses may use a bidding credit of twenty-five percent as specified in &#xA7; 1.2110(f)(2)(ii) of this chapter, to lower the cost of its winning bid.</P>
+<CITA TYPE="N">[68 FR 42999, July 21, 2003]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.720" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.720&quot;,&quot;citation&quot;:&quot;47 CFR 24.720&quot;}">
+<HEAD>&#xA7; 24.720 Definitions.</HEAD>
+<P>(a) <I>Scope.</I> The definitions in this section apply to &#xA7;&#xA7; 24.709 through 24.717, unless otherwise specified in those sections.</P>
+<P>(b) <I>Small and very small business.</I> (1) A <I>small business</I> is an entity that, together with its <I>affiliates</I> and persons or entities that hold interest in such entity and their <I>affiliates</I>, has average annual <I>gross revenues</I> that are not more than $40 million for the preceding three years.</P>
+<P>(2) A <I>very small business</I> is an entity that, together with its <I>affiliates</I> and persons or entities that hold interests in such entity and their <I>affiliates,</I> has average annual <I>gross revenues</I> that are not more than $15 million for the preceding three years.</P>
+<P>(c) <I>Institutional Investor.</I> An <I>institutional investor</I> is an insurance company, a bank holding stock in trust accounts through its trust department, or an investment company as defined in 15 U.S.C. 80a-3(a), including within such definition any entity that would otherwise meet the definition of investment company under 15 U.S.C. 80a-3(a) but is excluded by the exemptions set forth in 15 U.S.C. 80a-3(b) and (c), without regard to whether such entity is an issuer of securities; provided that, if such investment company is owned, in whole or in part, by other entities, such investment company, such other entities and the <I>affiliates</I> of such other entities, taken as a whole, must be primarily engaged in the business of investing, reinvesting or trading in securities or in distributing or providing investment management services for securities.</P>
+<P>(d) <I>Nonattributable Equity</I>&#x2014;(1) <I>Nonattributable equity</I> shall mean:</P>
+<P>(i) For corporations, voting stock or non-voting stock that includes no more than twenty-five percent of the total voting equity, including the right to vote such stock through a voting trust or other arrangement;</P>
+<P>(ii) For partnerships, joint ventures and other non-corporate entities, limited partnership interests and similar interests that do not afford the power to exercise control of the entity.</P>
+<P>(2) For purposes of assessing compliance with the equity limits in &#xA7; 24.709 (b)(1)(iii)(A) and (b)(1)(iv)(A), where such interests are not held directly in the applicant, the total equity held by a person or entity shall be determined by successive multiplication of the ownership percentages for each link in the vertical ownership chain.</P>
+<P>(e) <I>Control Group.</I> A <I>control group</I> is an entity, or a group of individuals or entities, that possesses <I>de jure</I> control and <I>de facto</I> control of an applicant or licensee, and as to which the applicant's or licensee's charters, bylaws, agreements and any other relevant documents (and amendments thereto) provide:</P>
+<P>(1) That the entity and/or its members own unconditionally at least 50.1 percent of the total voting interests of a corporation;</P>
+<P>(2) That the entity and/or its members receive at least 50.1 percent of the annual distribution or any dividends paid on the voting stock of a corporation;</P>
+<P>(3) That, in the event of dissolution or liquidation of a corporation, the entity and/or its members are entitled to receive 100 percent of the value of each share of stock in its possession and a percentage of the retained earnings of the concern that is equivalent to the amount of equity held in the corporation; and</P>
+<P>(4) That, for other types of businesses, the entity and/or its members have the right to receive dividends, profits and regular and liquidating distributions from the business in proportion to the amount of equity held in the business.</P>
+<NOTE>
+<HED>Note to paragraph (<E T="01">e</E>):</HED>
+<P>Voting control does not always assure <I>de facto</I> control, such as for example, when the voting stock of the control group is widely dispersed (see e.g., &#xA7; 1.2110(c)(5)(ii)(C) of this chapter).</P></NOTE>
+<P>(f) <I>Publicly Traded Corporation with Widely Dispersed Voting Power.</I> A publicly traded corporation with widely dispersed voting power is a business entity organized under the laws of the United States:</P>
+<P>(1) Whose shares, debt, or other ownership interests are traded on an organized securities exchange within the United States;</P>
+<P>(2) In which no person:</P>
+<P>(i) Owns more than 15 percent of the equity; or</P>
+<P>(ii) Possesses, directly or indirectly, through the ownership of voting securities, by contract or otherwise, the power to control the election of more than 15 percent of the members of the board of directors or other governing body of such publicly traded corporation; and</P>
+<P>(3) Over which no person other than the management and members of the board of directors or other governing body of such publicly traded corporation, in their capacities as such, has <I>de facto</I> control.</P>
+<P>(4) The term <I>person</I> shall be defined as in section 13(d) of the Securities and Exchange Act of 1934, as amended (15 U.S.C. 78(m)), and shall also include investors that are commonly controlled under the indicia of control set forth in the definition of affiliate in &#xA7; 1.2110(c)(5) of the Commission's rules.</P>
+<P>(g) <I>Qualifying investor.</I> (1) A qualifying investor is a person who is (or holds an interest in) a member of the applicant's (or licensee's) control group and whose gross revenues and total assets, when aggregated with those of all other attributable investors and affiliates, do not exceed the gross revenues and total assets limits specified in &#xA7; 24.709(a), or, in the case of an applicant (or licensee) that is a small business, do not exceed the gross revenues limit specified in paragraph (b) of this section.</P>
+<P>(2) For purposes of assessing compliance with the minimum equity requirements of &#xA7; 24.709(b)(1)(v) and (b)(1)(vi), where such equity interests are not held directly in the applicant, interests held by qualifying investors shall be determined by successive multiplication of the ownership percentages for each link in the vertical ownership chain.</P>
+<P>(3) For purposes of &#xA7; 24.709(b)(1)(v)(A)(3) and (b)(1)(vi)(A)(3), a qualifying investor is a person who is (or holds an interest in) a member of the applicant's (or licensee's) control group and whose gross revenues and total assets do not exceed the gross revenues and total assets limits specified in &#xA7; 24.709(a).</P>
+<P>(h) <I>Preexisting entity; Existing investor.</I> A <I>preexisting entity</I> is an entity that was operating and earning revenues for at least two years prior to December 31, 1994. An <I>existing investor</I> is a person or entity that was an owner of record of a preexisting entity's equity as of November 10, 1994, and any person or entity acquiring <I>de minimis</I> equity holdings in a <I>preexisting entity</I> after that date.</P>
+<NOTE>
+<HED>Note to paragraph (<E T="01">h</E>):</HED>
+<P>In applying the term <I>existing investor</I> to <I>de minimis</I> interests in preexisting entities obtained or increased after November 10, 1994, the Commission will scrutinize any significant restructuring of the <I>preexisting entity</I> that occurs after that date and will presume that any change of equity that is five percent or less of the <I>preexisting entity's</I> total equity is <I>de minimis.</I> The burden is on the applicant (or licensee) to demonstrate that changes that exceed five percent are not significant.</P></NOTE>
+<CITA TYPE="N">[67 FR 45372, July 9, 2002, as amended at 68 FR 42999, July 21, 2003; 68 FR 57829, Oct. 7, 2003]
+</CITA>
+</DIV8>
+
+</DIV6>
+<DIV6 N="I" TYPE="SUBPART" hierarchy_metadata="{&amp;quot;path&amp;quot;:&amp;quot;/on/_SUBSTITUTE_DATE_/title-47/part-24/subpart-I&amp;quot;,&amp;quot;citation&amp;quot;:&amp;quot;47 CFR Part 24 Subpart I&amp;quot;}">
+<HEAD>Subpart I&#x2014;Interim Application, Licensing, and Processing Rules for Broadband PCS</HEAD>
+<SOURCE>
+<HED>Source:</HED><PSPACE>59 FR 37610, July 22, 1994, unless otherwise noted.
+</PSPACE></SOURCE>
+<DIV8 N="24.801-24.803" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.801-24.803&quot;,&quot;citation&quot;:&quot;47 CFR 24.801-24.803&quot;}">
+<HEAD>&#xA7;&#xA7; 24.801-24.803 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.804" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.804&quot;,&quot;citation&quot;:&quot;47 CFR 24.804&quot;}">
+<HEAD>&#xA7; 24.804 Eligibility.</HEAD>
+<P>(a) General. Authorizations will be granted upon proper application if:</P>
+<P>(1) The applicant is qualified under all applicable laws and Commission regulations, policies and decisions;</P>
+<P>(2) There are frequencies available to provide satisfactory service; and</P>
+<P>(3) The public interest, convenience or necessity would be served by a grant.</P>
+<P>(b) Alien ownership. A broadband PCS authorization to provide Commercial Mobile Radio Service may not be granted to or held by:</P>
+<P>(1) Any alien or the representative of any alien.</P>
+<P>(2) Any corporation organized under the laws of any foreign government.</P>
+<P>(3) Any corporation of which more than one-fifth of the capital stock is owned of record or voted by aliens or their representatives or by a foreign government or representative thereof or any corporation organized under the laws of another country.</P>
+<P>(4) Any corporation directly or indirectly controlled by any other corporation of which more than one-fourth of the capital stock is owned of record or voted by aliens, their representatives, or by a foreign government or representative thereof, or by any corporation organized under the laws of a foreign country, if the Commission finds that the public interest will be served by the refusal or revocation of such a license.</P>
+<P>(c) A broadband PCS authorization to provide Private Mobile Radio Service may not be granted to or held by a foreign government or a representative thereof.</P>
+<CITA TYPE="N">[59 FR 37610, July 22, 1994, as amended at 61 FR 55581, Oct. 28, 1996]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.805-24.814" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.805-24.814&quot;,&quot;citation&quot;:&quot;47 CFR 24.805-24.814&quot;}">
+<HEAD>&#xA7;&#xA7; 24.805-24.814 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.815" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.815&quot;,&quot;citation&quot;:&quot;47 CFR 24.815&quot;}">
+<HEAD>&#xA7; 24.815 Technical content of applications; maintenance of list of station locations.</HEAD>
+<P>(a) All applications required by this part shall contain all technical information required by the application forms or associated Public Notice(s). Applications other than initial applications for a broadband PCS license must also comply with all technical requirements of the rules governing the broadband PC (<I>see</I> subparts C and E of this part as appropriate). The following paragraphs describe a number of general technical requirements.</P>
+<P>(b) Each application (except applications for initial licenses filed on Form 175) for a license for broadband PCS must comply with the provisions of &#xA7;&#xA7; 24.229-24.238 of the Commission's Rules.</P>
+<P>(c)-(i) [Reserved]</P>
+<P>(j) The location of the transmitting antenna shall be considered to be the station location. Broadband PCS licensees must maintain a current list of all station locations, which must describe the transmitting antenna site by its geographical coordinates and also by conventional reference to street number, landmark, or the equivalent. All such coordinates shall be specified in terms of degrees, minutes, and seconds to the nearest second of latitude and longitude.</P>
+</DIV8>
+
+<DIV8 N="24.816-24.829" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.816-24.829&quot;,&quot;citation&quot;:&quot;47 CFR 24.816-24.829&quot;}">
+<HEAD>&#xA7;&#xA7; 24.816-24.829 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.830" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.830&quot;,&quot;citation&quot;:&quot;47 CFR 24.830&quot;}">
+<HEAD>&#xA7; 24.830 Opposition to applications.</HEAD>
+<P>(a) Petitions to deny (including petitions for other forms of relief) and responsive pleadings for Commission consideration must comply with &#xA7; 1.2108 of this chapter and must:</P>
+<P>(1) Identify the application or applications (including applicant's name, station location, Commission file numbers and radio service involved) with which it is concerned;</P>
+<P>(2) Be filed in accordance with the pleading limitations, filing periods, and other applicable provisions of &#xA7;&#xA7; 1.41 through 1.52 of this chapter except where otherwise provided in &#xA7; 1.2108 of this chapter;</P>
+<P>(3) Contain specific allegations of fact which, except for facts of which official notice may be taken, shall be supported by affidavit of a person or persons with personal knowledge thereof, and which shall be sufficient to demonstrate that the petitioner (or respondent) is a party in interest and that a grant of, or other Commission action regarding, the application would be <I>prima facie</I> inconsistent with the public interest;</P>
+<P>(4) Be filed within thirty (30) days after the date of public notice announcing the acceptance for filing of any such application or major amendment thereto (unless the Commission otherwise extends the filing deadline); and</P>
+<P>(5) Contain a certificate of service showing that it has been mailed to the applicant no later than the date of filing thereof with the Commission.</P>
+<P>(b) A petition to deny a major amendment to a previously-filed application may only raise matters directly related to the amendment which could not have been raised in connection with the underlying previously-filed application. This subsection does not apply, however, to petitioners who gain standing because of the major amendment.</P>
+</DIV8>
+
+<DIV8 N="24.831" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.831&quot;,&quot;citation&quot;:&quot;47 CFR 24.831&quot;}">
+<HEAD>&#xA7; 24.831 Mutually exclusive applications.</HEAD>
+<P>(a) The Commission will consider applications for broadband PCS licenses to be mutually exclusive if they relate to the same geographical boundaries (MTA or BTA) and are timely filed for the same frequency block.</P>
+<P>(b) Mutually exclusive applications filed on Form 175 for the initial provision of broadband PCS are subject to competitive bidding in accordance with the procedures in subpart H of this part and in part 1, subpart Q of this chapter.</P>
+<P>(c) An application will be entitled to comparative consideration with one or more conflicting applications only if the Commission determines that such comparative consideration will serve the public interest.</P>
+<P>(d)-(j) [Reserved]</P>
+</DIV8>
+
+<DIV8 N="24.832" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.832&quot;,&quot;citation&quot;:&quot;47 CFR 24.832&quot;}">
+<HEAD>&#xA7; 24.832 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.833" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.833&quot;,&quot;citation&quot;:&quot;47 CFR 24.833&quot;}">
+<HEAD>&#xA7; 24.833 Post-auction divestitures.</HEAD>
+<P>Any parties sharing a common non-controlling ownership interest who aggregate more PCS spectrum among them than a single entity is entitled to hold (<I>See</I> &#xA7;&#xA7; 20.6(e), 24.710, 24.204, 24.229(c) of this chapter) will be permitted to divest sufficient properties within 90 days of the license grant to come into compliance with the spectrum aggregation limits as follows:</P>
+<P>(a) The broadband PCS applicant shall submit a signed statement with its long-form application stating that sufficient properties will be divested within 90 days of the license grant. If the licensee is otherwise qualified, the Commission will grant the applications subject to a condition that the licensee come into compliance with the PCS spectrum aggregation limits within 90 days of grant.</P>
+<P>(b) Within 90 days of license grant, the licensee must certify that the applicant and all parties to the application have come into compliance with the PCS spectrum aggregation limits. If the licensee fails to submit the certification within 90 days, the Commission will immediately cancel all broadband PCS licenses won by the applicant, impose the default penalty and, based on the facts presented, take any other action it may deem appropriate. Divestiture may be to an interim trustee if a buyer has not been secured in the required time frame, as long as the applicant has no interest in or control of the trustee, and the trustee may dispose of the property as it sees fit. In no event may the trustee retain the property for longer than six months from grant of license.</P>
+<CITA TYPE="N">[59 FR 53371, Oct. 24, 1994]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.834-24.838" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.834-24.838&quot;,&quot;citation&quot;:&quot;47 CFR 24.834-24.838&quot;}">
+<HEAD>&#xA7;&#xA7; 24.834-24.838 [Reserved]</HEAD>
+</DIV8>
+
+<DIV8 N="24.839" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.839&quot;,&quot;citation&quot;:&quot;47 CFR 24.839&quot;}">
+<HEAD>&#xA7; 24.839 Transfer of control or assignment of license.</HEAD>
+<P>(a) Restrictions on Assignments and Transfers of Licenses for Frequency Blocks C and F won in closed bidding. No assignment or transfer of control of a license for frequency Block C or frequency Block F won in closed bidding pursuant to the eligibility requirements of &#xA7; 24.709 will be granted unless:</P>
+<P>(1) The application for assignment or transfer of control is filed after five years from the date of the initial license grant; or</P>
+<P>(2) The proposed assignee or transferee meets the eligibility criteria set forth in &#xA7; 24.709 of this part at the time the application for assignment or transfer of control is filed, or the proposed assignee or transferee holds other license(s) for frequency blocks C and F and, at the time of receipt of such license(s), met the eligibility criteria set forth in &#xA7; 24.709 of this part; or</P>
+<P>(3) The application is for partial assignment of a partitioned service area to a rural telephone company pursuant to &#xA7; 24.714 of this part and the proposed assignee meets the eligibility criteria set forth in &#xA7; 24.709 of this part; or</P>
+<P>(4) The application is for an involuntary assignment or transfer of control to a bankruptcy trustee appointed under involuntary bankruptcy, an independent receiver appointed by a court of competent jurisdiction in a foreclosure action, or, in the event of death or disability, to a person or entity legally qualified to succeed the deceased or disabled person under the laws of the place having jurisdiction over the estate involved; provided that, the applicant requests a waiver pursuant to this paragraph; or</P>
+<P>(5) The assignment or transfer of control is pro forma; or</P>
+<P>(6) The application for assignment or transfer of control is filed on or after the date the licensee has notified the Commission pursuant to &#xA7; 24.203(c) that its five-year construction requirement has been satisfied.</P>
+<P>(b) If the assignment or transfer of control of a license is approved, the assignee or transferee is subject to the original construction requirement of &#xA7; 24.203 of this part.</P>
+<CITA TYPE="N">[63 FR 68953, Dec. 14, 1998, as amended at 65 FR 53638, Sept. 5, 2000]
+</CITA>
+</DIV8>
+
+<DIV8 N="24.840-24.844" TYPE="SECTION" hierarchy_metadata="{&quot;path&quot;:&quot;/on/_SUBSTITUTE_DATE_/title-47/section-24.840-24.844&quot;,&quot;citation&quot;:&quot;47 CFR 24.840-24.844&quot;}">
+<HEAD>&#xA7;&#xA7; 24.840-24.844 [Reserved]</HEAD>
+</DIV8>
+
+</DIV6>
+</DIV5>
